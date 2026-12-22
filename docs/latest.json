@@ -1,1093 +1,835 @@
 {
-  "date": "2026-12-21",
-  "number": 84,
+  "date": "2026-12-22",
+  "number": 85,
   "isSample": false,
-  "leadStoryID": "2026-12-21-01",
+  "leadStoryID": "2026-12-22-01",
   "stories": [
     {
-      "id": "2026-12-21-01",
-      "ressort": "natur",
-      "kicker": "Kalifornien",
-      "headline": "Größte Wildtierbrücke der Welt eröffnet bei Los Angeles",
-      "teaser": "Bei Agoura Hills führt eine Brücke über eine zehnspurige Autobahn. Tiere wie Berglöwen können dort wieder sicher von einer Seite zur anderen.",
+      "id": "2026-12-22-01",
+      "ressort": "wissenschaft",
+      "kicker": "Japan",
+      "headline": "Recycelbarer Kunststoff aus Kohlendioxid entwickelt",
+      "teaser": "Forschende in Japan stellen Kunststoff aus CO2 her. Das geht bei Raumtemperatur, und das Material lässt sich wieder in seine Bausteine zerlegen.",
       "blocks": [
         {
-          "type": "bigNumber",
-          "value": "50",
-          "unit": "Jahre",
-          "caption": "gab eine Studie von 2016 den Berglöwen dort ohne Brücke, bis sie in der Gegend aussterben könnten",
-          "icon": "clock.fill"
+          "type": "share",
+          "value": 6,
+          "label": "der weltweiten Treibhausgase",
+          "caption": "stammen aus der Kunststoffindustrie. Sie nutzt bisher vor allem Öl und Gas als Rohstoff."
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Die Brücke verbindet die Santa Monica Mountains mit Land im Norden der Autobahn 101.",
-            "In der Region leben fast 400 Vogelarten und über 1.000 Pflanzenarten.",
-            "Schon vor der Eröffnung lief ein Kojote über den noch unfertigen Hang."
+            "Herstellung bei Raumtemperatur und normalem Druck",
+            "Es braucht keinen Katalysator und kein reines CO2",
+            "Das CO2 bleibt nach dem Abbau als Kalziumkarbonat gebunden"
           ],
           "icons": [
-            "map.fill",
-            "bird.fill",
-            "pawprint.fill"
+            null,
+            "flask.fill",
+            "leaf.fill"
           ]
         },
         {
           "type": "background",
-          "title": "Warum Berglöwen die Brücke brauchen",
-          "text": "Auf den vollen Straßen werden Berglöwen oft von Autos erfasst. Außerdem finden sie jenseits der Autobahn keine Partner. So paaren sich nahe Verwandte, das nennt man Inzucht."
+          "title": "Wie Magnete statt Schweißnähte",
+          "text": "Übliche Verfahren verbinden die Bausteine fest, wie beim Schweißen von Metall. Hier halten sie wie Magnete zusammen. Die Bindung ist stark, lässt sich aber wieder lösen."
         }
       ],
-      "whyGood": "Tiere bekommen einen sicheren Weg über die Autobahn. Das hilft den Berglöwen und vielen anderen bedrohten Arten, sich wieder zu mischen und zu wachsen.",
-      "honestNote": null,
+      "whyGood": "Der Kunststoff nutzt das Treibhausgas CO2 als Zutat und lässt sich recyceln. So könnte ein großer Verursacher von Emissionen sauberer werden.",
+      "honestNote": "Bisher ist das im Labor gelungen, die Produktion im großen Maßstab muss erst noch entwickelt werden.",
       "sources": [
         {
-          "name": "My Modern Met",
-          "url": "https://mymodernmet.com/wallis-annenberg-wildlife-crossing/?adt_ei={{ subscriber.email_address }}",
+          "name": "Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
           "language": "Englisch"
-        }
-      ],
-      "score": 8,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Inzucht",
-          "text": "Von Inzucht spricht man, wenn sich nahe Verwandte paaren. Die Jungen werden dann oft schwächer und anfälliger."
-        }
-      ],
-      "guess": {
-        "question": "Wie lange liegt die erste Studie für die Brücke zurück, bis sie fertig wurde?",
-        "options": [
-          "Etwa 5 Jahre",
-          "Etwa 15 Jahre",
-          "Etwa 35 Jahre"
-        ],
-        "answer": 2,
-        "reveal": "1990 ließ eine Naturschutzbehörde die erste Studie erstellen. Es dauerte dreieinhalb Jahrzehnte bis zur Brücke.",
-        "icon": "pawprint.fill"
-      },
-      "image": {
-        "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/wallis-annenburg-wildlife-crossing-big-1.png",
-        "credit": "My Modern Met",
-        "source": "https://mymodernmet.com/wallis-annenberg-wildlife-crossing/?adt_ei={{ subscriber.email_address }}",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-02",
-      "ressort": "wissenschaft",
-      "kicker": "Australien",
-      "headline": "Fischer aus Makassar handelten früh mit den Yanyuwa",
-      "teaser": "Lieder der Yanyuwa erzählen von Seefahrern aus dem heutigen Indonesien. Holzkohle von alten Feuerstellen bestätigt nun: Sie verarbeiteten dort Seegurken.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "2.400",
-          "unit": "Kilometer",
-          "caption": "liegen zwischen Makassar und dem Gebiet der Yanyuwa, so weit segelten die Fischer.",
-          "icon": "sailboat.fill"
         },
         {
-          "type": "timeline",
-          "title": "Die Spur der Fischer",
-          "items": [
-            {
-              "year": "1750",
-              "text": "Die Radiokarbondatierung ergibt für den Beginn der Nutzung diesen Mittelwert."
-            },
-            {
-              "year": "1802",
-              "text": "Matthew Flinders segelt durch die Pellew-Inseln und sieht Reste von Feuerstellen."
-            },
-            {
-              "year": "1906",
-              "text": "Die letzte reguläre Fangreise findet in der Saison 1906/07 statt."
-            },
-            {
-              "year": "2024",
-              "text": "Forscher graben zwei Kochstellen auf der Insel Jalabuwaja aus."
-            }
-          ]
-        }
-      ],
-      "whyGood": "Das Wissen der Yanyuwa wird durch Funde bestätigt. Forscher und Familien arbeiten dabei zusammen, und die Verbindung nach Makassar lebt wieder auf.",
-      "honestNote": "Der genaue Beginn des Handels lässt sich nur auf eine Spanne von 1610 bis 1845 eingrenzen.",
-      "sources": [
-        {
-          "name": "scinexx",
-          "url": "https://www.scinexx.de/news/archaeologie/indonesische-fischer-handelten-schon-vor-fast-300-jahren-mit-australiens-ureinwohnern/",
-          "language": "Deutsch"
+          "name": "CleanTechnica",
+          "url": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
+          "language": "Englisch"
         }
       ],
       "score": 7,
-      "country": "AU",
+      "country": "JP",
       "terms": [
         {
-          "term": "Seegurken",
-          "text": "Seegurken sind weiche, wurmartige Tiere, die am Meeresboden leben. In Asien werden sie getrocknet und gegessen."
-        },
-        {
-          "term": "Radiokarbondatierung",
-          "text": "Damit misst man das Alter von Holz oder Knochen. Man prüft, wie viel radioaktiver Kohlenstoff noch darin steckt."
+          "term": "Katalysator",
+          "text": "Ein Katalysator ist ein Stoff, der eine chemische Reaktion beschleunigt. Er wird dabei nicht verbraucht."
         }
       ],
       "guess": {
-        "question": "Wie weit segelten die Fischer von Makassar bis zu den Yanyuwa?",
+        "question": "Wie schnell lässt sich der neue Kunststoff unter manchen Bedingungen herstellen?",
         "options": [
-          "Etwa 240 Kilometer",
-          "Etwa 2.400 Kilometer",
-          "Etwa 8.000 Kilometer"
+          "In wenigen Sekunden",
+          "In etwa drei Stunden",
+          "In etwa drei Tagen"
         ],
-        "answer": 1,
-        "reveal": "Es sind rund 2.400 Kilometer von Makassar bis ins Gebiet der Yanyuwa.",
-        "icon": "sailboat.fill"
+        "answer": 0,
+        "reveal": "Unter manchen Bedingungen entsteht das Material innerhalb von Sekunden.",
+        "icon": "flask.fill"
       },
       "image": {
-        "url": "https://www.scinexx.de/wp-content/uploads/I/n/Indonesische-Fischer-erreichten-die-Inseln-der-Yanyuwa-bereits-vor-1800.webp",
-        "credit": "scinexx",
-        "source": "https://www.scinexx.de/news/archaeologie/indonesische-fischer-handelten-schon-vor-fast-300-jahren-mit-australiens-ureinwohnern/",
+        "url": "https://i.guim.co.uk/img/media/4584889c974e334ca893e00edf04941783f9d6b5/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d32f8ef8a95c62aa60c6f3d01dd9e257",
+        "credit": "Guardian Science",
+        "source": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-03",
-      "ressort": "gesundheit",
-      "kicker": "Früherkennung",
-      "headline": "Hörtest soll Krankheiten früh erkennen helfen",
-      "teaser": "Eine Ingenieurin aus den USA hat ein System entwickelt, das Krankheiten über das Hören von Tönen aufspüren soll. Es könnte besonders Regionen ohne Ärzte helfen.",
+      "id": "2026-12-22-02",
+      "ressort": "zukunft",
+      "kicker": "Kanada",
+      "headline": "Verpackung aus Seetang zerfällt im Kompost im Garten",
+      "teaser": "Ein junges Unternehmen aus Halifax macht aus Algen eine Folie für Lebensmittel. Schon bald könnte sie in kanadischen Supermärkten liegen.",
       "blocks": [
+        {
+          "type": "count",
+          "value": 13,
+          "icon": "envelope.fill",
+          "caption": "Absichtserklärungen von Händlern und Lebensmittelfirmen liegen schon vor"
+        },
         {
           "type": "bigNumber",
-          "value": "10 bis 15",
-          "unit": "Minuten",
-          "caption": "hören Patienten Töne über Kopfhörer, während Elektroden Signale messen",
-          "icon": "clock.fill"
+          "value": "26",
+          "unit": "Mio. kanadische Dollar",
+          "caption": "sind diese Absichtserklärungen wert, wenn die Geschäfte zustande kommen",
+          "icon": "banknote.fill"
         },
-        {
-          "type": "steps",
-          "title": "So funktioniert HEAL",
-          "items": [
-            "Patienten tragen Kopfhörer und hören Töne.",
-            "Elektroden messen die biologischen Signale des Körpers.",
-            "Eine KI erstellt daraus Muster für bestimmte Krankheiten."
-          ],
-          "icons": [
-            "person.fill",
-            "bolt.fill",
-            "cpu"
-          ]
-        },
-        {
-          "type": "background",
-          "title": "Lärmempfindlichkeit",
-          "text": "Die Ingenieurin Bonnie Schnitta löste früher Lärmprobleme für Kunden. Sie bemerkte, dass manche Kunden später eine Krankheit hatten. Ihre Forschung bestätigte einen Zusammenhang mit dem Hören."
-        }
-      ],
-      "whyGood": "Wenn Krankheiten früher auffallen, lassen sie sich oft besser behandeln. Ein tragbares Gerät könnte später auch Menschen helfen, die weit von Ärzten entfernt leben.",
-      "honestNote": "Das System ist noch in der Entwicklung und wird erst für den Transport fertig gestaltet.",
-      "sources": [
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Elektroden",
-          "text": "Elektroden sind kleine Sensoren auf der Haut. Sie messen schwache elektrische Signale des Körpers."
-        },
-        {
-          "term": "Vorhofflimmern",
-          "text": "Vorhofflimmern ist eine Herzrhythmusstörung. Dabei schlägt das Herz unregelmäßig."
-        }
-      ],
-      "guess": {
-        "question": "Wie lange dauert eine Messung mit dem neuen System?",
-        "options": [
-          "Etwa 1 Minute",
-          "10 bis 15 Minuten",
-          "Etwa 3 Stunden"
-        ],
-        "answer": 1,
-        "reveal": "Patienten hören 10 bis 15 Minuten lang Töne, während Elektroden ihre Signale messen.",
-        "icon": "stethoscope"
-      },
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Audio-hearing-test-detects-diseaase-by-Bonnie-Schnitta-SWNS.jpeg",
-        "credit": "Good News Network",
-        "source": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-04",
-      "ressort": "zukunft",
-      "kicker": "Batterien",
-      "headline": "Günstige Großbatterie ohne Nickel getestet",
-      "teaser": "Eine seit Jahrzehnten bewährte Batterie kommt ohne Nickel aus. Das senkt die Kosten und macht sie besser verfügbar.",
-      "blocks": [
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Die Batterie ist seit Jahrzehnten etabliert.",
-            "Nickel wurde durch Eisen ersetzt.",
-            "Das senkt die Kosten und erhöht die Verfügbarkeit."
+            "Die Folie wird aus Seetang aus British Columbia und Nova Scotia gemacht",
+            "Gekühlt hält sie zwei Jahre",
+            "Sie passt auf Maschinen, die Hersteller schon haben"
           ],
           "icons": [
+            "leaf.fill",
             "clock.fill",
-            "gearshape.fill",
-            "chart.line.uptrend.xyaxis"
+            "gearshape.fill"
           ]
-        },
-        {
-          "type": "background",
-          "title": "Wozu Großbatterien?",
-          "text": "Große Batterien speichern Energie und geben sie später wieder ab. Damit sie sich breit nutzen lassen, müssen sie günstig sein und aus gut verfügbaren Stoffen bestehen."
         }
       ],
-      "whyGood": "Eine bewährte Technik wird günstiger und hängt weniger von einem knappen Rohstoff ab. Das kann große Batteriespeicher für mehr Menschen erschwinglich machen.",
-      "honestNote": "Die Batterie wurde bisher getestet und ist noch nicht im breiten Einsatz.",
+      "whyGood": "Die Folie hinterlässt laut Gründer kein Mikroplastik. Seetang braucht zum Wachsen weder Land noch Dünger noch Süßwasser.",
+      "honestNote": "Ob die Folie im Alltag in heimischen Komposthaufen wirklich zerfällt, muss sich noch zeigen.",
       "sources": [
         {
-          "name": "Golem",
-          "url": "https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html",
-          "language": "Deutsch"
+          "name": "Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+          "language": "Englisch"
         }
       ],
-      "score": 6,
-      "country": null,
-      "terms": [],
+      "score": 7,
+      "country": "CA",
+      "terms": [
+        {
+          "term": "Mikroplastik",
+          "text": "Mikroplastik sind winzig kleine Plastikteilchen. Sie bleiben lange in der Natur und sind schwer wieder einzusammeln."
+        },
+        {
+          "term": "Seetang",
+          "text": "Seetang ist eine große Alge, die im Meer wächst. Manche Arten sind schon nach wenigen Wochen erntereif."
+        }
+      ],
       "guess": {
-        "question": "Welches häufige Metall ersetzt in der Batterie das Nickel?",
+        "question": "Wie lange braucht die Seetang-Folie in der Natur, bis sie ganz zerfallen ist?",
         "options": [
-          "Eisen",
-          "Blei",
-          "Silber"
+          "Etwa 6 Tage",
+          "Etwa 6 Monate",
+          "Etwa 6 Jahre"
         ],
-        "answer": 0,
-        "reveal": "Eisen ersetzt das Nickel. Das senkt die Kosten und macht die Batterie besser verfügbar.",
-        "icon": "battery.100"
+        "answer": 1,
+        "reveal": "Nach Angaben des Gründers zersetzt sich die Folie unter natürlichen Bedingungen innerhalb von sechs Monaten.",
+        "icon": "leaf.fill"
       },
       "image": null
     },
     {
-      "id": "2026-12-21-05",
+      "id": "2026-12-22-03",
       "ressort": "architektur",
-      "kicker": "Fehmarnbelt",
-      "headline": "Fehmarnbelt-Tunnel bekommt erstmals ein Kellergeschoss",
-      "teaser": "Vor Dänemark wurde ein Tunnelelement mit Technikkeller im Meeresboden versenkt. Nach Angaben der Projektgesellschaft ist das eine Weltpremiere.",
+      "kicker": "Bogotá",
+      "headline": "Bogotá gibt Straßen mit Farbe und Pflanzen den Menschen zurück",
+      "teaser": "Im Viertel San Felipe haben Farbe, Pflanzkübel und Sperren den Verkehr beruhigt. Die Stadt will das Modell nun auf viele weitere Viertel ausweiten.",
       "blocks": [
         {
+          "type": "comparison",
+          "title": "Tempo auf den Straßen in San Felipe",
+          "before": {
+            "label": "2021",
+            "value": 17.3,
+            "display": "17,3 km/h"
+          },
+          "after": {
+            "label": "2022",
+            "value": 14.3,
+            "display": "14,3 km/h"
+          }
+        },
+        {
           "type": "count",
-          "value": 10,
-          "icon": "building.2.fill",
-          "caption": "Spezialelemente mit Keller sollen entstehen, das erste liegt schon im Tunnelgraben"
+          "value": 30,
+          "icon": "mappin",
+          "caption": "Kreuzungen wurden in San Felipe neu gestaltet"
         },
         {
           "type": "bigNumber",
-          "value": "18",
-          "unit": "Kilometer",
-          "caption": "lang wird der Fehmarnbelt-Tunnel als längster Absenktunnel der Welt",
-          "icon": "ferry.fill"
+          "value": "33",
+          "unit": "Barrios Vitales",
+          "caption": "plant Bogotá bis 2035 in der Stadt",
+          "icon": "building.2.fill"
+        }
+      ],
+      "whyGood": "Mit einfachen Mitteln wurde Platz für Fußgänger geschaffen, und die Autos fahren langsamer. Die Stadt hat daraus ein Programm gemacht, das schon in einem zweiten Viertel Menschen zugutekommt.",
+      "honestNote": "Ob die Luft sauberer und die Straßen sicherer geworden sind, ist bisher nicht eindeutig belegt.",
+      "sources": [
+        {
+          "name": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+          "language": "Englisch"
+        }
+      ],
+      "score": 7,
+      "country": "CO",
+      "terms": [
+        {
+          "term": "Barrios Vitales",
+          "text": "So heißen die verkehrsberuhigten Viertel in Bogotá. Dort haben Menschen zu Fuß und mit dem Rad mehr Platz, und Autos fahren nur noch langsam."
+        }
+      ],
+      "guess": {
+        "question": "Um wie viel sank das Durchschnittstempo auf den Straßen in San Felipe?",
+        "options": [
+          "Um etwa 3 km/h",
+          "Um etwa 10 km/h",
+          "Um etwa 20 km/h"
+        ],
+        "answer": 0,
+        "reveal": "Das Tempo fiel von 17,3 auf 14,3 Kilometer pro Stunde. Das sind rund 3 Kilometer pro Stunde weniger.",
+        "icon": "figure.walk"
+      },
+      "image": {
+        "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
+        "credit": "Reasons to be Cheerful",
+        "source": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-04",
+      "ressort": "welt",
+      "kicker": "São Paulo",
+      "headline": "Friseur in São Paulo schenkt Kindern maßgefertigte Haarteile",
+      "teaser": "Francisco Oliveira fertigt Haarteile für Kinder, die ihre Haare verloren haben. Die Familien zahlen nichts.",
+      "blocks": [
+        {
+          "type": "count",
+          "value": 60,
+          "icon": "person.3.fill",
+          "caption": "Kinder bekamen seit der Ehrung Ende 2025 ein Haarteil von ihm"
+        },
+        {
+          "type": "bigNumber",
+          "value": "1.000",
+          "unit": "US-Dollar",
+          "caption": "kostet nach seiner Schätzung ein Haarteil, das er selbst bezahlt",
+          "icon": "banknote.fill"
+        },
+        {
+          "type": "background",
+          "title": "Jedes Teil ist ein Unikat",
+          "text": "Oliveira fertigt jedes Haarteil nach den genauen Maßen des Kindes. Gründe für den Haarverlust sind meist Verbrennungen, aber auch Alopezie oder Unfälle. Er arbeitet auch an Schaufensterpuppen, damit Kinder nicht in den Salon kommen müssen."
+        }
+      ],
+      "whyGood": "Kinder, die wegen ihres Aussehens gehänselt wurden, gewinnen Mut zurück und gehen wieder unter Leute. Ein Friseur zeigt, wie viel ein einzelner Beruf bewirken kann.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+          "language": "Englisch"
+        }
+      ],
+      "score": 7,
+      "country": "BR",
+      "terms": [
+        {
+          "term": "Alopezie",
+          "text": "Das ist eine Krankheit, bei der Haare ausfallen. Dann bleiben an manchen Stellen oder am ganzen Kopf keine Haare mehr."
+        }
+      ],
+      "guess": {
+        "question": "Was kostet ein einzelnes maßgefertigtes Haarteil für ein Kind ungefähr?",
+        "options": [
+          "100 US-Dollar",
+          "1.000 US-Dollar",
+          "10.000 US-Dollar"
+        ],
+        "answer": 1,
+        "reveal": "Nach Oliveiras Schätzung kostet ein Haarteil etwa 1.000 US-Dollar für Entwurf, Arbeit und Material.",
+        "icon": "scissors"
+      },
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-by-Francisco-Oliveira.jpg",
+        "credit": "Good News Network",
+        "source": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-05",
+      "ressort": "kueche",
+      "kicker": "Köln",
+      "headline": "In Köln kochen echte Omas für fremde Gäste",
+      "teaser": "Im Lokal „Omagerichte“ steht jeden Abend eine andere Oma am Herd. Die Gäste essen gemeinsam an großen Tafeln.",
+      "blocks": [
+        {
+          "type": "count",
+          "value": 7,
+          "icon": "person.fill",
+          "caption": "Omas kochen derzeit abwechselnd im Lokal"
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Das Element „Brüssel“ ist 39 m lang, 47 m breit und 13 m hoch.",
-            "Im Keller steht Technik für Strom, Luft und Wasser.",
-            "Zwei Pontons senken es auf den Millimeter genau ab."
+            "Jeden Abend kocht eine andere Oma ihr Lieblingsgericht.",
+            "Gegessen wird an großen Tafeln, aus Schüsseln zum Weiterreichen.",
+            "Gäste buchen vorab, so wird weniger Essen weggeworfen."
           ],
           "icons": [
-            "building.columns.fill",
-            "bolt.fill",
-            "ferry.fill"
+            "fork.knife",
+            "person.3.fill",
+            "leaf.fill"
           ]
+        },
+        {
+          "type": "background",
+          "title": "Warum „Oma“?",
+          "text": "Für Gründer Axel Brinkmann ist Oma kein Alter, sondern ein Synonym für Menschen mit Herz, Haltung und Geschichte. Wichtig sind die Kochkünste und die Lust auf Gespräche mit den Gästen."
         }
       ],
-      "whyGood": "Die neue Bauweise macht den langen Tunnel sicherer und leichter zu warten. Ingenieure haben dafür eine Lösung entwickelt, die es bisher nirgends gab.",
+      "whyGood": "Ältere Menschen werden hier gebraucht und geschätzt, und Fremde kommen am Tisch ins Gespräch. Außerdem landet weniger Essen im Müll.",
       "honestNote": null,
       "sources": [
         {
-          "name": "ingenieur.de",
-          "url": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
+          "name": "DW",
+          "url": "https://www.dw.com/de/keine-lust-auf-fast-food-hier-kocht-oma/a-80251038?maca=de-rss-de-all-1119-xml-mrss",
+          "language": "Deutsch"
+        }
+      ],
+      "score": 7,
+      "country": "DE",
+      "terms": [],
+      "guess": {
+        "question": "Wie viele verschiedene Omas wechseln sich im Kölner Lokal derzeit am Herd ab?",
+        "options": [
+          "3",
+          "7",
+          "20"
+        ],
+        "answer": 1,
+        "reveal": "Sieben Omas kochen derzeit abwechselnd, jeden Abend eine andere.",
+        "icon": "fork.knife"
+      },
+      "image": {
+        "url": "https://static.dw.com/image/80248420_6.jpg",
+        "credit": "DW",
+        "source": "https://www.dw.com/de/keine-lust-auf-fast-food-hier-kocht-oma/a-80251038?maca=de-rss-de-all-1119-xml-mrss",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-06",
+      "ressort": "design",
+      "kicker": "Barrierefreiheit",
+      "headline": "Tastbare Karten helfen blinden Menschen auf öffentlichen Toiletten",
+      "teaser": "Bhavya Shah ist blind und hat GuideDot mitgegründet. Ein Tastplan und eine Ansage zeigen, wo in der Toilette was ist.",
+      "blocks": [
+        {
+          "type": "count",
+          "value": 20,
+          "icon": "building.2.fill",
+          "caption": "Organisationen in acht Bundesstaaten arbeiten schon mit GuideDot zusammen"
+        },
+        {
+          "type": "steps",
+          "title": "So funktioniert GuideDot",
+          "items": [
+            "Der Betreiber schickt ein kurzes Video von der leeren Toilette.",
+            "Daraus entsteht ein tastbarer Grundriss mit Brailleschrift.",
+            "Ein Tipp mit dem Handy an die Karte startet die Ansage der Details."
+          ],
+          "icons": [
+            "phone.fill",
+            "hand.thumbsup.fill",
+            "antenna.radiowaves.left.and.right"
+          ]
+        },
+        {
+          "type": "bigNumber",
+          "value": "250",
+          "unit": "US-Dollar",
+          "caption": "kostet eine Karte pro Toilette mindestens",
+          "icon": "banknote.fill"
+        }
+      ],
+      "whyGood": "Blinde Menschen finden sich auf öffentlichen Toiletten leichter allein zurecht. Eine einfache Idee schafft so mehr Selbstständigkeit und Würde.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "My Modern Met",
+          "url": "https://mymodernmet.com/guidedot-tactile-maps-restrooms/?adt_ei={{ subscriber.email_address }}",
+          "language": "Englisch"
+        }
+      ],
+      "score": 7,
+      "country": "US",
+      "terms": [
+        {
+          "term": "Brailleschrift",
+          "text": "Das ist eine Schrift aus kleinen Punkten, die man mit den Fingern ertasten kann. Blinde Menschen lesen damit."
+        }
+      ],
+      "guess": {
+        "question": "Woraus entsteht die tastbare Karte einer Toilette?",
+        "options": [
+          "Aus einem Handyvideo",
+          "Aus einem 3D-Scan per Drohne",
+          "Aus alten Bauplänen"
+        ],
+        "answer": 0,
+        "reveal": "Betreiber filmen die leere Toilette mit dem Smartphone, und daraus entsteht der tastbare Plan.",
+        "icon": "map.fill"
+      },
+      "image": {
+        "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/guidedot-tactile-maps-public-restrooms-thumbnail.jpg",
+        "credit": "My Modern Met",
+        "source": "https://mymodernmet.com/guidedot-tactile-maps-restrooms/?adt_ei={{ subscriber.email_address }}",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-07",
+      "ressort": "natur",
+      "kicker": "Cambridge",
+      "headline": "Darwins Stammbaum des Lebens wird ein Garten in Cambridge",
+      "teaser": "Am College, an dem Darwin studierte, entsteht ein Garten nach seiner berühmten Skizze. Die Wege folgen den Linien des Bildes.",
+      "blocks": [
+        {
+          "type": "facts",
+          "title": null,
+          "items": [
+            "Die Wege folgen den Linien von Darwins Skizze.",
+            "Manche Wege enden in riesigen Blumentöpfen. Sie stehen für ausgestorbene Arten.",
+            "Die Pflanzen sind trockenheitsfest. Es gibt keine Bewässerungsanlage."
+          ],
+          "icons": [
+            "map.fill",
+            "leaf.fill",
+            "drop.fill"
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": null,
+          "items": [
+            {
+              "year": "1835",
+              "text": "Darwin entdeckt den Strauch Berberis darwinii."
+            },
+            {
+              "year": "1837",
+              "text": "Darwin zeichnet seinen „Baum des Lebens“ in ein Notizbuch."
+            },
+            {
+              "year": "2022",
+              "text": "Das gestohlene Notizbuch taucht in einer pinkfarbenen Geschenktasche wieder auf."
+            }
+          ]
+        }
+      ],
+      "whyGood": "Aus einer Skizze über die Entwicklung des Lebens wird ein Ort zum Nachdenken über das Artensterben. Zugleich bekommt das College einen Garten, der mit Trockenheit zurechtkommt.",
+      "honestNote": "Der Garten wird erst im nächsten Frühjahr ganz bepflanzt sein.",
+      "sources": [
+        {
+          "name": "Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "GB",
+      "terms": [
+        {
+          "term": "Evolution",
+          "text": "So nennt man die langsame Veränderung von Pflanzen und Tieren über sehr viele Generationen. Dabei entstehen neue Arten."
+        }
+      ],
+      "guess": {
+        "question": "Wie lange war Darwins Notizbuch mit der Skizze verschwunden?",
+        "options": [
+          "Etwa zwei Jahre",
+          "Mehr als 20 Jahre",
+          "Fast 100 Jahre"
+        ],
+        "answer": 1,
+        "reveal": "Das gestohlene Notizbuch fehlte über zwei Jahrzehnte und tauchte 2022 anonym in einer Bibliothek auf.",
+        "icon": "book.fill"
+      },
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/e50827b7c6035488aadce8154ebe9526c9d86d5c/131_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=15d068dad75d612206114ca6df7f4f02",
+        "credit": "Guardian Science",
+        "source": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-08",
+      "ressort": "gesundheit",
+      "kicker": "Exeter",
+      "headline": "Neue genetische Ursache für Diabetes bei Babys entdeckt",
+      "teaser": "Forschende fanden die Ursache in einem Teil des Erbguts, der lange kaum beachtet wurde. Das könnte auch helfen, Typ-1-Diabetes besser zu verstehen.",
+      "blocks": [
+        {
+          "type": "count",
+          "value": 19,
+          "icon": "person.fill",
+          "caption": "Kinder mit Diabetes zeigten Veränderungen in genau diesen beiden Genen"
+        },
+        {
+          "type": "bigNumber",
+          "value": "800",
+          "unit": "Gene",
+          "caption": "werden durch die Veränderungen gestört, viele davon hängen mit dem Immunsystem zusammen",
+          "icon": "atom"
+        },
+        {
+          "type": "background",
+          "title": "Das übersehene Erbgut",
+          "text": "Die meiste Forschung schaut auf Gene, die Bauanleitungen für Eiweiße enthalten. Die beiden neuen Gene bilden stattdessen RNA. Sie hilft, andere Gene zu steuern und das Erbgut richtig zu lesen."
+        }
+      ],
+      "whyGood": "Familien mit seltenen Erkrankungen bekommen vielleicht eher eine Erklärung. Außerdem könnte der Fund neue Wege für Medikamente gegen Typ-1-Diabetes zeigen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "ScienceDaily Health",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "GB",
+      "terms": [
+        {
+          "term": "RNA",
+          "text": "RNA ist ein Baustoff in unseren Zellen. Sie hilft zum Beispiel dabei, Gene an- und abzuschalten und die Bauanleitungen im Erbgut zu lesen."
+        }
+      ],
+      "guess": {
+        "question": "Wie viele andere Gene stören die Veränderungen in den zwei Genen etwa?",
+        "options": [
+          "Etwa 8",
+          "Etwa 80",
+          "Etwa 800"
+        ],
+        "answer": 2,
+        "reveal": "Rund 800 weitere Gene arbeiten durch die Veränderungen nicht mehr normal, viele davon im Immunsystem.",
+        "icon": "atom"
+      },
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
+        "credit": "ScienceDaily Health",
+        "source": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-09",
+      "ressort": "autos",
+      "kicker": "Dänemark",
+      "headline": "Dänemark kauft fast keine neuen Benziner mehr",
+      "teaser": "Bei privaten Neuwagen spielt der Benziner kaum noch eine Rolle. Das Ziel für 2030 hat das Land schon 2026 erreicht.",
+      "blocks": [
+        {
+          "type": "share",
+          "value": 98,
+          "label": "der privaten Neuwagen fahren elektrisch",
+          "caption": "Zu Jahresbeginn waren es noch 94 Prozent. Nur Norwegen steht ähnlich gut da."
+        },
+        {
+          "type": "comparison",
+          "title": "Elektroautos auf Dänemarks Straßen",
+          "before": {
+            "label": "2020",
+            "value": 32000,
+            "display": "rund 32.000"
+          },
+          "after": {
+            "label": "Heute",
+            "value": 777000,
+            "display": "777.000"
+          }
+        }
+      ],
+      "whyGood": "Dänemark zeigt, dass ein klares Ziel Wirkung hat, wenn man daran festhält. Jedes neue Elektroauto ersetzt einen Verbrenner auf der Straße.",
+      "honestNote": "Bei allen Neuwagen zusammen, auch bei Firmenwagen, liegt der Elektroanteil bei 90 Prozent.",
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+          "language": "Englisch"
+        },
+        {
+          "name": "electrive",
+          "url": "https://www.electrive.net/2026/12/21/daenemark-erreicht-elektroauto-ziel-fuer-2030-drei-jahre-frueher-als-geplant/",
           "language": "Deutsch"
         }
       ],
       "score": 6,
       "country": "DK",
-      "terms": [
-        {
-          "term": "Absenktunnel",
-          "text": "Ein Tunnel aus fertigen Betonteilen. Man bringt sie schwimmend zur Baustelle und senkt sie in einen Graben im Meeresboden."
-        },
-        {
-          "term": "Pontons",
-          "text": "Pontons sind schwimmende Plattformen. Sie halten die schweren Tunnelteile und lassen sie langsam ins Wasser ab."
-        }
-      ],
+      "terms": [],
       "guess": {
-        "question": "Wie lang wird der Fehmarnbelt-Tunnel zwischen Dänemark und Deutschland?",
+        "question": "Wie viele Elektroautos fuhren 2020 in Dänemark, als das Ziel für 2030 beschlossen wurde?",
         "options": [
-          "8 Kilometer",
-          "18 Kilometer",
-          "48 Kilometer"
+          "rund 3.000",
+          "rund 32.000",
+          "rund 320.000"
         ],
         "answer": 1,
-        "reveal": "Der Tunnel wird rund 18 Kilometer lang und damit der längste Absenktunnel der Welt.",
-        "icon": "ferry.fill"
+        "reveal": "Es waren rund 32.000. Heute fahren 777.000 Elektroautos auf Dänemarks Straßen.",
+        "icon": "bolt.car.fill"
       },
       "image": {
-        "url": "https://www.ingenieur.de/wp-content/uploads/2026/12/IVY-SPE-dec.-2026.jpg",
-        "credit": "ingenieur.de",
-        "source": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&strip=all&resize=1200,628",
+        "credit": "Electrek",
+        "source": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-06",
-      "ressort": "design",
-      "kicker": "Design",
-      "headline": "Schrank mit Eckentüren wechselt je nach Stellung sein Fach",
-      "teaser": "Georgi Djongarski hat den Schrank d=I entworfen. Zwei verbundene Türen schließen je nach Stellung ein anderes Fach.",
-      "blocks": [
-        {
-          "type": "facts",
-          "title": null,
-          "items": [
-            "Schrank aus gebürstetem Aluminium und poliertem Edelstahl",
-            "Ein Rohrrahmen aus Edelstahl trägt den ganzen Schrank",
-            "Zwei Türen treffen sich an den Ecken und drehen um eine Achse"
-          ],
-          "icons": [
-            "hammer.fill",
-            "wrench.and.screwdriver.fill",
-            "gearshape.fill"
-          ]
-        },
-        {
-          "type": "steps",
-          "title": "So funktioniert der Schrank",
-          "items": [
-            "Die beiden Türen sind an den Ecken miteinander verbunden.",
-            "Sie drehen sich um eine gemeinsame Achse und gleiten am Rohrrahmen entlang.",
-            "So wird entweder das waagrechte oder das senkrechte Fach geschlossen."
-          ],
-          "icons": [
-            "lock.fill",
-            "gearshape.fill",
-            "house.fill"
-          ]
-        }
-      ],
-      "whyGood": "Ein kluger Mechanismus macht aus einem einfachen Schrank ein Möbel, das sich dem Bedarf anpasst. Gutes Design kann so aus wenigen Teilen viel Nutzen ziehen.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "designboom",
-          "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": null,
-      "terms": [
-        {
-          "term": "Edelstahl",
-          "text": "Edelstahl ist ein Metall, das kaum rostet. Man kann es glänzend polieren."
-        }
-      ],
-      "guess": {
-        "question": "Wie viele Türen hat der Schrank d=I, um seine Fächer zu wechseln?",
-        "options": [
-          "Eine",
-          "Zwei",
-          "Sechs"
-        ],
-        "answer": 1,
-        "reveal": "Zwei Türen sind an den Ecken verbunden und schließen je nach Stellung das waagrechte oder senkrechte Fach.",
-        "icon": "sofa.fill"
-      },
-      "gallery": true,
-      "image": {
-        "url": "https://www.designboom.com/twitterimages/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-1200.jpg",
-        "credit": "designboom",
-        "source": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-07",
-      "ressort": "dekoration",
-      "kicker": "Sun Valley",
-      "headline": "Ski-Chalet aus den 1980ern bleibt Ski-Chalet, nur schöner",
-      "teaser": "Ein Designbüro baut ein altes Ferienhaus in Idaho um. Es bewahrt die alten Details und macht das Haus heller und praktischer.",
-      "blocks": [
-        {
-          "type": "share",
-          "value": 95,
-          "label": "der Möbel sind Vintage",
-          "caption": "Fast alle Möbel stammen aus früheren Jahrzehnten und geben dem Haus seinen Retro-Charme."
-        },
-        {
-          "type": "bigNumber",
-          "value": "325",
-          "unit": "Quadratmeter",
-          "caption": "groß ist das Haus, das nach dem Umbau heller und besser aufgeteilt ist",
-          "icon": "house.fill"
-        },
-        {
-          "type": "count",
-          "value": 2,
-          "icon": "fork.knife",
-          "caption": "Küchen hat das Haus für Familie und Gäste"
-        }
-      ],
-      "whyGood": "Das Haus wurde nicht abgerissen oder glatt modernisiert. Seine Besonderheiten bleiben erhalten, und gebrauchte Möbel bekommen ein neues Zuhause.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Homes & Gardens",
-          "url": "https://www.homesandgardens.com/houses/inside-yond-interiors-retro-ski-house",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Vintage",
-          "text": "So nennt man schöne Dinge, die schon einige Jahrzehnte alt sind, zum Beispiel Möbel aus früheren Zeiten."
-        }
-      ],
-      "guess": {
-        "question": "Wie viel der Möbel in diesem Ski-Chalet ist gebraucht und alt?",
-        "options": [
-          "Etwa 15 Prozent",
-          "Etwa 50 Prozent",
-          "Etwa 95 Prozent"
-        ],
-        "answer": 2,
-        "reveal": "Rund 95 Prozent der Möbel sind Vintage. Das Designbüro suchte sie gezielt für den Retro-Look aus.",
-        "icon": "sofa.fill"
-      },
-      "gallery": true,
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/PiA8Jsftmb2g7GwPMmZcYm-2560-80.jpg",
-        "credit": "Homes & Gardens",
-        "source": "https://www.homesandgardens.com/houses/inside-yond-interiors-retro-ski-house",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-08",
+      "id": "2026-12-22-10",
       "ressort": "sport",
-      "kicker": "NFL",
-      "headline": "Chuba Hubbard schreibt NFL-Geschichte",
-      "teaser": "Der Kanadier Chuba Hubbard spielt bei den Carolina Panthers eine historische Saison und bricht einen sehr alten NFL-Rekord.",
+      "kicker": "Handball",
+      "headline": "Deutsche Handballerinnen holen EM-Silber",
+      "teaser": "Im Finale gegen Frankreich reicht es nicht zum Titel. Trotzdem steht das Team zum zweiten Mal innerhalb eines Jahres im Endspiel.",
       "blocks": [
         {
           "type": "bigNumber",
-          "value": "19",
-          "unit": "Touchdowns",
-          "caption": "gelangen Chuba Hubbard in dieser Saison. So viele schaffte noch kein Spieler, der außerhalb der USA geboren wurde.",
+          "value": "430.000",
+          "unit": "Euro",
+          "caption": "Rekordprämie zahlte der Deutsche Handballbund der Mannschaft für Silber",
           "icon": "trophy.fill"
         },
         {
-          "type": "facts",
-          "title": null,
+          "type": "timeline",
+          "title": "Deutschlands Frauen im Handball",
           "items": [
-            "Hubbard ist Running Back bei den Carolina Panthers.",
-            "Er kommt aus Kanada.",
-            "Er brach einen NFL-Rekord, der 81 Jahre alt war."
-          ],
-          "icons": [
-            "figure.run",
-            "globe.americas.fill",
-            "medal.fill"
+            {
+              "year": "1993",
+              "text": "Deutschland wird Weltmeister."
+            },
+            {
+              "year": "1994",
+              "text": "Silber bei der Europameisterschaft."
+            },
+            {
+              "year": "2025",
+              "text": "Silber bei der Heim-WM."
+            },
+            {
+              "year": "2026",
+              "text": "Silber bei der EM, das Finale in Kattowitz geht gegen Frankreich verloren."
+            }
           ]
         }
       ],
-      "whyGood": "Ein Spieler aus Kanada schreibt NFL-Geschichte und bricht einen Rekord, der fast ein Jahrhundert überdauert hat. Das zeigt, wie weit Talent aus aller Welt im US-Sport kommen kann.",
+      "whyGood": "Zwei Finals in zwölf Monaten zeigen, dass Deutschlands Handballerinnen in der Spitze angekommen sind. Auch der Nachwuchs wächst nach: Die U16 und die U20 wurden 2026 Weltmeister.",
       "honestNote": null,
       "sources": [
         {
-          "name": "kicker",
-          "url": "https://www.kicker.de/internationaler-rekord-hubbard-schreibt-nfl-geschichte-1283074/artikel#omrss",
+          "name": "DW",
+          "url": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-xml-mrss",
           "language": "Deutsch"
         }
       ],
       "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Touchdown",
-          "text": "Ein Touchdown ist der wichtigste Punktgewinn im American Football. Ein Team bekommt ihn, wenn es den Ball in die gegnerische Endzone trägt oder dort fängt."
-        },
-        {
-          "term": "Running Back",
-          "text": "Ein Running Back ist ein Spieler im American Football. Er bekommt den Ball oft zugespielt und rennt damit durch die Abwehr des Gegners."
-        }
-      ],
+      "country": "DE",
+      "terms": [],
       "guess": {
-        "question": "Wie viele Touchdowns erzielte Hubbard in dieser Saison?",
+        "question": "Wie hoch war die Rekordprämie des Handballbunds für die Silbermannschaft?",
         "options": [
-          "9",
-          "19",
-          "49"
+          "43.000 Euro",
+          "430.000 Euro",
+          "4,3 Millionen Euro"
         ],
         "answer": 1,
-        "reveal": "Es waren 19 Touchdowns. Das ist Bestmarke für Spieler, die außerhalb der USA geboren wurden.",
+        "reveal": "Der Deutsche Handballbund belohnte das Team mit einer Rekordprämie von 430.000 Euro.",
         "icon": "trophy.fill"
       },
-      "image": null
-    },
-    {
-      "id": "2026-12-21-09",
-      "ressort": "film",
-      "kicker": "Filmklassiker",
-      "headline": "„Ist das Leben nicht schön?“ wird 80 Jahre alt",
-      "teaser": "Der Weihnachtsfilm von Frank Capra feiert Jubiläum. Zwei frühere Kinderdarsteller erzählen, wie es am Set war und warum der Film bis heute berührt.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "80",
-          "unit": "Jahre",
-          "caption": "ist die Premiere von „It’s a Wonderful Life“ in New York her, und Menschen schauen den Film noch immer.",
-          "icon": "film.fill"
-        },
-        {
-          "type": "timeline",
-          "title": "Der Weg des Films",
-          "items": [
-            {
-              "year": "1946",
-              "text": "Premiere im Globe Theatre in New York am 20. Dezember."
-            },
-            {
-              "year": "Mitte der 1970er",
-              "text": "Das Urheberrecht wird nicht erneuert. Fernsehsender zeigen den Film ohne Gebühren."
-            },
-            {
-              "year": "2026",
-              "text": "Der 80. Jahrestag der Premiere wird gefeiert."
-            }
-          ]
-        },
-        {
-          "type": "quote",
-          "text": "Ich reise für den Film und möchte die Botschaften verbreiten, die Frank Capra hineingelegt hat.",
-          "author": "Karolyn Grimes, spielte als Kind die kleine Zuzu"
-        }
-      ],
-      "whyGood": "Ein Film über Freundschaft und Zusammenhalt berührt auch nach 80 Jahren noch Menschen auf der ganzen Welt. Und die, die als Kinder dabei waren, erzählen die Geschichte weiter.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Guardian Film",
-          "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Urheberrecht",
-          "text": "Das Urheberrecht legt fest, wer ein Werk nutzen darf. Wer es zeigen will, muss meist dafür bezahlen."
-        }
-      ],
-      "guess": {
-        "question": "Warum lief der Film ab den 1970ern so oft im US-Fernsehen?",
-        "options": [
-          "Er gewann fünf Oscars",
-          "Sender mussten dafür nichts zahlen",
-          "Capra schenkte ihn den Sendern"
-        ],
-        "answer": 1,
-        "reveal": "Das Urheberrecht wurde nicht erneuert, also zeigten die Sender den Film gratis, wieder und wieder.",
-        "icon": "tv.fill"
-      },
       "image": {
-        "url": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/2_0_5117_4095/master/5117.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b211fd8b0e68f09a47f18ff09059c94",
-        "credit": "Guardian Film",
-        "source": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "url": "https://static.dw.com/image/80269985_6.jpg",
+        "credit": "DW",
+        "source": "https://www.dw.com/de/em-silber-stolz-und-strukturprobleme-deutschlands-frauen-handball/a-80269597?maca=de-rss-de-all-1119-xml-mrss",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-10",
-      "ressort": "serien",
-      "kicker": "Serien",
-      "headline": "Mary Bennet bekommt ein Weihnachtsspecial bei der BBC",
-      "teaser": "Die Serie „The Other Bennet Sister“ geht weiter. Drei neue Folgen erzählen, wie es nach der Hochzeit mit Mary und Tom Hayward weitergeht.",
+      "id": "2026-12-22-11",
+      "ressort": "film",
+      "kicker": "Kino",
+      "headline": "Kino-Mitarbeiter bastelt Filmszene aus Papier, Disney lenkt ein",
+      "teaser": "Ein Mitarbeiter eines kleinen Kinos in New York spielte eine Szene mit Papierfiguren nach. Das Video wurde zum Hit.",
       "blocks": [
         {
           "type": "bigNumber",
-          "value": "7,3",
-          "unit": "Millionen",
-          "caption": "Menschen sahen die erste Staffel in den ersten 28 Tagen.",
+          "value": "9,8",
+          "unit": "Mio. Aufrufe",
+          "caption": "hat das selbstgebastelte Video auf Instagram bisher erreicht",
           "icon": "tv.fill"
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Das Special heißt „Becoming Mrs Hayward“ und hat drei Folgen.",
-            "Alle Folgen sind im BBC iPlayer abrufbar.",
-            "Mary stellt sich beim Wiedersehen in Netherfield Park der Vergangenheit."
+            "Joshua Mekeel arbeitet im Crown City Cinemas in Cortland, New York",
+            "Er baute die Szene mit Farbdrucker und Papierfiguren nach",
+            "Disney zeigt die Szene nun in allen Vorstellungen des Films"
           ],
           "icons": [
-            "film.fill",
-            "tv.fill",
-            "house.fill"
+            "person.fill",
+            "scissors",
+            "film.fill"
           ]
         },
         {
           "type": "background",
-          "title": "Wer ist Mary Bennet?",
-          "text": "Mary ist die mittlere der fünf Bennet-Schwestern in Jane Austens „Stolz und Vorurteil“. Dort wird sie oft übersehen. Die Serie erzählt nun ihre eigene Geschichte."
+          "title": "Worum ging es?",
+          "text": "Disney wollte die Szene nach dem Abspann zuerst nur in Kinosälen mit dem Format Infinity Vision zeigen. Kleine Kinos haben solche Säle oft nicht. Nach dem Protest änderte Disney den Plan."
         }
       ],
-      "whyGood": "Eine kaum beachtete Romanfigur steht jetzt im Mittelpunkt. Die Serie kam beim Publikum gut an und wurde als beste neue Dramaserie Großbritanniens ausgezeichnet.",
+      "whyGood": "Eine kleine Idee mit Humor hat viel bewirkt. Jetzt können Menschen auch in kleinen Orten die ganze Szene im Kino sehen.",
       "honestNote": null,
       "sources": [
         {
-          "name": "Serienjunkies",
-          "url": "https://www.serienjunkies.de/news/serien/98-bei-kritikern-eine-der-besten-serien-des-jahres-gibt-heute-einen-nachschlag-94642711.html",
-          "language": "Deutsch"
+          "name": "Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+          "language": "Englisch"
         }
       ],
       "score": 6,
-      "country": "GB",
+      "country": "US",
       "terms": [
         {
-          "term": "Special",
-          "text": "Ein Special ist eine besondere Folge oder Folgenreihe außerhalb der normalen Staffel, zum Beispiel zu Weihnachten."
+          "term": "Infinity Vision",
+          "text": "Das ist ein besonderes Format für große Kinosäle. Nicht jedes Kino hat solche Säle."
         }
       ],
       "guess": {
-        "question": "Wie viele Menschen sahen die erste Staffel in den ersten 28 Tagen?",
+        "question": "Wie oft wurde das Papier-Video auf Instagram ungefähr angesehen?",
         "options": [
-          "730.000",
-          "7,3 Millionen",
-          "73 Millionen"
+          "Etwa 98.000 Mal",
+          "Etwa 980.000 Mal",
+          "Etwa 9,8 Millionen Mal"
         ],
-        "answer": 1,
-        "reveal": "In Großbritannien schauten in den ersten 28 Tagen 7,3 Millionen Menschen zu.",
-        "icon": "tv.fill"
+        "answer": 2,
+        "reveal": "Das Video hat mehr als 9,8 Millionen Aufrufe und 1,2 Millionen Likes.",
+        "icon": "film.fill"
       },
       "image": {
-        "url": "https://www.serienjunkies.de/assets/images/45/282/45282272-the-other-bennet-sister-3Gef.jpg",
-        "credit": "Serienjunkies",
-        "source": "https://www.serienjunkies.de/news/serien/98-bei-kritikern-eine-der-besten-serien-des-jahres-gibt-heute-einen-nachschlag-94642711.html",
+        "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050-H-2026.jpg?w=1296&h=730&crop=1",
+        "credit": "Hollywood Reporter",
+        "source": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-11",
-      "ressort": "fotografie",
-      "kicker": "Calgary",
-      "headline": "Neun Hunde werden in Calgary zu 3D-Schneekugeln",
-      "teaser": "Ein Studio in Kanada fotografiert Hunde mit sechs Kameras. Daraus entstehen kurze Weihnachtsvideos, in denen man um die Tiere herumfliegt.",
+      "id": "2026-12-22-12",
+      "ressort": "bildung",
+      "kicker": "Wien",
+      "headline": "Studierende und Menschen mit Behinderung entwickeln Alltagshilfen",
+      "teaser": "Im Projekt NEST der Hochschule Campus Wien tüfteln Studierende mit Menschen mit Behinderung an neuer Technik für den Alltag.",
       "blocks": [
         {
           "type": "count",
-          "value": 9,
-          "icon": "pawprint.fill",
-          "caption": "Hunde sind die Stars der Weihnachtsfotobox"
+          "value": 19,
+          "icon": "graduationcap.fill",
+          "caption": "befragte Studierende sagen, dass ihre Motivation durch NEST gestiegen ist"
         },
         {
-          "type": "bigNumber",
-          "value": "13",
-          "unit": "Sekunden",
-          "caption": "dauert jedes Video mit Schnee, Funkeln und bewegter Kamera",
-          "icon": "clock.fill"
+          "type": "facts",
+          "title": null,
+          "items": [
+            "Studierende aus Gesundheit und Technik arbeiten im Team",
+            "Menschen mit Behinderung sagen, was ihnen im Alltag hilft",
+            "Prototypen: Trinkhilfe, Texteingabe, Einkaufskorb für Rollstühle"
+          ],
+          "icons": [
+            "person.3.fill",
+            "lightbulb.fill",
+            "wrench.and.screwdriver.fill"
+          ]
         },
         {
           "type": "background",
-          "title": "So entsteht das Bild",
-          "text": "Die Technik heißt 3D Gaussian Splatting. Aus Fotos von mehreren Seiten baut die Software eine 3D-Szene. Eine virtuelle Kamera kann dann durch sie fliegen. Der Hund stammt aus echten Fotos, nicht aus einer KI."
+          "title": "Was heißt NEST?",
+          "text": "NEST steht für „New Everyday Supportive Technology“. Lehrende begleiten die Teams als Mentorinnen und Mentoren. Die Lernpartner bringen ihre eigenen Erfahrungen ein."
         }
       ],
-      "whyGood": "Ein Hund muss nicht stillhalten, damit man ihn von allen Seiten sieht. Sechs Kameras fangen den Moment ein, und am Ende steht ein Video, das man gleich teilen kann.",
-      "honestNote": "Sechs Kameras sehen nicht jede Seite eines Hundes, die 3D-Szene ist eine Annäherung.",
+      "whyGood": "Hilfsmittel entstehen dort, wo man den Bedarf wirklich kennt: gemeinsam mit den Menschen, die sie nutzen. Die Studierenden lernen dabei, was im Alltag zählt.",
+      "honestNote": "Einige der Prototypen, etwa der Einkaufskorb und die Reißverschlusshilfe, sind noch in Arbeit.",
       "sources": [
         {
-          "name": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
-          "language": "Englisch"
+          "name": "futurezone",
+          "url": "https://futurezone.at/science/hochschule-campus-wien-nest-unterstuetzung-menschen-mit-behinderung/403211724",
+          "language": "Deutsch"
         }
       ],
       "score": 6,
-      "country": "CA",
+      "country": "AT",
       "terms": [
         {
-          "term": "Gaussian Splatting",
-          "text": "Eine Technik, die aus vielen Fotos eine 3D-Szene baut. Die Szene besteht aus vielen kleinen farbigen Punkten, die zusammen das Bild ergeben."
-        }
-      ],
-      "guess": {
-        "question": "Wie viele Kameras nutzt das große Studio von GravityB, um Haustiere als 3D-Figuren zu fotografieren?",
-        "options": [
-          "Etwa 9",
-          "Etwa 30",
-          "Mehr als 90"
-        ],
-        "answer": 2,
-        "reveal": "Das große Studio arbeitet mit mehr als 90 Spiegelreflexkameras, die ein Tier von allen Seiten aufnehmen.",
-        "icon": "camera.fill"
-      },
-      "gallery": true,
-      "image": {
-        "url": "https://petapixel.com/assets/uploads/2026/12/eric-pare-christmas-dogs-header.jpg",
-        "credit": "PetaPixel",
-        "source": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-12",
-      "ressort": "lifestyle",
-      "kicker": "Melbourne",
-      "headline": "Eine Weihnachtskarte für den Tramfahrer",
-      "teaser": "Eine junge Frau klopfte an die Fahrerkabine und überreichte eine Karte. Der Fahrer denkt auch Jahre nach seinem Ruhestand gern daran.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "40",
-          "unit": "Jahre",
-          "caption": "fuhr er Tram. Diese Karte blieb ihm besonders in Erinnerung.",
-          "icon": "tram.fill"
+          "term": "Prototypen",
+          "text": "Ein Prototyp ist ein erstes Modell einer Erfindung. Man testet damit, ob die Idee im Alltag funktioniert."
         },
         {
-          "type": "quote",
-          "text": "Ich fühlte mich anerkannt.",
-          "author": "Tramfahrer aus Melbourne, seit 2019 im Ruhestand"
+          "term": "Tremor",
+          "text": "Tremor ist ein Zittern, das man nicht selbst steuern kann. Es kann zum Beispiel die Hände betreffen."
         }
       ],
-      "whyGood": "Ein kleines Dankeschön kann jemandem noch Jahre später viel bedeuten. Es kostet wenig und wird lange erinnert.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Guardian Lifestyle",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/kindness-of-strangers-i-drove-trams-for-40-years-a-passengers-christmas-card-is-one-of-my-fondest-memories",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "AU",
-      "terms": [],
       "guess": {
-        "question": "Wie lange arbeitete dieser Tramfahrer in Melbourne?",
+        "question": "Wie lange dauerte der Intensivworkshop „Innovation Challenge“ im Projekt?",
         "options": [
-          "15 Jahre",
-          "40 Jahre",
-          "60 Jahre"
+          "Zwei Tage",
+          "Zwei Wochen",
+          "Zwei Monate"
         ],
-        "answer": 1,
-        "reveal": "Er fuhr 40 Jahre lang Tram und ging 2019 in den Ruhestand.",
-        "icon": "tram.fill"
+        "answer": 0,
+        "reveal": "Der Workshop dauerte zwei Tage. Dabei entstanden eine Rechen-App und eine Eingabehilfe für Texte.",
+        "icon": "lightbulb.fill"
       },
       "image": {
-        "url": "https://i.guim.co.uk/img/media/453144bb0dc467a837d10aa4e7289a21ba961d12/0_0_3218_2574/master/3218.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f95020d96a9f550bb34335c067e3990d",
-        "credit": "Guardian Lifestyle",
-        "source": "https://www.theguardian.com/lifeandstyle/2026/dec/21/kindness-of-strangers-i-drove-trams-for-40-years-a-passengers-christmas-card-is-one-of-my-fondest-memories",
+        "url": "https://image.futurezone.at/images/facebook/9392212/nest_gruppenfoto.jpeg?versionId=3f242e4c1ed2",
+        "credit": "futurezone",
+        "source": "https://futurezone.at/science/hochschule-campus-wien-nest-unterstuetzung-menschen-mit-behinderung/403211724",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-k01",
+      "id": "2026-12-22-k01",
       "ressort": "kurioses",
-      "kicker": "Netzfund",
-      "headline": "Entwicklerin rettet vergessene Microsoft-Webseite von 2007",
-      "teaser": "Blanka Eszter Hooz hat die Adresse defyallchallenges.com entdeckt. Sie gehörte einst Microsoft und warb für Visual Studio. Die Entwicklerin sicherte sich die Domain und erzählt dort nun ihre Geschichte. Die Adresse auf alten Werbe-T-Shirts funktioniert wieder.",
+      "kicker": "Missouri",
+      "headline": "Das „Magic Potty“ bringt Nachbarn zum zehnten Mal zusammen",
+      "teaser": "In einem Viertel in Missouri gibt es eine ungewöhnliche Weihnachtstradition. Sie begann mit einer vergessenen mobilen Toilette. Nun kehrt das „Magic Potty“ zum zehnten Mal zurück.",
       "blocks": [],
-      "whyGood": "Aus einer verwaisten Adresse auf alten T-Shirts wurde wieder eine Seite mit Inhalt und einer netten Geschichte.",
+      "whyGood": "Aus einem vergessenen Gegenstand ist ein Brauch geworden, der die Nachbarschaft seit zehn Jahren verbindet.",
       "honestNote": null,
       "sources": [
         {
-          "name": "t3n",
-          "url": "https://t3n.de/news/domain-aus-2007-microsoft-1777940/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Domain",
-          "text": "Eine Domain ist die Adresse einer Webseite im Internet, zum Beispiel beispiel.de. Man kann sie registrieren und so für sich nutzen."
-        }
-      ],
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/12/microsoft-website.jpg?class=og",
-        "credit": "t3n",
-        "source": "https://t3n.de/news/domain-aus-2007-microsoft-1777940/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k02",
-      "ressort": "welt",
-      "kicker": "Wales",
-      "headline": "Wales: Die lange Dürre ist vorbei",
-      "teaser": "Die letzten Gebiete in Wales sind aus dem Dürrestatus in die Erholung gewechselt. Das betrifft den Nordosten und den oberen Severn. Die Umweltbehörde Natural Resources Wales sieht dank des Regens deutliche Verbesserungen bei Natur und Gewässern.",
-      "blocks": [],
-      "whyGood": "Nach dem heißesten Sommer seit Beginn der Aufzeichnungen erholen sich Flüsse, Böden und Natur in Wales.",
-      "honestNote": "Einige Grundwasserspiegel liegen noch tiefer als sonst und brauchen Zeit, um sich ganz zu erholen.",
-      "sources": [
-        {
-          "name": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "Grundwasser",
-          "text": "Grundwasser ist Wasser, das im Boden und im Gestein gespeichert ist. Aus ihm speisen sich Quellen und Flüsse, und es dient auch als Trinkwasser."
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
-        "credit": "BBC Science",
-        "source": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k03",
-      "ressort": "autos",
-      "kicker": "Frankreich",
-      "headline": "Frankreich bekommt 27 neue Loks für seine Nachtzüge",
-      "teaser": "Frankreich ersetzt alte Loks im Nachtzugnetz durch 27 neue Zweikraftloks von Stadler. Sie fahren mit Strom aus der Oberleitung und auf Strecken ohne Leitung mit Diesel. Ein Lokwechsel unterwegs ist so nicht mehr nötig. Die Zahl der Fahrgäste stieg seit 2022 um etwa 30 Prozent.",
-      "blocks": [],
-      "whyGood": "Nachtzüge werden in Frankreich beliebter und bekommen nun moderne Loks, die den Zug als Alternative zum Kurzstreckenflug stärken.",
-      "honestNote": "Die neuen Loks sollen erst bis 2030 im Einsatz sein.",
-      "sources": [
-        {
-          "name": "Electrek",
-          "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "FR",
-      "terms": [
-        {
-          "term": "Oberleitung",
-          "text": "Die Oberleitung ist das Stromkabel über den Gleisen. Elektrische Züge nehmen daraus ihre Energie auf."
-        }
-      ],
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/stadler_electric-train.jpg?quality=82&strip=all&resize=1200,628",
-        "credit": "Electrek",
-        "source": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k04",
-      "ressort": "technik",
-      "kicker": "St. Louis",
-      "headline": "Sender rettet 70 Jahre Stadtgeschichte aus der Cloud",
-      "teaser": "Der US-Sender Nine PBS hat 50 Terabyte Archivmaterial zurückbekommen. Der Zugang war blockiert, nachdem sein Cloudanbieter den Betrieb eingestellt hatte. Ein Gericht in Denver entschied für den Sender. Die Aufnahmen zeigen 70 Jahre Geschichte von St. Louis.",
-      "blocks": [],
-      "whyGood": "Unersetzliche Aufnahmen, etwa von der Flut von 1993 und aus der Coronazeit, sind wieder sicher beim Sender.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Terabyte",
-          "text": "Ein Terabyte sind rund eine Billion Byte. Das ist eine sehr große Datenmenge, zum Beispiel für viele Stunden Videomaterial."
-        }
-      ],
-      "image": {
-        "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/8/7/5/a6331a70b3_SLIDER-NinePBSSkyline-1920-a818b90ea6157704.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
-        "credit": "heise online",
-        "source": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k05",
-      "ressort": "wissenschaft",
-      "kicker": "Weltraum",
-      "headline": "Gaia-Daten liefern rund 4.000 neue Kandidaten für Exoplaneten",
-      "teaser": "Die Gaia-Kollaboration hat am 2. Dezember 2026 ihre vierte Datenveröffentlichung vorgestellt. Darin fanden Forschende etwa 4.000 neue Kandidaten für Planeten außerhalb unseres Sonnensystems. Das ist mehr als die Hälfte der bisher bekannten Kandidaten, die auf Bestätigung warten.",
-      "blocks": [],
-      "whyGood": "Ein einziger Datensatz erweitert die Suche nach fremden Welten auf einen Schlag um Tausende Kandidaten.",
-      "honestNote": "Alle Kandidaten müssen noch durch unabhängige Beobachtungen bestätigt werden.",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": null,
-      "terms": [
-        {
-          "term": "Exoplaneten",
-          "text": "Exoplaneten sind Planeten, die nicht um unsere Sonne kreisen, sondern um andere Sterne."
-        }
-      ],
-      "image": {
-        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/thousands-of-new-poten.jpg",
-        "credit": "Phys.org",
-        "source": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k06",
-      "ressort": "natur",
-      "kicker": "Kent",
-      "headline": "Kent: Uralter Wald wird Teil eines Naturreservats",
-      "teaser": "Die Kent Wildlife Trust hat den Wald South Bishops Den von Legacy Forestry gekauft. Er grenzt an die South Blean Woods, die die Organisation schon betreut. Nun gehört er zum Nachbarreservat. So bekommt die Natur mehr Raum.",
-      "blocks": [],
-      "whyGood": "Ein alter Wald wird geschützt und mit einem bestehenden Reservat verbunden, davon profitieren Tiere wie Schmetterlinge und Fledermäuse.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "GB",
-      "terms": [],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
-        "credit": "BBC Science",
-        "source": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k07",
-      "ressort": "zukunft",
-      "kicker": "Verpackung",
-      "headline": "Wasserflaschen aus Papier könnten Plastik ersetzen",
-      "teaser": "Forschende vom University College London haben Papier mit einer neuen Schicht überzogen. Daraus lassen sich Flaschen machen, die Wasser 28 Tage sicher halten und danach biologisch abbaubar sind. Für die Herstellung reicht gängige Technik.",
-      "blocks": [],
-      "whyGood": "Eine Flasche, die sich nach dem Gebrauch abbaut, könnte helfen, Plastikmüll in der Umwelt zu verringern.",
-      "honestNote": "Bisher zeigen die Ergebnisse Labortests.",
-      "sources": [
-        {
-          "name": "New Atlas",
-          "url": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "metallorganisches Gerüst",
-          "text": "Ein kristallines, schwammartiges Material mit winzigen Poren. Es besteht aus Metallteilchen, die durch organische Moleküle verbunden sind."
-        }
-      ],
-      "image": {
-        "url": "https://assets.newatlas.com/dims4/default/0b71f0f/2147483647/strip/true/crop/1524x800+0+108/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2Ff4%2F8f89a7124151920a571e38017c03%2Fsi-bottle.jpeg&na.image_optimisation=0",
-        "credit": "New Atlas",
-        "source": "https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k08",
-      "ressort": "architektur",
-      "kicker": "Tokio",
-      "headline": "Gestapelte Boxen: Familienhaus in Tokio bietet Platz für zwei Flügel",
-      "teaser": "Das Studio IGArchitects hat in Tokio ein Haus aus versetzten Boxen gebaut. Es steht auf nur 76 Quadratmetern Grundstück. Darin finden eine Familie mit vier Personen, zwei Flügel, ein Autostellplatz und eine Dachterrasse Platz.",
-      "blocks": [],
-      "whyGood": "Kluge Planung zeigt, dass auch auf kleinem Grund helle, großzügige Räume für Familie und Musik entstehen können.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Dezeen",
-          "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "JP",
-      "terms": [],
-      "gallery": true,
-      "image": {
-        "url": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-hero_dezeen_2364_col_2.jpg",
-        "credit": "Dezeen",
-        "source": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k09",
-      "ressort": "design",
-      "kicker": "Design",
-      "headline": "Ikea zeigt Jacke mit eingebautem Schrank im Futter",
-      "teaser": "Der Modedesigner Gilles Asquin hat für Ikea und Droga5 London eine übergroße Jacke entworfen. Im Inneren hängt ein Kleiderbügel in einem Reißverschlussfach. Dazu kommen viele Taschen und Fächer für Schuhe. Zusammen fassen sie etwa so viel wie ein kleiner Koffer.",
-      "blocks": [],
-      "whyGood": "Ein Mantel, der den Stauraum gleich mitbringt, zeigt, wie viel Witz und Einfallsreichtum in Alltagsdesign steckt.",
-      "honestNote": "Die Jacke ist ein Prototyp für eine Werbekampagne und nicht zu kaufen.",
-      "sources": [
-        {
-          "name": "Yanko Design",
-          "url": "https://www.yankodesign.com/2026/12/19/ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining/?utm_source=rss&utm_medium=rss&utm_campaign=ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "SA",
-      "terms": [],
-      "gallery": true,
-      "image": {
-        "url": "https://www.yankodesign.com/images/design_news/2026/12/ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining/storage-jacket-01.jpg",
-        "credit": "Yanko Design",
-        "source": "https://www.yankodesign.com/2026/12/19/ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining/?utm_source=rss&utm_medium=rss&utm_campaign=ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k10",
-      "ressort": "dekoration",
-      "kicker": "Wohnen",
-      "headline": "Küchen-Makeover für nur 300 Dollar begeistert Wohnredakteurin",
-      "teaser": "Eine Küche wurde für nur 300 Dollar umgestaltet. Der Autorin von Apartment Therapy gefiel sie besser als alle anderen Küchen-Makeovers, die sie 2026 gesehen hat. Sie notierte sich sofort die beiden verwendeten Farbtöne.",
-      "blocks": [],
-      "whyGood": "Eine schöne neue Küche braucht nicht viel Geld, manchmal reichen zwei gut gewählte Farben.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Apartment Therapy",
-          "url": "https://www.apartmenttherapy.com/bold-paint-kitchen-makeover-love-letter-37707898?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+          "name": "UPI Odd News",
+          "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
           "language": "Englisch"
         }
       ],
@@ -1097,577 +839,511 @@
       "terms": []
     },
     {
-      "id": "2026-12-21-k11",
-      "ressort": "sport",
-      "kicker": "Cricket",
-      "headline": "Ellyse Perry ist Australiens erfolgreichste Cricket-Spielerin",
-      "teaser": "Ellyse Perry hat in Dambulla in Sri Lanka 115 Runs erzielt, ohne ausgeschieden zu sein. Damit führt sie nun die australische Bestenliste im Frauen-ODI-Cricket an. Insgesamt kommt sie auf 8.416 Runs in allen Formaten. Australien gewann die Serie.",
-      "blocks": [],
-      "whyGood": "Mit 36 Jahren schreibt Perry weiter Geschichte, und das ausgerechnet am Geburtstag ihres Vaters, der sie immer unterstützt hat.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/dec/21/sri-lanka-australia-third-odi-womens-one-day-international-report",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "LK",
-      "terms": [
-        {
-          "term": "ODI",
-          "text": "ODI steht für One-Day International. Das ist ein internationales Cricket-Spiel, das an einem Tag gespielt wird."
-        }
-      ],
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/04a95227f113e60a9d7b22bc1ff16f36cb6da261/616_0_3410_2728/master/3410.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab6ad9c2eb78feea3140dab7a8534d4e",
-        "credit": "Guardian Sport",
-        "source": "https://www.theguardian.com/sport/2026/dec/21/sri-lanka-australia-third-odi-womens-one-day-international-report",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k12",
-      "ressort": "natur",
-      "kicker": "Sizilien",
-      "headline": "Im Hafen von Syrakus entdecken Forscher eine neue Meeresschnecke",
-      "teaser": "Im Hafen von Syrakus haben drei Forschende 34 Arten von Meeresschnecken gefunden. Darunter ist eine bisher unbekannte Art namens Phidiana viatrix. Drei weitere Arten sind möglicherweise neu. Eine Art wurde etwa 160 Jahre lang nicht mehr gesehen.",
-      "blocks": [],
-      "whyGood": "Selbst ein belebter Hafen steckt voller Artenvielfalt, und die Forschung entdeckt dort Neues und Verschollenes wieder.",
-      "honestNote": "Woher die neue Art ursprünglich stammt, können die Forschenden noch nicht sicher sagen.",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "IT",
-      "terms": [],
-      "image": {
-        "url": "https://scx2.b-cdn.net/gfx/news/2026/new-and-long-lost-sea.jpg",
-        "credit": "Phys.org",
-        "source": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k13",
+      "id": "2026-12-22-k02",
       "ressort": "wissenschaft",
-      "kicker": "Weltraum",
-      "headline": "Nasa-Sonde IMAP kartiert die Schutzblase unseres Sonnensystems",
-      "teaser": "Die Nasa-Sonde IMAP hat nach sechs Monaten erste Gesamtkarten der Grenzregion unseres Sonnensystems geliefert. Sie zeigen neue Strukturen im Schweif der Schutzblase und widerlegen eine alte Annahme zu ihrer Form. Auch Forschende der Universität Bern waren beteiligt.",
+      "kicker": "Raumfahrt",
+      "headline": "SpaceX fängt Starship-Booster erfolgreich wieder ein",
+      "teaser": "SpaceX hat eine Starship-Rakete gestartet und die untere Stufe, den Super-Heavy-Booster, bei der Rückkehr zur Erde aufgefangen. Es war der zweite erfolgreiche Versuch dieser Art. Ziel ist, beide Raketenstufen aufzufangen und wiederzuverwenden.",
       "blocks": [],
-      "whyGood": "Wir sehen zum ersten Mal das Gesamtbild der Hülle, die alle Planeten vor schädlicher Strahlung schützt.",
-      "honestNote": null,
+      "whyGood": "Wiederverwendbare Raketen können Raumfahrt auf Dauer günstiger und nachhaltiger machen.",
+      "honestNote": "Ob auch die obere Stufe sicher aufgefangen werden kann, zeigt sich erst etwa 22 Stunden später.",
       "sources": [
         {
-          "name": "t3n",
-          "url": "https://t3n.de/news/imap-sonde-form-sonnensystem-1778346/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Heliosphäre",
-          "text": "Die Heliosphäre ist eine riesige Blase aus Teilchen der Sonne. Sie umgibt alle Planeten und schützt sie vor schädlicher Strahlung aus der Milchstraße."
-        }
-      ],
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/12/IMAP_Ribbon_Still.jpg?class=og",
-        "credit": "t3n",
-        "source": "https://t3n.de/news/imap-sonde-form-sonnensystem-1778346/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k14",
-      "ressort": "zukunft",
-      "kicker": "Ewigkeitschemikalien",
-      "headline": "Forscher entdecken verborgene Schritte beim PFAS-Abbau",
-      "teaser": "Ein Team um Hao Chen vom New Jersey Institute of Technology hat kurzlebige Zwischenprodukte beim Abbau von PFAS nachgewiesen. Dafür nutzten die Forscher ein Massenspektrometer direkt neben einer Flamme. Das Wissen könnte helfen, die Schadstoffe wirksamer zu zerstören.",
-      "blocks": [],
-      "whyGood": "Wer versteht, wie sich PFAS Schritt für Schritt zersetzen, kann sie künftig gezielter zerstören.",
-      "honestNote": "Die Ergebnisse stammen aus Laborversuchen mit einer Flamme.",
-      "sources": [
-        {
-          "name": "scinexx",
-          "url": "https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt/",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "Massenspektrometrie",
-          "text": "Ein Messverfahren, das chemische Verbindungen anhand der Masse ihrer geladenen Teilchen erkennt."
-        }
-      ],
-      "image": {
-        "url": "https://www.scinexx.de/wp-content/uploads/B/e/Beim-thermischen-Abbau-von-PFAS-entstehen-kurzlebige-chemische-Zwischenprodukte.webp",
-        "credit": "scinexx",
-        "source": "https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k15",
-      "ressort": "architektur",
-      "kicker": "Berlin",
-      "headline": "Berliner Wohnung bekommt Karotten an der Decke",
-      "teaser": "Das Berliner Büro Batek Architekten hat eine entkernte Wohnung von 660 Quadratmetern umgebaut. Sie wirkt jetzt warm und gewachsen. In der Küche zieren Karotten aus Stuck die Decke, statt der klassischen Rosetten.",
-      "blocks": [],
-      "whyGood": "Aus einer kahlen, entkernten Wohnung wurde ein Zuhause mit Charakter und einem Augenzwinkern.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Dezeen",
-          "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
           "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [
-        {
-          "term": "Stuck",
-          "text": "Stuck ist eine formbare Masse aus Gips. Man nutzt sie für Verzierungen an Decken und Wänden, zum Beispiel für Rosetten."
-        }
-      ],
-      "gallery": true,
-      "image": {
-        "url": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq.jpg",
-        "credit": "Dezeen",
-        "source": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k16",
-      "ressort": "sport",
-      "kicker": "Baden-Baden",
-      "headline": "Zverev, Aicher und Hockey-Männer sind Sportler des Jahres",
-      "teaser": "Tennisprofi Alexander Zverev, Skirennläuferin Emma Aicher und die deutschen Feldhockey-Männer sind in Baden-Baden geehrt worden. Zverev gewann zwei Grand-Slam-Turniere und führt die Weltrangliste an. Aicher holte bei Olympia zweimal Silber.",
-      "blocks": [],
-      "whyGood": "Drei starke Sportjahre werden belohnt, und Zverev holt als erster Deutscher seit Boris Becker die Spitze der Weltrangliste.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "tagesschau",
-          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
-          "language": "Deutsch"
         },
         {
-          "name": "kicker",
-          "url": "https://www.kicker.de/strahlende-sieger-es-lohnt-sich-in-den-deutschen-sport-zu-investieren-1283067/video#omrss",
+          "name": "SPIEGEL Wissenschaft",
+          "url": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73#ref=rss",
           "language": "Deutsch"
         }
       ],
       "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://images.tagesschau.de/image/73f0e2fb-3afd-45b4-926f-d08ba95ef724/AAABopVGmVk/AAABnSSvrFg/16x9-big/swr-alexander-zverev-thies-prinz-und-emma-aicher-102.jpg?width=1280",
-        "credit": "tagesschau",
-        "source": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k17",
-      "ressort": "wissenschaft",
-      "kicker": "Japan",
-      "headline": "Erster Dicynodont in Japan entdeckt: Verwandter der Säugetiere",
-      "teaser": "Hobbysammler fanden 2010 in der Präfektur Yamaguchi einen Teilschädel. Forschende deuten ihn nun als Japans ersten Dicynodonten, einen pflanzenfressenden Verwandten der frühen Säugetiere. Es ist auch das älteste Fossil seiner Gruppe in Japan.",
-      "blocks": [],
-      "whyGood": "Ein Fund von Hobbysammlern füllt eine Lücke in der Geschichte des Lebens an Land in Ostasien.",
-      "honestNote": "Die Zuordnung zur Familie der Stahleckeriidae ist bisher nur vorläufig, weil der Schädel stark verformt ist.",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "JP",
+      "score": 7,
+      "country": "US",
       "terms": [
         {
-          "term": "Dicynodont",
-          "text": "Dicynodonten waren ausgestorbene, meist pflanzenfressende Tiere. Sie gehören zu den Synapsiden, zu denen auch die Säugetiere zählen."
+          "term": "Booster",
+          "text": "Der Booster ist die untere Stufe einer Rakete. Er liefert beim Start den ersten Schub und trennt sich danach von der oberen Stufe."
         }
       ],
       "image": {
-        "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/new-study-finds-japans.jpg",
-        "credit": "Phys.org",
-        "source": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC Science",
+        "source": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-k18",
-      "ressort": "architektur",
-      "kicker": "Marseille",
-      "headline": "Alte Fischerhütte in Marseille wird zum lichten Haus am Meer",
-      "teaser": "Im Fischerhafen Vallon des Auffes hat Jérémy Chaillou vom Studio Chaille einen alten Cabanon umgebaut. Das Haus hat vier Ebenen, Fenster aus Holz und warme Farben. Es soll sich in die Umgebung einfügen, als wäre es schon immer dort gewesen.",
+      "id": "2026-12-22-k03",
+      "ressort": "welt",
+      "kicker": "Canberra",
+      "headline": "Ryan Gilligan sammelt über eine Million Flaschen und Dosen",
+      "teaser": "Ryan Gilligan aus Canberra ist autistisch und spricht nicht. Mit dem Projekt „RecycleAbilities“ hat er über eine Million Glasflaschen und Metalldosen recycelt. Damit sammelte er bisher 32.000 australische Dollar für wohltätige Zwecke.",
       "blocks": [],
-      "whyGood": "Ein altes Haus bleibt in seiner Umgebung erhalten und wird zu einem hellen, behaglichen Ort am Meer.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "AD Deutschland",
-          "url": "https://www.ad-magazin.de/artikel/umbau-ueber-dem-meer-so-verwandelte-sich-eine-fischerhuette-nahe-marseille",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "FR",
-      "terms": [
-        {
-          "term": "Cabanon",
-          "text": "So nennt man in Marseille eine Hütte am Meer oder ein einfaches Ferienhaus."
-        }
-      ],
-      "gallery": true,
-      "image": {
-        "url": "https://assets.ad-magazin.de/photos/6b126ff5890b437f18669aa7/16:9/w_1280,c_limit/Retouch_260718_CHAILLE807.jpg",
-        "credit": "AD Deutschland",
-        "source": "https://www.ad-magazin.de/artikel/umbau-ueber-dem-meer-so-verwandelte-sich-eine-fischerhuette-nahe-marseille",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-k19",
-      "ressort": "wissenschaft",
-      "kicker": "Weltraum",
-      "headline": "NASA zeigt Weihnachtsbaum, Engel und Rentier aus Sternen",
-      "teaser": "Das Röntgenteleskop Chandra und andere Teleskope der NASA haben vier Sternentstehungsgebiete fotografiert. Sie sehen aus wie ein Schneeengel, ein Rentier und ein Weihnachtsbaum. Die Formen zeigen sich erst, wenn man Licht verschiedener Wellenlängen kombiniert.",
-      "blocks": [],
-      "whyGood": "Die Bilder zeigen auf schöne Weise, wie viel das Universum jenseits des sichtbaren Lichts zu bieten hat.",
+      "whyGood": "Ein Mann mit Behinderung hat eine Aufgabe gefunden, hilft der Gemeinschaft und gibt heute auch anderen Menschen mit Behinderung Arbeit.",
       "honestNote": null,
       "sources": [
         {
           "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+          "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
           "language": "Englisch"
-        },
+        }
+      ],
+      "brief": true,
+      "score": 7,
+      "country": "AU",
+      "terms": [],
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
+        "credit": "Good News Network",
+        "source": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k04",
+      "ressort": "zukunft",
+      "kicker": "Ohio",
+      "headline": "Schwimmende Solaranlage versorgt Wasserwerk in Lima mit Strom",
+      "teaser": "Die Stadt Lima in Ohio hat Solarmodule auf ihr Trinkwasserbecken gebaut. Die Anlage der Firma D3Energy leistet 2 Megawatt und braucht nur halb so viel Land wie ein Solarfeld. So blieben rund 1,4 Hektar für andere Projekte frei.",
+      "blocks": [],
+      "whyGood": "Die Stadt spart Energiekosten, schont Fläche und bremst nebenbei die Verdunstung im Trinkwasserbecken.",
+      "honestNote": null,
+      "sources": [
         {
-          "name": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
           "language": "Englisch"
         }
       ],
       "brief": true,
       "score": 6,
       "country": "US",
-      "terms": [
-        {
-          "term": "Röntgenteleskop",
-          "text": "Ein Röntgenteleskop fängt Röntgenstrahlung aus dem All ein. Damit sieht man heiße, energiereiche Vorgänge, etwa bei jungen Sternen."
-        }
-      ],
-      "gallery": true,
+      "terms": [],
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
         "credit": "Good News Network",
-        "source": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+        "source": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-k20",
+      "id": "2026-12-22-k05",
       "ressort": "architektur",
-      "kicker": "Muscat",
-      "headline": "Villa in Muscat gleicht einem Dorf aus sieben Häusern",
-      "teaser": "In den Bergen von Muscat hat das Studio Hilal Zarzour eine Villa mit 1000 Quadratmetern gebaut. Sieben getrennte Baukörper stehen um einen Innenhof und sind durch Brücken verbunden. Vorbild waren die alten Städte Omans.",
+      "kicker": "Putrajaya",
+      "headline": "Farbenfroher Pavillon lässt Besucher im Licht spazieren",
+      "teaser": "„First Light“ heißt die begehbare Installation des Poh Sin Studios in Malaysia. Sie besteht aus Stahl und schimmernden Acrylplatten. Das Gerüst wirft bunte Schatten, die sich in einem Prisma aus Farben treffen.",
       "blocks": [],
-      "whyGood": "Das Haus verbindet alte Baukunst aus Oman mit modernem Familienleben und bietet Gemeinschaft, Rückzug und freien Blick aufs Meer.",
+      "whyGood": "Ein Kunstwerk im Einkaufszentrum macht Licht für alle direkt erlebbar.",
       "honestNote": null,
       "sources": [
         {
-          "name": "ArchDaily",
-          "url": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
+          "name": "Colossal",
+          "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
           "language": "Englisch"
         }
       ],
       "brief": true,
       "score": 6,
-      "country": "OM",
+      "country": "MY",
+      "terms": [
+        {
+          "term": "Acryl",
+          "text": "Acryl ist ein durchsichtiger Kunststoff. Man kann ihn wie Glas nutzen, er ist aber leichter und bricht nicht so leicht."
+        }
+      ],
+      "gallery": true,
+      "image": {
+        "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+        "credit": "Colossal",
+        "source": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k06",
+      "ressort": "natur",
+      "kicker": "Honigbienen",
+      "headline": "Fehlende Nährstoffe gefunden: Bienenvölker ziehen mehr Nachwuchs auf",
+      "teaser": "Ein Team der Universität Oxford hat ein Futter mit wichtigen Nährstoffen aus Pollen entwickelt. Völker zogen damit bis zu 15-mal so viele Larven bis zur Puppe auf wie mit normalem Futter. Ein verwandtes Futter halbierte in Feldversuchen fast die Winterverluste.",
+      "blocks": [],
+      "whyGood": "Besseres Bienenfutter kann Imkern helfen, ihre Völker gesund durch den Winter zu bringen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "GB",
+      "terms": [
+        {
+          "term": "Sterole",
+          "text": "Sterole sind fettartige Stoffe. Sie stützen die Zellwände und spielen bei Hormonen und der Entwicklung von Insekten eine Rolle."
+        }
+      ],
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+        "credit": "ScienceDaily",
+        "source": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k07",
+      "ressort": "autos",
+      "kicker": "Florida",
+      "headline": "Solarauto für unter 20.000 Dollar tankt Sonne auf dem Dach",
+      "teaser": "Ein Vater und sein Sohn haben in Florida das Mikroauto INTI gebaut. Es fährt höchstens 40 km/h und holt bis zu 56 Kilometer Reichweite am Tag aus der Sonne. Das reicht für die meisten Alltagsfahrten ohne Ladekabel.",
+      "blocks": [],
+      "whyGood": "Ein kleines, leichtes Elektroauto zeigt, dass Sonnenstrom für kurze Alltagswege wirklich genügen kann.",
+      "honestNote": "Bei bewölktem Himmel gewinnt das Auto weniger Reichweite aus der Sonne, dann hilft der Akku mit bis zu 113 Kilometern.",
+      "sources": [
+        {
+          "name": "New Atlas",
+          "url": "https://newatlas.com/automotive/solar-transport-systems-inti/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "US",
+      "terms": [],
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/c8c70e9/2147483647/strip/true/crop/4240x2226+0+303/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F89%2F1a%2F24e63541477693cc864d0e8dd965%2F27intife-static-39.jpg&na.image_optimisation=0",
+        "credit": "New Atlas",
+        "source": "https://newatlas.com/automotive/solar-transport-systems-inti/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k08",
+      "ressort": "wissenschaft",
+      "kicker": "Sakkara",
+      "headline": "Drei 3.200 Jahre alte Sarkophage aus Ramses' Familie entdeckt",
+      "teaser": "In der ägyptischen Totenstadt Sakkara wurden drei Sarkophage gefunden. Zwei tragen den Namen von Prinz Chaemwaset, einer den seiner Mutter Isisnofret, einer Gemahlin von Ramses II. Der Fund könnte helfen, das Grab des Prinzen zu finden.",
+      "blocks": [],
+      "whyGood": "Ein Jahrtausende altes Rätsel um die Grabstätte eines berühmten Prinzen kommt der Lösung vielleicht näher.",
+      "honestNote": "Ob es wirklich die letzte Ruhestätte des Prinzen ist, muss noch untersucht werden.",
+      "sources": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/archaeologie/3-200-jahre-alte-sarkophage-aus-der-familie-von-ramses-ii-entdeckt/",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "EG",
+      "terms": [
+        {
+          "term": "Kanopen",
+          "text": "Kanopen sind Gefäße, in denen die Ägypter bei der Mumifizierung entnommene Organe aufbewahrten."
+        }
+      ],
+      "image": {
+        "url": "https://www.scinexx.de/wp-content/uploads/I/n/In-einer-Grabkammer-der-aegyptischen-Totenstadt-Sakkara-wurden-zwei-Sarkophage-aus-rosafarbenem-Granit-entdeckt.webp",
+        "credit": "scinexx",
+        "source": "https://www.scinexx.de/news/archaeologie/3-200-jahre-alte-sarkophage-aus-der-familie-von-ramses-ii-entdeckt/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k09",
+      "ressort": "zukunft",
+      "kicker": "Fusionsenergie",
+      "headline": "Chinesisches Startup hält Plasma über fünf Stunden stabil",
+      "teaser": "Das Startup Energy Singularity aus Shanghai hat in seinem Reaktor HH70 ein Plasma 19.835 Sekunden lang stabil gehalten. Das sind rund fünfeinhalb Stunden. Den alten Rekord aus Japan von 2003 gab es 18.974 Sekunden lang. Erstmals hält ihn nun eine Maschine eines Unternehmens.",
+      "blocks": [],
+      "whyGood": "Wer künftig Strom aus Kernfusion gewinnen will, braucht Reaktoren, die stundenlang stabil laufen, und diesem Ziel ist die Forschung nun einen Schritt näher.",
+      "honestNote": "Die Laufzeit ist nur eine von mehreren Hürden, die ein praxistauglicher Fusionsreaktor nehmen muss.",
+      "sources": [
+        {
+          "name": "Singularity Hub",
+          "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "CN",
+      "terms": [
+        {
+          "term": "Plasma",
+          "text": "Plasma ist ein extrem heißes Gas. Seine Elektronen sind von den Atomen gelöst. Für die Kernfusion muss der Brennstoff zu Plasma erhitzt werden."
+        }
+      ],
+      "image": {
+        "url": "https://singularityhub.com/uploads/2026/12/plasma-in-fusion-power-energy-singularity-hh70-tokamak-1.jpeg?auto=webp",
+        "credit": "Singularity Hub",
+        "source": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k10",
+      "ressort": "architektur",
+      "kicker": "Uganda",
+      "headline": "Neuer Schulcampus in Uganda bekommt Treffpunkt und Klinik",
+      "teaser": "Die Andrea Bocelli Foundation und The African SOUP bauen in Nabikabala im Osten Ugandas einen Campus. Das Büro Alvisi Kirimoto und Perkins&Will planen ihn. Die erste Phase bringt einen überdachten Platz, eine Halle für Musik und Theater und eine Erste-Hilfe-Klinik.",
+      "blocks": [],
+      "whyGood": "Schule, Kultur und medizinische Hilfe entstehen an einem Ort, und die Menschen vor Ort haben bei der Gestaltung mitgeredet.",
+      "honestNote": "Die erste Phase ist erst der Anfang, sie soll im April 2027 fertig sein.",
+      "sources": [
+        {
+          "name": "ArchDaily",
+          "url": "https://www.archdaily.com/1190616/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "UG",
       "terms": [],
       "gallery": true,
       "image": {
-        "url": "https://images.adsttc.com/media/images/6b0e/e1ff/3a16/4b00/0109/3dec/large_jpg/26.jpg?1796137641",
+        "url": "https://images.adsttc.com/media/images/6b28/e7e9/5068/a63b/4bff/2d37/large_jpg/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda_3.jpg?1797842929",
         "credit": "ArchDaily",
-        "source": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
+        "source": "https://www.archdaily.com/1190616/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k11",
+      "ressort": "natur",
+      "kicker": "North Yorkshire",
+      "headline": "Biber kehren auf das Anwesen Castle Howard zurück",
+      "teaser": "Eine Biberfamilie aus Schottland hat in North Yorkshire ein neues Zuhause. Die Mutter und ihre drei Jungen leben nun in einem Gehege von rund 164 Hektar. Es gehört zu den größten genehmigten Bibergehegen Europas.",
+      "blocks": [],
+      "whyGood": "Die Biber helfen dabei, aus früherem Ackerland wieder nasse Landschaft mit mehr Artenvielfalt zu machen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "GB",
+      "terms": [],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f34/live/ad8bdd60-fd33-11f1-bbf3-2f61110603a9.jpg",
+        "credit": "BBC Science",
+        "source": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-k12",
+      "ressort": "wissenschaft",
+      "kicker": "Urzeit",
+      "headline": "So klang ein Wald in der Jurazeit",
+      "teaser": "Forschende haben die Geräusche eines Waldes aus der Jurazeit nachgebaut. Sie nutzten dafür versteinerte Insekten aus der Inneren Mongolei in China. So können wir heute hören, wie die Urzeit geklungen haben könnte.",
+      "blocks": [],
+      "whyGood": "Alte Fossilien erzählen uns nicht nur, wie die Urzeit aussah, sondern lassen uns jetzt auch hören, wie sie klang.",
+      "honestNote": "Es ist eine Rekonstruktion, die auf Fossilien beruht.",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "CN",
+      "terms": []
+    },
+    {
+      "id": "2026-12-22-k13",
+      "ressort": "natur",
+      "kicker": "Taiwan",
+      "headline": "„Waldoma“ (83) kandidiert, um Stadtwald in Kaohsiung zu retten",
+      "teaser": "Chiang Huang-nu ist 83 und arbeitete früher in einer Zuckerfabrik. Sie tritt bei den Kommunalwahlen in Kaohsiung an, um den 154 Hektar großen Ciaotou-Wald zu schützen. Mehr als 1.000 Menschen kamen zu einer Kundgebung für den Wald.",
+      "blocks": [],
+      "whyGood": "Eine 83-Jährige zeigt, dass man mit Mut und langem Atem für die Natur vor der eigenen Haustür kämpfen kann, und viele Menschen stehen hinter ihr.",
+      "honestNote": "Ob der Wald erhalten bleibt, ist noch offen, denn die Regierung plant dort weiter Bauland.",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "TW",
+      "terms": [],
+      "image": {
+        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1.jpeg",
+        "credit": "Mongabay",
+        "source": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
         "kind": "source"
       }
     }
   ],
   "joke": {
-    "setup": "Was ist ein Frosch, der Medizin verkauft?",
-    "punchline": "Ein Quaksalber."
+    "setup": "Wie bekommt man einen Elefanten in den Kühlschrank?",
+    "punchline": "Tür auf, Elefant rein, Tür zu."
   },
   "comic": {
-    "series": "sandraundwoo",
-    "title": "Sandra und Woo",
-    "episode": "Ein zu hoher Preis und mehr",
-    "image": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0101.png",
-    "pages": [
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0101.png",
-        "width": 980,
-        "height": 965,
-        "title": "Ein zu hoher Preis",
-        "panels": [
-          [
-            0.5398,
-            0.0062,
-            0.4541,
-            0.3285
-          ],
-          [
-            0.0163,
-            0.3523,
-            0.3163,
-            0.3036
-          ],
-          [
-            0.348,
-            0.3523,
-            0.2704,
-            0.3036
-          ],
-          [
-            0.6745,
-            0.3523,
-            0.3102,
-            0.3036
-          ],
-          [
-            0.0163,
-            0.6705,
-            0.3163,
-            0.2964
-          ],
-          [
-            0.3449,
-            0.6705,
-            0.3173,
-            0.2964
-          ],
-          [
-            0.6745,
-            0.6705,
-            0.3102,
-            0.2964
-          ]
-        ]
-      },
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0102.png",
-        "width": 980,
-        "height": 328,
-        "title": "Jungs…!",
-        "panels": [
-          [
-            0.0061,
-            0.0183,
-            0.2378,
-            0.8841
-          ],
-          [
-            0.2571,
-            0.0183,
-            0.2357,
-            0.8841
-          ],
-          [
-            0.5051,
-            0.0183,
-            0.2357,
-            0.8841
-          ],
-          [
-            0.7541,
-            0.0183,
-            0.2398,
-            0.8841
-          ]
-        ]
-      },
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0103.png",
-        "width": 980,
-        "height": 330,
-        "title": "Neues Spielzeug",
-        "panels": [
-          [
-            0.0061,
-            0.0182,
-            0.3224,
-            0.8848
-          ],
-          [
-            0.3418,
-            0.0182,
-            0.3235,
-            0.8848
-          ],
-          [
-            0.6776,
-            0.0182,
-            0.3163,
-            0.8848
-          ]
-        ]
-      }
-    ],
-    "credit": "Sandra und Woo von Oliver Knörzer (Autor) und Powree (Künstlerin), CC BY-NC-ND 3.0",
-    "link": "https://www.sandraandwoo.com/woode/",
-    "linkTitle": "Mehr von Sandra und Woo"
+    "series": "sonnewolke",
+    "title": "Sonne & Wolke",
+    "episode": "Biber mit Bauplänen",
+    "strip": {
+      "storyID": "2026-12-22-k11",
+      "panels": [
+        {
+          "prop": "pawprint.fill",
+          "caption": null,
+          "sun": {
+            "mood": "froh",
+            "text": "Eine Biberfamilie ist von Schottland nach Yorkshire gezogen!"
+          },
+          "cloud": {
+            "mood": "skeptisch",
+            "text": "Umzug mit drei Kindern. Mein Beileid."
+          }
+        },
+        {
+          "prop": "tree.fill",
+          "caption": null,
+          "sun": {
+            "mood": "staunt",
+            "text": "Ihr Gehege ist rund 164 Hektar groß!"
+          },
+          "cloud": {
+            "mood": "grübelt",
+            "text": "Viel Platz. Da stört mich wenigstens keiner."
+          }
+        },
+        {
+          "prop": "water.waves",
+          "caption": "Später …",
+          "sun": {
+            "mood": "lacht",
+            "text": "Bestimmt bauen sie gleich einen Damm!"
+          },
+          "cloud": {
+            "mood": "lacht",
+            "text": "Das Gehege ist genehmigt. Der Damm sicher nicht."
+          }
+        }
+      ]
+    },
+    "credit": "Ein Comic von The Daily Good"
   },
   "recommendation": {
-    "kind": "buch",
-    "label": "Buch",
-    "title": "I Wonder If I'm Growing",
-    "creator": "Raffi (Illustration: Jon Klassen)",
-    "year": "2026",
-    "text": "Raffis Lied war vor 50 Jahren auf seinem ersten Album zu hören. Jetzt ist daraus ein Bilderbuch geworden, illustriert von Jon Klassen, der selbst ein lebenslanger Fan ist. Ein sanftes Jubiläum für alle, die mit Raffis Liedern aufgewachsen sind.",
-    "forWhom": "Für alle, die gern gemeinsam mit Kindern staunen und Kindheitslieder wiederentdecken.",
-    "link": null,
+    "kind": "film",
+    "label": "Film",
+    "title": "Ist das Leben nicht schön?",
+    "creator": "Frank Capra",
+    "year": "1946",
+    "text": "Frank Capras Weihnachtsklassiker wird in diesem Jahr 80 und gilt als einer der größten amerikanischen Filme überhaupt. Der Guardian hat mit noch lebenden Darstellern über das Vermächtnis des Films gesprochen. Eine warmherzige Geschichte über Freundschaft und darüber, wie viel ein einzelner Mensch bewirken kann.",
+    "forWhom": "Für alle, die an den Feiertagen einen Film wollen, der Hoffnung macht.",
+    "link": "https://de.wikipedia.org/wiki/Ist_das_Leben_nicht_sch%C3%B6n%3F",
     "source": {
-      "name": "NPR Books",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen"
+      "name": "Guardian Film",
+      "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80"
     }
   },
   "weekly": null,
   "quiz": {
     "questions": [
       {
-        "storyID": "2026-12-21-01",
-        "question": "Welche Autobahn überquert die neue Wildtierbrücke bei Agoura Hills?",
+        "storyID": "2026-12-22-02",
+        "question": "Woher stammt der Seetang für die Verpackungsfolie des Unternehmens aus Halifax?",
         "options": [
-          "Autobahn 5",
-          "Autobahn 10",
-          "Autobahn 101",
-          "Autobahn 405"
-        ],
-        "answer": 2
-      },
-      {
-        "storyID": "2026-12-21-05",
-        "question": "Wie heißt das Tunnelelement mit Technikkeller im Fehmarnbelt-Tunnel?",
-        "options": [
-          "Kopenhagen",
-          "Brüssel",
-          "Berlin",
-          "Hamburg"
+          "Aus Norwegen und Island",
+          "Aus British Columbia und Nova Scotia",
+          "Aus Neufundland und Labrador",
+          "Aus Alaska und Oregon"
         ],
         "answer": 1
       },
       {
-        "storyID": "2026-12-21-08",
-        "question": "Für welches NFL-Team spielt der Kanadier Chuba Hubbard?",
+        "storyID": "2026-12-22-05",
+        "question": "Wie heißt das Lokal in Köln, in dem echte Omas für fremde Gäste kochen?",
         "options": [
-          "Carolina Panthers",
-          "Dallas Cowboys",
-          "Green Bay Packers",
-          "Seattle Seahawks"
+          "Oma kocht",
+          "Omas Küche",
+          "Omagerichte",
+          "Zur Oma"
         ],
-        "answer": 0
+        "answer": 2
+      },
+      {
+        "storyID": "2026-12-22-10",
+        "question": "Gegen welche Mannschaft verlor Deutschland das EM-Finale der Handballerinnen?",
+        "options": [
+          "Dänemark",
+          "Norwegen",
+          "Frankreich",
+          "Schweden"
+        ],
+        "answer": 2
       }
     ]
   },
   "regional": [
     {
-      "id": "2026-12-21-r02",
+      "id": "2026-12-22-r01",
       "ressort": "region",
       "regions": [
-        "BW"
+        "TH"
       ],
-      "kicker": "Horb",
-      "headline": "Horb verteilt kostenlosen Weihnachtsbraten an Menschen mit wenig Geld",
-      "teaser": "Der Verein „Weihnachten Schenken“ lädt am 23. Dezember zum Heilig-Abend-Markt auf den Pausenhof der Gutermann-Schule. Ehrenamtliche verteilen Braten, Beilagen, Obst, Gemüse, Brot und Drogerieprodukte. Niemand muss sich ausweisen. Rolf Maier organisiert den Markt zum 20. Mal.",
+      "kicker": "Neidhartshausen",
+      "headline": "Fledermauskirche in der Rhön wird fledermausfreundlich saniert",
+      "teaser": "Im Dach der St.-Michael-Kirche leben im Sommer rund 1.000 Muttertiere des Großen Mausohrs mit ihren Jungen. Das Dach wird jetzt über den Winter saniert. Natur- und Denkmalschutz arbeiten dafür zusammen, damit die Tiere im Frühjahr zurückkehren.",
       "blocks": [],
-      "whyGood": "Wer wenig Geld hat, bekommt ein Festessen, die Wahl zwischen Fleisch und vegetarisch und das Gefühl, nicht vergessen zu sein.",
-      "honestNote": null,
+      "whyGood": "Eine alte Kirche und eine der größten Fledermauskolonien Thüringens bleiben zusammen, weil Bauleute sich nach den Tieren richten.",
+      "honestNote": "Ob die Fledermäuse nach der Sanierung tatsächlich zurückkehren, zeigt sich erst ab Mitte März.",
       "sources": [
         {
-          "name": "SWR",
-          "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/beim-horber-heilig-abend-markt-gibt-es-essen-trinken-geschenke-100.html",
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/wartburgkreis/mausohr-denkmalschutz-sanierung,fledermaeuse-kirche-100.html",
           "language": "Deutsch"
         }
       ],
       "brief": true,
-      "score": 7,
+      "score": 8,
       "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://images.tagesschau.de/image/33f2998f-0b24-41cb-80e5-b3f6c3d7f6c5/AAABopQ7RtM/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "SWR",
-        "source": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/beim-horber-heilig-abend-markt-gibt-es-essen-trinken-geschenke-100.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-r03",
-      "ressort": "region",
-      "regions": [
-        "HE"
-      ],
-      "kicker": "Wiesbaden",
-      "headline": "Caligari Filmbühne in Wiesbaden wird 100 Jahre alt",
-      "teaser": "Die Caligari Filmbühne am Wiesbadener Marktplatz feiert ihren 100. Geburtstag. Sie startete 1926 als Ufa-Stummfilmpalast und ist heute ein kommunales Kino mit 427 Plätzen. Zum Jubiläum gibt es Stummfilmkonzerte und Vorträge.",
-      "blocks": [],
-      "whyGood": "Ein Kino, das schon vor 100 Jahren Menschen begeisterte, lockt bis heute Publikum in den Saal.",
-      "honestNote": null,
-      "sources": [
+      "terms": [
         {
-          "name": "hessenschau",
-          "url": "https://www.hessenschau.de/kultur/caligari-filmbuehne-in-wiesbaden-feiert-100-jahre-kinogeschichte-v1,caligari-100-geburtstag-100.html",
-          "language": "Deutsch"
+          "term": "Wochenstube",
+          "text": "Eine Wochenstube ist ein Quartier, in dem Fledermausweibchen im Sommer ihre Jungen zur Welt bringen und aufziehen."
         }
       ],
-      "brief": true,
-      "score": 7,
-      "country": "DE",
-      "terms": [],
       "image": {
-        "url": "https://images.tagesschau.de/image/c49a59c1-7acf-4dfb-a38e-44718ee54a44/AAABopPNaMY/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "hessenschau",
-        "source": "https://www.hessenschau.de/kultur/caligari-filmbuehne-in-wiesbaden-feiert-100-jahre-kinogeschichte-v1,caligari-100-geburtstag-100.html",
+        "url": "https://images.mdr.de/image/7809c169-9c8a-472e-a581-a66d465c0a24/AAABopeORe0/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "MDR",
+        "source": "https://www.mdr.de/nachrichten/thueringen/west-thueringen/wartburgkreis/mausohr-denkmalschutz-sanierung,fledermaeuse-kirche-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r04",
+      "id": "2026-12-22-r02",
       "ressort": "region",
       "regions": [
         "NI"
       ],
-      "kicker": "Düdinghausen",
-      "headline": "Dorf verschenkt Adventskalender aus dem Buswartehäuschen",
-      "teaser": "In Düdinghausen im Landkreis Schaumburg ziehen die Bewohner jeden Tag eine Hausnummer. Wer gewinnt, holt sich ein Geschenk im Buswartehäuschen. „Adventsfee“ Werner Rohlfing bringt die Tüten, der Dorfverein bastelt den Inhalt selbst.",
+      "kicker": "Papenburg",
+      "headline": "Meyer Werft bekommt Auftrag für vier Kreuzfahrtschiffe",
+      "teaser": "Die Reederei MSC hat vier Kreuzfahrtschiffe bei der Meyer Werft in Papenburg bestellt. Die Verträge wurden am Montag unterzeichnet. Die Schiffe sollen ab 2030 im Jahrestakt geliefert werden. Es gibt eine Option auf zwei weitere.",
       "blocks": [],
-      "whyGood": "Eine Idee aus der Corona-Zeit ist im 300-Seelen-Dorf zur Tradition geworden und bringt die Nachbarn ins Gespräch.",
+      "whyGood": "Der Auftrag sichert Arbeit für die Werft und ihre Zulieferer, bei denen mehr als 20.000 Arbeitsplätze in der Region hängen.",
       "honestNote": null,
       "sources": [
         {
           "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/adventskalender-im-buswartehaeuschen-ein-dorf-rueckt-zusammen,advent-214.html",
+          "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/vier-kreuzfahrtschiffe-meyer-werft-sichert-sich-milliarden-auftrag,meyerwerft-176.html",
           "language": "Deutsch"
         }
       ],
@@ -1676,28 +1352,88 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.ndr.de/image/9f96d682-a07f-42ef-9253-e8e7888f2a06/AAABooP9rdA/AAABnSSvgNE/16x9-1920.jpg",
+        "url": "https://images.ndr.de/image/e299af79-e8c5-4baa-b2d2-cb1bb1b14f51/AAABnsr5LkU/AAABnSSvgNE/16x9-1920.jpg",
         "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/adventskalender-im-buswartehaeuschen-ein-dorf-rueckt-zusammen,advent-214.html",
+        "source": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/vier-kreuzfahrtschiffe-meyer-werft-sichert-sich-milliarden-auftrag,meyerwerft-176.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r05",
+      "id": "2026-12-22-r03",
       "ressort": "region",
       "regions": [
-        "BW"
+        "RP"
       ],
-      "kicker": "Donaueschingen",
-      "headline": "Donaueschingen flutet eine Wiese für die Natureisbahn",
-      "teaser": "Im Schlosspark in Donaueschingen entsteht jeden Winter eine der letzten Natureisflächen der Region. Franz Oschwald, 74, flutet die rund 18.000 Quadratmeter große Eiswiese mit zwölf Millionen Litern Wasser aus der Breg. Schon als See ist sie ein Ausflugsziel mit Schwänen, Enten und Gänsen.",
+      "kicker": "Neitersen",
+      "headline": "Samuel Tomasiello rettet das Kino Wied Scala im Westerwald",
+      "teaser": "Die Wied Scala in Neitersen gibt es seit 70 Jahren. Als die alten Betreiber aufhörten, übernahm Samuel Tomasiello das Programmkino vor drei Jahren ganz allein. Der 39-Jährige hatte dort schon 15 Jahre gearbeitet. Neben Filmen gibt es Konzerte, Partys und Theater.",
       "blocks": [],
-      "whyGood": "Ein Ehrenamtlicher hält eine seltene Natureisbahn am Leben und schafft einen Ort zum Erholen mitten in der Natur.",
-      "honestNote": "Ob die Fläche sicher zufriert, hängt davon ab, dass es deutlich kälter wird.",
+      "whyGood": "Ein Mitarbeiter mit viel Herz hat das Kino gerettet, und Stammgäste haben weiter ihren liebsten Treffpunkt.",
+      "honestNote": "Tomasiello betreibt das Kino bisher allein und wird damit nach eigener Aussage nicht reich.",
       "sources": [
         {
           "name": "SWR",
-          "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/eiswiese-in-donaueschingen-wird-geflutet-wie-aus-einer-wiese-eine-eisflaeche-wird-100.html",
+          "url": "https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/mutmachgeschichte-westerwaelder-betreibt-allein-kino-in-neitersen-100.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 7,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.tagesschau.de/image/29766335-f37d-4f44-8d3d-2d6dece2f74b/AAABophuHVM/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "SWR",
+        "source": "https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/mutmachgeschichte-westerwaelder-betreibt-allein-kino-in-neitersen-100.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r04",
+      "ressort": "region",
+      "regions": [
+        "SH"
+      ],
+      "kicker": "Flensburg",
+      "headline": "Kunst-Auktion bringt 12.000 Euro für Flensburger Flüchtlingshilfe",
+      "teaser": "Unter dem Motto „Eine Stadt spendet“ wurden im Robbe & Berking Museum Kunstwerke versteigert. Zusammen kamen 12.000 Euro zusammen. Ein Bild von Udo Lindenberg brachte mit 5.000 Euro am meisten ein.",
+      "blocks": [],
+      "whyGood": "Viele Menschen in Flensburg haben gespendet und helfen so Geflüchteten mit Sprachkursen und einer offenen Anlaufstelle.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/benefiz-auktion-12000-euro-fuer-flensburger-fluechtlingshilfe,regionflensburgnews-4104.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 7,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.ndr.de/image/b3c27f30-4237-4ca8-a80c-0a838e0071f9/AAABooobGVk/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/schleswig-holstein/flensburg_nordfriesland_schleswig-flensburg/benefiz-auktion-12000-euro-fuer-flensburger-fluechtlingshilfe,regionflensburgnews-4104.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r05",
+      "ressort": "region",
+      "regions": [
+        "BY"
+      ],
+      "kicker": "Penzberg",
+      "headline": "Roche investiert 200 Millionen Euro in Penzberg",
+      "teaser": "Der Pharmakonzern Roche will rund 200 Millionen Euro in sein Werk in Penzberg stecken. Das Geld soll die Infrastruktur für die biotechnologische Herstellung stärken. Roche hebt damit den Investitionsstopp für Deutschland auf, nachdem die Bundesregierung Firmen mit Standort hier entgegenkam.",
+      "blocks": [],
+      "whyGood": "Das Werk in Oberbayern bekommt frisches Geld, und das stärkt den Standort für die rund 7.900 Beschäftigten.",
+      "honestNote": "Roche spricht nur von einem ersten Signal und fordert weitere Reformen für künftige Investitionen.",
+      "sources": [
+        {
+          "name": "BR24 Oberbayern",
+          "url": "https://www.br.de/nachrichten/wirtschaft/millionen-fuer-penzberg-wieso-roche-doch-wieder-investiert,VeQcUSB",
           "language": "Deutsch"
         }
       ],
@@ -1706,28 +1442,178 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.tagesschau.de/image/fffb1a2f-e227-4f61-b915-c4bae45f8465/AAABopJxrmQ/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "SWR",
-        "source": "https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/eiswiese-in-donaueschingen-wird-geflutet-wie-aus-einer-wiese-eine-eisflaeche-wird-100.html",
+        "url": "https://img.br.de/a9ed91db-ae9e-4c65-82f8-eaca6f628616.jpeg?q=80&rect=40%2C0%2C3400%2C1914&w=1600&h=900",
+        "credit": "BR24 Oberbayern",
+        "source": "https://www.br.de/nachrichten/wirtschaft/millionen-fuer-penzberg-wieso-roche-doch-wieder-investiert,VeQcUSB",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r06",
+      "id": "2026-12-22-r06",
       "ressort": "region",
       "regions": [
-        "BY"
+        "BB"
       ],
-      "kicker": "Sonnefeld",
-      "headline": "Ausgebüxtes Wallaby Hansi ist nach einer Woche wieder zu Hause",
-      "teaser": "Fast eine Woche lang war das Wallaby Hansi in Oberfranken unterwegs. Ausgerechnet zur Weihnachtsfeier seines Besitzers tauchte es wieder am Gehege in Sonnefeld auf. Der Halter und seine Belegschaft fingen das Tier ein. Nun ist Hansi wieder mit Speedy vereint.",
+      "kicker": "Potsdam",
+      "headline": "Brandenburg lädt einsame Menschen zum Weihnachtsessen ein",
+      "teaser": "In Potsdam, Oranienburg und Luckenwalde feiern Menschen, die sonst allein wären, gemeinsam Weihnachten. In Potsdam servieren rund 35 Ehrenamtliche Ente, Rotkohl und Klöße. Alle 100 Plätze waren schnell vergeben.",
       "blocks": [],
-      "whyGood": "Die beiden kleinen Kängurus sind wohlbehalten zurück und feiern Weihnachten zu Hause.",
+      "whyGood": "Wer an den Feiertagen allein wäre, findet in mehreren Städten Gesellschaft, ein warmes Essen und neue Kontakte.",
       "honestNote": null,
       "sources": [
         {
-          "name": "BR24 Oberfranken",
-          "url": "https://www.br.de/nachrichten/bayern/ausgebuexte-wallabys-in-oberfranken-auch-hansi-wieder-daheim,VeLq0LE",
+          "name": "rbb24",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/weihnachten-einsamkeit-senioren-fest-zusammen-gemeinschaft-potsdam-oranienburg-luckenwalde.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.tagesschau.de/image/acdc1c54-d1c3-4162-9e96-ff643f612502/AAABopiS3sc/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "rbb24",
+        "source": "https://www.rbb24.de/panorama/beitrag/2026/12/weihnachten-einsamkeit-senioren-fest-zusammen-gemeinschaft-potsdam-oranienburg-luckenwalde.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r07",
+      "ressort": "region",
+      "regions": [
+        "HB"
+      ],
+      "kicker": "Bremen-Hastedt",
+      "headline": "„Klein Mexiko“ in Bremen: Siedlung feiert Gemeinschaft",
+      "teaser": "Die Wohnsiedlung „Klein Mexiko“ in Bremen-Hastedt wird 100 Jahre alt. Rund 350 Mini-Häuser stehen dort wie ein kleines Dorf in der Stadt. In diesem Jahr öffneten 24 Familien ihre Vorgartenpforte für einen lebendigen Adventskalender.",
+      "blocks": [],
+      "whyGood": "Eine Nachbarschaft hält seit 100 Jahren zusammen und feiert mit Laternelaufen, Osterfeuer und Weihnachtsmarkt bis heute gemeinsam.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "buten un binnen",
+          "url": "https://www.butenunbinnen.de/nachrichten/klein-mexiko-bremen-hundert-jahre-100.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://www.butenunbinnen.de/bilder/klein-mexiko-bremen-104~_v-1280x720_c-1797609652665.jpg",
+        "credit": "buten un binnen",
+        "source": "https://www.butenunbinnen.de/nachrichten/klein-mexiko-bremen-hundert-jahre-100.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r08",
+      "ressort": "region",
+      "regions": [
+        "HH"
+      ],
+      "kicker": "Hamburg",
+      "headline": "Hamburg kauft 280 neue Elektrobusse für 255 Millionen Euro",
+      "teaser": "Hamburg setzt auf mehr Elektrobusse. Die Stadt nutzt 255 Millionen Euro aus dem Sondervermögen des Bundes für rund 280 emissionsfreie Busse. Sie sollen bis 2030 hinzukommen und fahren für die Hochbahn und die Verkehrsbetriebe Hamburg-Holstein.",
+      "blocks": [],
+      "whyGood": "Mehr leise, saubere Busse bedeuten weniger Abgase und weniger Lärm auf Hamburgs Straßen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-kauft-280-e-busse-fuer-255-millionen,e-busse-120.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.ndr.de/image/eae7c784-a156-42e1-864c-e975475e7c7d/AAABopcEx9g/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/hamburg/hamburg-kauft-280-e-busse-fuer-255-millionen,e-busse-120.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r10",
+      "ressort": "region",
+      "regions": [
+        "MV"
+      ],
+      "kicker": "Bad Doberan",
+      "headline": "300.000 Fahrgäste im kostenlosen Citybus in Bad Doberan",
+      "teaser": "Der kostenlose Citybus in Bad Doberan hat seinen 300.000. Fahrgast begrüßt. Bürgermeister Jochen Arenz und rebus-Geschäftsführer Thomas Nienkerk überraschten ihn an der Haltestelle Markt mit einem Geschenk. Seit dem Start 2020 haben sich die Fahrgastzahlen mehr als verdreifacht.",
+      "blocks": [],
+      "whyGood": "Ein Bus ohne Fahrpreis bringt viele Menschen zu Ärzten, zum Bahnhof und in die Innenstadt.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/300000-fahgast-im-kostenfreien-citybus-in-bad-doberan,mvregiorostock-5792.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.ndr.de/image/08cef623-93d0-45dc-9b6b-bac97ac0ed18/AAABopikhc0/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/300000-fahgast-im-kostenfreien-citybus-in-bad-doberan,mvregiorostock-5792.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r11",
+      "ressort": "region",
+      "regions": [
+        "NW"
+      ],
+      "kicker": "Velen",
+      "headline": "Velener Laden hat alles aus 50 Jahren, Kunden retten ihn vor Umbau",
+      "teaser": "Michael Büning aus Velen hat in seinem Laden nie etwas weggeworfen. Über 20.000 Artikel sind so zusammengekommen, vieles noch original verpackt. Als er renovieren wollte, protestierten die Kunden. Also bleibt alles, wie es ist.",
+      "blocks": [],
+      "whyGood": "Ein persönlicher Laden hält an seiner Geschichte fest, und die Kundschaft hält ihm dafür die Treue.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "WDR",
+          "url": "https://www1.wdr.de/nrw/muensterland/kreis-borken/velen-laden-letzter-seiner-art-100.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.tagesschau.de/image/4695a0ed-0e17-4c9d-8b13-86bf1d4cd488/AAABopncb14/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "WDR",
+        "source": "https://www1.wdr.de/nrw/muensterland/kreis-borken/velen-laden-letzter-seiner-art-100.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r12",
+      "ressort": "region",
+      "regions": [
+        "SN"
+      ],
+      "kicker": "Schwarzkollm",
+      "headline": "Sorbisches Bescherkind zieht wieder durch Schwarzkollm",
+      "teaser": "Einmal im Jahr bringt das sorbische Bescherkind den Menschen in Schwarzkollm Glück, Gesundheit und Segen. Frauen der Brauchtumsgruppe kleiden es eine Stunde lang in eine kostbare Hochzeitstracht. Der alte Brauch wurde 2019 neu belebt.",
+      "blocks": [],
+      "whyGood": "Ein jahrhundertealter Weihnachtsbrauch lebt im Dorf wieder auf und verbindet die Menschen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen/bautzen/bautzen-hoyerswerda-kamenz/brauch-bescherkind-sorbisch-schwarzkollm,sorbisches-bescherkind-schwarzkollm-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1736,33 +1622,33 @@
       "country": "DE",
       "terms": [
         {
-          "term": "Wallaby",
-          "text": "Ein Wallaby ist ein kleines Känguru. Wallabys stammen aus Australien und werden auch in Gehegen gehalten."
+          "term": "sorbisch",
+          "text": "Die Sorben sind eine slawische Minderheit in der Lausitz. Sie haben eigene Bräuche, Trachten und eine eigene Sprache."
         }
       ],
       "image": {
-        "url": "https://img.br.de/c0a92ba6-a69c-4ffb-951a-73294b438216.jpeg?q=80&rect=0%2C660%2C8256%2C4640&w=1600&h=900",
-        "credit": "BR24 Oberfranken",
-        "source": "https://www.br.de/nachrichten/bayern/ausgebuexte-wallabys-in-oberfranken-auch-hansi-wieder-daheim,VeLq0LE",
+        "url": "https://images.mdr.de/image/6588dd13-2080-40a1-a215-86ec731db778/AAABopiKO2Y/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "MDR",
+        "source": "https://www.mdr.de/nachrichten/sachsen/bautzen/bautzen-hoyerswerda-kamenz/brauch-bescherkind-sorbisch-schwarzkollm,sorbisches-bescherkind-schwarzkollm-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r07",
+      "id": "2026-12-22-r13",
       "ressort": "region",
       "regions": [
-        "HH"
+        "SN"
       ],
-      "kicker": "Hamburg",
-      "headline": "Hamburger „Milk Chess Club“ holt junge Leute ans Schachbrett",
-      "teaser": "Gabriel Brunträger hat im April in Hamburg den „Milk Chess Club“ gegründet. Fast jeden Monat treffen sich junge Menschen an wechselnden Orten zu Schach, Musik und Drinks. Beim Schach-Roulette wechseln die Partner, ganz egal, wie gut man spielt.",
+      "kicker": "Forstbezirk Eibenstock",
+      "headline": "Försterin lädt Künstler zum Malen in den Erzgebirgswald ein",
+      "teaser": "Die Revierförsterin Anne Borowski öffnet ihren Wald für Kunst. Die Malerin Ramona Markstein lebte im März mehrere Tage in einer Jagdhütte und malte draußen. So treffen Forstwirtschaft und künstlerisches Erleben aufeinander.",
       "blocks": [],
-      "whyGood": "Schach wird zum offenen Treffpunkt, an dem auch Anfänger schnell Anschluss finden.",
+      "whyGood": "Eine Försterin zeigt, dass der Wald Arbeitsort und Inspiration zugleich sein kann.",
       "honestNote": null,
       "sources": [
         {
-          "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/hamburg/wie-hamburgs-milk-chess-club-junge-menschen-ans-brett-lockt,schach-182.html",
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen/chemnitz/zwickau/kuenstler-malen-wald-erzgebirge-inspiration-romantik,foersterin-wald-kunst-kultur-news-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1771,59 +1657,28 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.ndr.de/image/02ac86ac-09f6-4485-bc8a-81aeefa9e777/AAABoo4BrBc/AAABnSSveow/16x9-1280.jpg",
-        "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/hamburg/wie-hamburgs-milk-chess-club-junge-menschen-ans-brett-lockt,schach-182.html",
+        "url": "https://images.mdr.de/image/e25cef3b-75fc-499f-b264-31f10d5bbb9b/AAABopegCyA/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "MDR",
+        "source": "https://www.mdr.de/nachrichten/sachsen/chemnitz/zwickau/kuenstler-malen-wald-erzgebirge-inspiration-romantik,foersterin-wald-kunst-kultur-news-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r09",
+      "id": "2026-12-22-r14",
       "ressort": "region",
       "regions": [
-        "SL"
+        "ST"
       ],
-      "kicker": "Saarbrücken",
-      "headline": "Ludwigskirche wird zur Leinwand für Lichtkunst",
-      "teaser": "Vom 8. bis 10. Januar 2027 findet in Saarbrücken die dritte Ausgabe des Lichtkunstfestivals Apollon statt. Künstlerinnen und Künstler zeigen an der Ludwigskirche digitale Werke zum 70-jährigen Bestehen des Saarlandes. Der Eintritt ist frei.",
+      "kicker": "Magdeburg",
+      "headline": "Stiftungen sammeln Millionen für Demokratieprojekte in Sachsen-Anhalt",
+      "teaser": "Mehrere Stiftungen und Organisationen wollen Initiativen in Sachsen-Anhalt mit Millionen Euro helfen. Der Deutsche Fonds für Demokratie plant 2,4 Millionen Euro, die Robert Bosch-Stiftung 1,5 Millionen. Auch Jan Böhmermann und Olli Schulz sammelten mehr als eine Million Euro.",
       "blocks": [],
-      "whyGood": "Ein kostenloses Lichtfestival macht die Geschichte des Saarlandes mitten in der Stadt für alle erlebbar.",
-      "honestNote": null,
+      "whyGood": "Viele Menschen und Stiftungen halten zusammen und stärken das Ehrenamt vor Ort.",
+      "honestNote": "Das Geld reicht laut Marco Wanderwitz nicht für alle Initiativen, die Hilfe beantragt haben.",
       "sources": [
         {
-          "name": "SR",
-          "url": "https://www.sr.de/sr/srkultur/home/aktuelles/lichtkunstfestival_apollon_ludwigskirche_100.html",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [],
-      "gallery": true,
-      "image": {
-        "url": "https://images.tagesschau.de/image/05c8bf72-a233-4d67-af9d-7405d79028fe/AAABopSwcbU/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "SR",
-        "source": "https://www.sr.de/sr/srkultur/home/aktuelles/lichtkunstfestival_apollon_ludwigskirche_100.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-r10",
-      "ressort": "region",
-      "regions": [
-        "SL"
-      ],
-      "kicker": "Saarbrücken",
-      "headline": "Saarbrücken zieht ins Champions-League-Viertelfinale ein",
-      "teaser": "Der 1. FC Saarbrücken Tischtennis steht im Viertelfinale der Champions League. Nach der 2:3-Niederlage im Hinspiel gewann das Team das Rückspiel gegen Lille klar mit 3:0. Hugo Calderano, Patrick Franziska und Eduard Ionescu holten die Punkte.",
-      "blocks": [],
-      "whyGood": "Das Team zeigt nach einem Rückschlag Stärke und bleibt im Rennen um den fünften Titel in Folge.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "SR",
-          "url": "https://www.sr.de/sr/home/sport/ettu_tischtennis_championsleague_saarbruecken_lille_100.html",
+          "name": "MDR",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/stiftungen-millionen-vereine-haushaltssperre-foerderungen,spenden-demokratie-projekte-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1832,161 +1687,159 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.tagesschau.de/image/05069708-1c56-4219-9451-ac565a8b5e44/AAABopQS90Y/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "SR",
-        "source": "https://www.sr.de/sr/home/sport/ettu_tischtennis_championsleague_saarbruecken_lille_100.html",
+        "url": "https://images.mdr.de/image/86ad7e74-7e8a-43d4-b2ed-7dab8ab925e4/AAABopdgugU/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "MDR",
+        "source": "https://www.mdr.de/nachrichten/sachsen-anhalt/stiftungen-millionen-vereine-haushaltssperre-foerderungen,spenden-demokratie-projekte-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-21-r11",
-      "ressort": "region",
-      "regions": [
-        "SH"
-      ],
-      "kicker": "Kiel",
-      "headline": "1.500 Weihnachtsbiker sammeln in Kiel Spenden für Kinder",
-      "teaser": "Beim zwölften „X-Mas-Ride“ fuhren rund 1.500 verkleidete Biker durch Kiel und das Umland. Die Polizei hatte nur mit etwa 1.000 gerechnet. Die Biker sammelten Spenden für den Verein Förde Lütten, der benachteiligten Kindern hilft.",
-      "blocks": [],
-      "whyGood": "Aus einer Weihnachtstour wird Hilfe für Kinder, die weniger Chancen haben.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/schleswig-holstein/rund-1500-verkleidete-biker-fahren-bei-x-mas-ride-durch-kiel,xmas-122.html",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://images.ndr.de/image/8dd3a019-72ee-4dd0-8f61-125c43effd71/AAABoo8-x_U/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/schleswig-holstein/rund-1500-verkleidete-biker-fahren-bei-x-mas-ride-durch-kiel,xmas-122.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-21-r12",
+      "id": "2026-12-22-r15",
       "ressort": "region",
       "regions": [
         "TH"
       ],
       "kicker": "Schneekopf",
-      "headline": "Neue Gehlberger Hütte auf dem Schneekopf soll bald öffnen",
-      "teaser": "Auf Thüringens bekanntestem Gipfel soll es bald wieder etwas zu essen und zu trinken geben. Katrin Schmidt, die die Hütte gebaut hat, will sie wieder selbst betreiben. Am 26. Dezember möchte sie öffnen.",
+      "headline": "Schneekopf-Hütte soll bald wieder Gäste bewirten",
+      "teaser": "Auf Thüringens bekanntestem Gipfel soll es bald wieder etwas zu essen und zu trinken geben. Katrin Schmidt, die die Neue Gehlberger Hütte gebaut hat, will sie wieder selbst betreiben. Am 26. Dezember möchte sie öffnen.",
       "blocks": [],
-      "whyGood": "Wanderer können sich auf dem Schneekopf bald wieder aufwärmen und stärken.",
-      "honestNote": "Ob die Öffnung am 26. Dezember klappt, hängt noch davon ab, ob sie genug Personal findet.",
+      "whyGood": "Wanderer können sich bald wieder oben auf dem Schneekopf aufwärmen und stärken.",
+      "honestNote": "Noch fehlt Personal, deshalb ist offen, ob die Öffnung am 26. Dezember klappt.",
       "sources": [
         {
           "name": "MDR",
-          "url": "https://www.mdr.de/nachrichten/thueringen/sued-thueringen/suhl/neue-gehlberger-huette-vor-wiedereroeffnung,schneekopf-132.html",
+          "url": "https://www.mdr.de/nachrichten/thueringen/sued-thueringen/suhl/wald-gastronomie-gehlberger-huette,schneekopf-132.html",
           "language": "Deutsch"
         }
       ],
       "brief": true,
       "score": 6,
       "country": "DE",
+      "terms": []
+    },
+    {
+      "id": "2026-12-22-r16",
+      "ressort": "region",
+      "regions": [
+        "MV"
+      ],
+      "kicker": "Neubrandenburg",
+      "headline": "Neubrandenburg: Behelfsbrücke über den Oberbach ist fertig",
+      "teaser": "In Neubrandenburg können Fußgänger und Radfahrer den Oberbach jetzt barrierefrei überqueren. Die Behelfsbrücke in der Rostocker Straße ist freigegeben. So bleibt der Weg offen, während die Oberbachbrücke neu gebaut wird.",
+      "blocks": [],
+      "whyGood": "Auch während der Bauzeit kommen alle sicher und ohne Hindernisse über den Bach.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/neubrandenburg-behelfsbruecke-ueber-oberbach-ist-fertig,mvregioneubrandenburg-6224.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 5,
+      "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.mdr.de/image/e481534f-74b5-4077-a56a-78db03b9bad7/AAABopTibtg/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "MDR",
-        "source": "https://www.mdr.de/nachrichten/thueringen/sued-thueringen/suhl/neue-gehlberger-huette-vor-wiedereroeffnung,schneekopf-132.html",
+        "url": "https://images.ndr.de/image/d7cf26aa-43e6-4121-94d3-3daa20479172/AAABoplMQpo/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/neubrandenburg-behelfsbruecke-ueber-oberbach-ist-fertig,mvregioneubrandenburg-6224.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2026-12-22-r17",
+      "ressort": "region",
+      "regions": [
+        "SH"
+      ],
+      "kicker": "Kiel",
+      "headline": "Kreativzentrum Alte Mu in Kiel wird saniert",
+      "teaser": "Die Kieler Ratsversammlung hat den Weg für die Sanierung der Alten Mu frei gemacht. 1,5 Millionen Euro fließen in die fast 70 Jahre alten Pavillons am Lorentzendamm. Auf dem Gelände soll ein Modellquartier für Wohnen, Arbeiten und Kultur entstehen.",
+      "blocks": [],
+      "whyGood": "Kreative, Initiativen und Start-ups bekommen bessere Räume, und auf dem Gelände entsteht ein Quartier mit Wohnungen auch für Studenten.",
+      "honestNote": "Der Baustart ist erst für August 2027 geplant, und es ist der erste von vier Bauabschnitten.",
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/schleswig-holstein/kiel_neumuenster_ploen_rendsburg-eckernfoerde/alte-mu-in-kiel-15-millionen-euro-fuer-sanierung,regionkielnews-3494.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 5,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.ndr.de/image/ef7e2a6e-e966-4296-8951-b423f3f1c6a4/AAABnQFsOVg/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/schleswig-holstein/kiel_neumuenster_ploen_rendsburg-eckernfoerde/alte-mu-in-kiel-15-millionen-euro-fuer-sanierung,regionkielnews-3494.html",
         "kind": "source"
       }
     }
   ],
   "recipe": {
-    "title": "Weihnachtlicher Früchtekuchen auf die Schnelle",
-    "intro": "Dieser Früchtekuchen kommt ohne tagelanges Einweichen aus und passt perfekt in die letzten Tage vor Weihnachten. Er ist saftig, duftet nach Gewürzen und gelingt mit weichen Trockenfrüchten ganz einfach.",
-    "servings": 12,
-    "minutes": 115,
+    "title": "Feigen-Feta-Tarte mit Honig und Pinienkernen",
+    "intro": "Diese Tarte ist in wenigen Minuten belegt und kommt goldbraun aus dem Ofen. Mit Feta, Pesto und süßen Feigen sieht sie festlich aus und passt gut in die Weihnachtswoche.",
+    "servings": 4,
+    "minutes": 45,
     "difficulty": "einfach",
     "ingredients": [
       {
+        "amount": 320,
+        "unit": "g",
+        "item": "Blätterteig (Rolle, aus Butter)"
+      },
+      {
+        "amount": 100,
+        "unit": "g",
+        "item": "Frischkäse (Vollfett)"
+      },
+      {
         "amount": 50,
         "unit": "g",
-        "item": "ungesalzene Nüsse nach Wahl (oder 50 g mehr Trockenfrüchte)"
+        "item": "frisches Basilikumpesto"
       },
       {
-        "amount": 350,
+        "amount": 200,
         "unit": "g",
-        "item": "weiche Trockenfrüchte nach Wahl, zum Beispiel Sultaninen, Aprikosen, Pflaumen, Belegkirschen"
+        "item": "Feta (vegetarisch), zerbröckelt"
       },
       {
-        "amount": 50,
-        "unit": "g",
-        "item": "gehacktes Orangeat oder Zitronat (oder 50 g mehr Trockenfrüchte)"
-      },
-      {
-        "amount": 175,
-        "unit": "g",
-        "item": "weiche Butter, plus etwas zum Einfetten"
-      },
-      {
-        "amount": 175,
-        "unit": "g",
-        "item": "weicher heller brauner Zucker"
+        "amount": 10,
+        "unit": "Stück",
+        "item": "Feigen, der Länge nach in Drittel geschnitten"
       },
       {
         "amount": 3,
-        "unit": "Stück",
-        "item": "Eier, verquirlt"
-      },
-      {
-        "amount": 175,
-        "unit": "g",
-        "item": "Weizenmehl Type 405"
-      },
-      {
-        "amount": 120,
-        "unit": "g",
-        "item": "gemahlene Mandeln"
-      },
-      {
-        "amount": 2,
         "unit": "TL",
-        "item": "Backpulver"
+        "item": "flüssiger Honig"
+      },
+      {
+        "amount": 3,
+        "unit": "EL",
+        "item": "Pinienkerne, geröstet"
       },
       {
         "amount": 1,
-        "unit": "Prise",
-        "item": "feines Salz"
-      },
-      {
-        "amount": 1,
-        "unit": "TL",
-        "item": "Lebkuchengewürz oder Kuchengewürzmischung"
-      },
-      {
-        "amount": 2,
-        "unit": "EL",
-        "item": "Whisky, Rum oder Likörwein (optional)"
-      },
-      {
-        "amount": 2,
-        "unit": "EL",
-        "item": "glatte Aprikosenmarmelade, zum Glasieren (optional)"
+        "unit": "Handvoll",
+        "item": "frische Basilikum- oder Minzblätter oder andere zarte Kräuter"
       }
     ],
     "steps": [
-      "Ofen auf 180 °C (160 °C Umluft) vorheizen. Die Nüsse grob hacken und auf einem Blech etwa 10 Minuten rösten, bis sie duften. Auf einen kalten Teller geben, damit sie abkühlen.",
-      "Eine tiefe Springform (18 cm) einfetten und mit Backpapier auslegen. Größere Trockenfrüchte in etwa rosinengroße Stücke schneiden, am schnellsten geht das mit einer Schere.",
-      "Mehl, gemahlene Mandeln, Backpulver, Salz und Gewürz in einer Schüssel verquirlen. Die Eier in einem Krug verschlagen.",
-      "Die Butter cremig rühren. Den Zucker zugeben und weiterrühren, bis die Masse hell und sehr luftig ist.",
-      "Die Eier nach und nach unterrühren. Wird die Masse körnig, zuerst 2 EL der Mehlmischung zugeben. Dann die restliche Mehlmischung vorsichtig unterheben.",
-      "Früchte, Nüsse und Orangeat unterheben. Der Teig soll recht fest sein. In die Form füllen und glatt streichen.",
-      "Etwa 1 Stunde 15 Minuten backen, dann prüfen. Der Kuchen ist fertig, wenn die Oberfläche fest und goldbraun ist und kein Teig am Holzstäbchen klebt.",
-      "Den warmen Kuchen mit einem Stäbchen einstechen und mit Alkohol beträufeln, falls gewünscht. In der Form auskühlen lassen. Zum Glasieren die Marmelade erwärmen und aufpinseln."
+      "Den Ofen auf 220 Grad Ober und Unterhitze oder 200 Grad Umluft vorheizen.",
+      "Den Blätterteig auf einem großen Backblech ausrollen. Das Papier der Verpackung dient dabei als Backpapier.",
+      "Frischkäse und Pesto verrühren. Die Mischung auf dem Teig verstreichen und rundherum 2,5 cm Rand frei lassen.",
+      "Den Feta darüber bröckeln und die Feigenscheiben darauf legen.",
+      "20 bis 25 Minuten backen, bis der Teig goldbraun ist. Bei starker Ofenhitze lieber schon nach 20 Minuten nachsehen.",
+      "Die Pinienkerne auf einem zweiten Blech in den letzten 6 Minuten mitrösten.",
+      "Die Tarte mit Honig beträufeln, mit Pinienkernen und Kräutern bestreuen und heiß oder lauwarm servieren."
     ],
-    "tip": "Wenn die Form 20 cm groß ist, schon nach gut einer Stunde nachsehen. Der Kuchen wird dann flacher, schmeckt aber genauso gut. Statt Mandeln gehen auch 120 g mehr Mehl.",
-    "icon": "birthday.cake.fill",
+    "tip": "Dazu passt ein Blattsalat mit Dressing oder knusprige Ofenkartoffeln.",
+    "icon": "leaf.fill",
     "source": {
       "name": "Guardian Food",
-      "url": "https://www.theguardian.com/food/2026/dec/20/last-minute-christmas-fruit-cake-recipe-felicity-cloake"
+      "url": "https://www.theguardian.com/food/2026/dec/21/quick-easy-fig-feta-tart-recipe-honey-pine-nuts-rukmini-iyer"
     }
   }
 }
