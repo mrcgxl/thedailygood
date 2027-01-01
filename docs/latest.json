@@ -1,629 +1,272 @@
 {
-  "date": "2026-12-31",
-  "number": 94,
+  "date": "2027-01-01",
+  "number": 95,
   "isSample": false,
-  "leadStoryID": "2026-12-31-01",
+  "leadStoryID": "2027-01-01-01",
   "stories": [
     {
-      "id": "2026-12-31-01",
+      "id": "2027-01-01-01",
       "ressort": "natur",
-      "kicker": "Brasilien",
-      "headline": "Brasilien: Weniger Waldverlust im Amazonas und im Cerrado",
-      "teaser": "Satelliten zeigen: In beiden Regionen wird so wenig Wald gerodet wie nie seit Beginn der Messungen. Gleichzeitig wachsen die Flächen, die wieder aufgeforstet werden.",
+      "kicker": "Somerset",
+      "headline": "Wildkatzen bekommen in England erstmals wieder Junge in Freiheit",
+      "teaser": "Im Wald von Selwood sind Kätzchen aufgetaucht. Seit mehr als hundert Jahren gab es in England keine frei lebenden Wildkatzen mehr.",
       "blocks": [
         {
-          "type": "bigNumber",
-          "value": "42",
-          "unit": "%",
-          "caption": "weniger Waldverlust im Amazonas als im Jahr davor, rund 3.340 Quadratkilometer",
-          "icon": "tree.fill"
+          "type": "count",
+          "value": 36,
+          "icon": "pawprint.fill",
+          "caption": "Wildkatzen wurden seit Ende 2025 in Wäldern in Somerset ausgewildert"
         },
         {
+          "type": "share",
+          "value": 70,
+          "label": "Zustimmung in Umfragen",
+          "caption": "Mehr als 70 Prozent der Befragten unterstützen die Rückkehr der Wildkatze."
+        },
+        {
+          "type": "timeline",
+          "title": null,
+          "items": [
+            {
+              "year": "1283",
+              "text": "Ein Adliger darf in Selwood Füchse, Hasen, Dachse und Katzen jagen."
+            },
+            {
+              "year": "1566",
+              "text": "Ein Gesetz setzt ein Kopfgeld auf Wildkatzen aus."
+            },
+            {
+              "year": "2023",
+              "text": "In Schottland werden Wildkatzen aus Zuchtprogrammen ausgewildert."
+            },
+            {
+              "year": "2025",
+              "text": "In Somerset beginnt die Auswilderung. Im Sommer kommen Kätzchen zur Welt."
+            }
+          ]
+        }
+      ],
+      "whyGood": "Eine Art, die in England ausgerottet war, zieht dort wieder Junge auf. Auch Vögel und Insekten wurden auf einem Hof in der Nähe häufiger.",
+      "honestNote": "Ob sich die Wildkatzen dauerhaft halten, muss sich noch zeigen.",
+      "sources": [
+        {
+          "name": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+          "language": "Englisch"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+          "language": "Englisch"
+        }
+      ],
+      "score": 8,
+      "country": "GB",
+      "terms": [],
+      "guess": {
+        "question": "Wie viele Wildkatzen wurden seit Ende 2025 in Somerset ausgewildert?",
+        "options": [
+          "6",
+          "36",
+          "360"
+        ],
+        "answer": 1,
+        "reveal": "Es waren 36 Wildkatzen. Sie verteilten sich in einem Jahr über den Süden von Somerset bis nach Wiltshire.",
+        "icon": "pawprint.fill"
+      },
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=70f8e3df8c5e36f295afb3c867d8bb6e",
+        "credit": "Guardian Environment",
+        "source": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-02",
+      "ressort": "sport",
+      "kicker": "Skispringen",
+      "headline": "Scharfenberg springt als erste Deutsche aufs Tournee-Podium",
+      "teaser": "Anna-Fay Scharfenberg schreibt bei der Vierschanzentournee in Garmisch Geschichte. Die Skispringerin kann es selbst noch kaum glauben.",
+      "blocks": [
+        {
           "type": "comparison",
-          "title": "Wiederaufforstung im Amazonas (Hektar)",
+          "title": "Vom besten Ergebnis zum Podium",
           "before": {
-            "label": "Vorjahr",
-            "value": 39600,
-            "display": "39.600 ha"
+            "label": "Oberstdorf",
+            "value": 12,
+            "display": "Platz 12"
           },
           "after": {
-            "label": "Jetzt",
-            "value": 63800,
-            "display": "63.800 ha"
+            "label": "Garmisch",
+            "value": 3,
+            "display": "Platz 3"
           }
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Im Cerrado sank der Waldverlust um 24 % auf rund 5.520 Quadratkilometer.",
-            "Die Zahlen kommen vom brasilianischen Weltraumforschungsinstitut INPE.",
-            "Das Projekt Araticum will rund 2 Millionen Hektar Cerrado wiederherstellen."
+            "Als erste deutsche Skispringerin auf dem Tournee-Podium",
+            "Im Finale gelang ihr der beste Telemark ihrer Karriere",
+            "Regen, Schneeregen und wechselnder Wind machten es schwer"
           ],
           "icons": [
-            "leaf.fill",
-            "antenna.radiowaves.left.and.right",
-            null
+            "trophy.fill",
+            "star.fill",
+            "cloud.fill"
           ]
         }
       ],
-      "whyGood": "Weniger Rodung schützt Tiere, Pflanzen und das Klima. Dass zugleich mehr Wald nachwächst, zeigt: Der Schutz wirkt.",
-      "honestNote": "Ein starker El Niño könnte den Trend 2027 wieder umkehren.",
+      "whyGood": "Eine junge Springerin wird bei der Tournee-Premiere der Frauen zur ersten deutschen Podiumsfahrerin. Das ganze Team freut sich mit ihr.",
+      "honestNote": null,
       "sources": [
         {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-          "language": "Englisch"
+          "name": "Sportschau",
+          "url": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
+          "language": "Deutsch"
+        },
+        {
+          "name": "kicker",
+          "url": "https://www.kicker.de/skisprung-sensation-scharfenberg-wird-dritte-und-weint-1284942/artikel#omrss",
+          "language": "Deutsch"
         }
       ],
       "score": 8,
-      "country": "BR",
+      "country": "DE",
       "terms": [
         {
-          "term": "Cerrado",
-          "text": "Eine große Savanne in Brasilien neben dem Amazonas. Dort wachsen Gras, Sträucher und viele Bäume, und es leben sehr viele Tierarten."
+          "term": "Telemark",
+          "text": "So heißt die Landung beim Skispringen, bei der ein Bein vor dem anderen steht. Sie gibt Haltungsnoten."
         }
       ],
       "guess": {
-        "question": "Seit wann wurde im Amazonas nicht mehr so wenig Wald verloren wie jetzt?",
+        "question": "Wie alt ist Anna-Fay Scharfenberg?",
         "options": [
-          "Seit 1958",
-          "Seit 1988",
-          "Seit 2008"
+          "16 Jahre",
+          "20 Jahre",
+          "26 Jahre"
         ],
         "answer": 1,
-        "reveal": "Der Waldverlust im Amazonas ist so niedrig wie seit 1988 nicht mehr.",
-        "icon": "tree.fill"
-      },
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
-        "credit": "Good News Network",
-        "source": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-02",
-      "ressort": "welt",
-      "kicker": "Schottland",
-      "headline": "Schottland schreibt Niststeine für Vögel in Neubauten vor",
-      "teaser": "Als erstes Land Großbritanniens verlangt Schottland eingebaute Nisthilfen in neuen Wohnhäusern. Sie sollen bedrohten Vögeln helfen.",
-      "blocks": [
-        {
-          "type": "share",
-          "value": 60,
-          "label": "Rückgang der Mauersegler seit 1995",
-          "caption": "So stark sind die Bestände in Großbritannien gesunken, vor allem durch fehlende Nistplätze."
-        },
-        {
-          "type": "bigNumber",
-          "value": "40.000",
-          "unit": "Paare",
-          "caption": "oder weniger Mauersegler brüten noch in Großbritannien.",
-          "icon": "bird.fill"
-        },
-        {
-          "type": "background",
-          "title": "Was sind Nistssteine?",
-          "text": "Nistssteine werden direkt in die Wand eingebaut. Außen sehen sie fast wie normale Ziegel aus. Innen haben sie eine Höhle mit kleinem Eingang. Sie fallen bei Sturm nicht ab und halten so lange wie das Haus."
-        }
-      ],
-      "whyGood": "Neue Häuser werden in Schottland künftig auch zu sicheren Nistplätzen. So bekommen bedrohte Vögel wieder Platz in der Stadt, ohne dass die Fassade anders aussieht.",
-      "honestNote": "Vor der Umsetzung folgt noch eine zwölfmonatige Beratung über die Bauvorschriften.",
-      "sources": [
-        {
-          "name": "Optimist Daily",
-          "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 7,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "Höhlenbrüter",
-          "text": "Das sind Vögel, die ihr Nest nicht auf einem Ast bauen, sondern in einer Höhle oder Spalte, zum Beispiel in Bäumen oder Mauern."
-        }
-      ],
-      "guess": {
-        "question": "Um wie viel Prozent sank die Zahl der Mauersegler in Großbritannien seit 1995?",
-        "options": [
-          "Um etwa 6 Prozent",
-          "Um etwa 25 Prozent",
-          "Um etwa 60 Prozent"
-        ],
-        "answer": 2,
-        "reveal": "Die Zahl der Mauersegler ist seit 1995 um 60 Prozent gesunken, weil Nistplätze fehlen.",
-        "icon": "bird.fill"
-      },
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/144014025_m-scaled.jpg",
-        "credit": "Optimist Daily",
-        "source": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-03",
-      "ressort": "sport",
-      "kicker": "Northumberland",
-      "headline": "Mark Allison läuft ein ganzes Jahr lang jeden Tag einen Halbmarathon",
-      "teaser": "Der Ausdauerläufer aus Bedlington sammelt Spenden für ein Hospiz. Heute läuft er seinen letzten Lauf.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "7.700",
-          "unit": "Kilometer",
-          "caption": "ist Mark Allison in diesem Jahr gelaufen, fast alles für den guten Zweck",
-          "icon": "figure.run"
-        },
-        {
-          "type": "facts",
-          "title": null,
-          "items": [
-            "Jeden Tag ein Halbmarathon von etwa 21 Kilometern",
-            "Mehr als 240 Spenden, rund 10.300 US-Dollar für das Hospiz",
-            "Auch an Weihnachten und im Winter auf dem Laufband in der Garage"
-          ],
-          "icons": [
-            "calendar",
-            "eurosign.circle.fill",
-            "heart.fill"
-          ]
-        }
-      ],
-      "whyGood": "Ein Mann läuft 365 Tage lang für andere. Sein Geld hilft einem Hospiz, das Kranke und ihre Familien kostenlos begleitet.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 7,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "Hospiz",
-          "text": "Ein Hospiz ist ein Haus, in dem Menschen am Ende ihres Lebens gepflegt werden. Auch ihre Familien bekommen dort Hilfe."
-        }
-      ],
-      "guess": {
-        "question": "Wie viele Kilometer ist Mark Allison in diesem Jahr insgesamt gelaufen?",
-        "options": [
-          "etwa 770 Kilometer",
-          "etwa 7.700 Kilometer",
-          "etwa 77.000 Kilometer"
-        ],
-        "answer": 1,
-        "reveal": "Fast 4.800 Meilen, also etwa 7.700 Kilometer, in 365 Halbmarathons.",
+        "reveal": "Mit 20 Jahren ist sie die Jüngste im deutschen Team.",
         "icon": "figure.run"
       },
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
-        "credit": "Good News Network",
-        "source": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+        "url": "https://images.sportschau.de/image/069794f4-821e-4937-9e0c-2f1e4ae1465e/AAABoszH2Zk/AAABnSSvrFg/16x9-big/scharfenberg-jubel-100.jpg?width=1280",
+        "credit": "Sportschau",
+        "source": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-04",
-      "ressort": "promis",
-      "kicker": "Großbritannien",
-      "headline": "Nick Park wird zum Ritter geschlagen",
-      "teaser": "Der Schöpfer von Wallace & Gromit steht auf der Neujahrsliste des Königs. Er sagt, damit habe er nie gerechnet.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "1.171",
-          "unit": "Menschen",
-          "caption": "stehen auf der Neujahrsliste des Königs, darunter viele aus Film und Fernsehen",
-          "icon": "person.3.fill"
-        },
-        {
-          "type": "timeline",
-          "title": "Ehrungen rund um Aardman",
-          "items": [
-            {
-              "year": "1997",
-              "text": "Nick Park erhält den Orden CBE."
-            },
-            {
-              "year": "2026",
-              "text": "Die Aardman-Gründer Peter Lord und David Sproxton werden zu Rittern geschlagen."
-            },
-            {
-              "year": "2027",
-              "text": "Nick Park steht auf der Neujahrsliste und wird ebenfalls Ritter."
-            }
-          ]
-        }
-      ],
-      "whyGood": "Ein Künstler, der mit Knetfiguren Millionen Menschen zum Lachen gebracht hat, wird geehrt. Auch seine langjährigen Weggefährten wurden in diesem Jahr ausgezeichnet.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "stern Lifestyle",
-          "url": "https://www.stern.de/lifestyle/leute/ehrungen-des-koenigshauses--macher-von--wallace-und-gromit--wird-zum-ritter-geschlagen-38761676.html",
-          "language": "Deutsch"
-        },
-        {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 7,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "Stop-Motion",
-          "text": "Bei diesem Trickfilm bewegt man Figuren Stück für Stück und fotografiert jeden Schritt. Zusammen ergeben die Bilder einen Film."
-        }
-      ],
-      "guess": {
-        "question": "Wie viele Menschen stehen auf der britischen Neujahrsliste mit Ehrungen?",
-        "options": [
-          "Etwa 120",
-          "Etwa 1.200",
-          "Etwa 12.000"
-        ],
-        "answer": 1,
-        "reveal": "Es sind 1.171 Menschen, die der König zum Jahreswechsel ehrt.",
-        "icon": "star.fill"
-      },
-      "image": {
-        "url": "https://image.stern.de/38761678/t/3T/v1/w1440/r1.7778/-/30--ycx55v3njpv4axs2048jpeg---92615ef9f2a9cb04.jpg",
-        "credit": "stern Lifestyle",
-        "source": "https://www.stern.de/lifestyle/leute/ehrungen-des-koenigshauses--macher-von--wallace-und-gromit--wird-zum-ritter-geschlagen-38761676.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-05",
-      "ressort": "design",
-      "kicker": "Europa",
-      "headline": "Neue Euroscheine zeigen Vögel und Flusslandschaften",
-      "teaser": "Die Europäische Zentralbank hat das Design für die nächste Euro-Generation gewählt. Es feiert Natur und Wasser. Die Scheine sollen Anfang der 2030er Jahre kommen.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "10",
-          "unit": "Mio. Menschen",
-          "caption": "haben fast schon online mitgestimmt. Das Naturdesign bekam die meisten positiven Rückmeldungen.",
-          "icon": "person.3.fill"
-        },
-        {
-          "type": "count",
-          "value": 6,
-          "icon": "bird.fill",
-          "caption": "Vogelarten zieren die Scheine, vom Eisvogel bis zum Weißstorch"
-        },
-        {
-          "type": "background",
-          "title": "Neues Motto",
-          "text": "Das Thema heißt „Flüsse und Vögel: Stärke in der Vielfalt“. Die Vögel fliegen über Flüsse und Feuchtgebiete. Wasser steht für die Kraft, die aus Zusammenarbeit entsteht. Die Rückseite zeigt EU-Institutionen."
-        }
-      ],
-      "whyGood": "Das Geld, das Millionen Menschen täglich in der Hand halten, erinnert künftig an Natur und Zusammenhalt. Fast zehn Millionen Menschen durften dabei mitentscheiden.",
-      "honestNote": "Die neuen Scheine sollen erst Anfang der 2030er Jahre in Umlauf kommen.",
-      "sources": [
-        {
-          "name": "My Modern Met",
-          "url": "https://mymodernmet.com/euro-banknote-redesign/?adt_ei={{ subscriber.email_address }}",
-          "language": "Englisch"
-        }
-      ],
-      "score": 7,
-      "country": null,
-      "terms": [],
-      "guess": {
-        "question": "Wie viele Menschen stimmten online über die zehn Entwürfe ab?",
-        "options": [
-          "Etwa 100.000",
-          "Etwa 1 Million",
-          "Fast 10 Millionen"
-        ],
-        "answer": 2,
-        "reveal": "Fast 10 Millionen Menschen gaben in einer Umfrage ihre Meinung zu den zehn Entwürfen ab.",
-        "icon": "banknote.fill"
-      },
-      "gallery": true,
-      "image": {
-        "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/euro-banknote-redesign-fb.png",
-        "credit": "My Modern Met",
-        "source": "https://mymodernmet.com/euro-banknote-redesign/?adt_ei={{ subscriber.email_address }}",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-06",
+      "id": "2027-01-01-03",
       "ressort": "wissenschaft",
-      "kicker": "Belgien",
-      "headline": "Alter Beton aus Belgien dichtet neue Risse selbst ab",
-      "teaser": "Forscher haben Beton aus einem Gerichtsgebäude in Verviers im Labor getestet. Er kann seine Risse auch nach langer Zeit noch von selbst verschließen.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "132",
-          "unit": "Jahre",
-          "caption": "alt ist der Beton aus dem Justizpalast von Verviers und bildet doch noch Kristalle im Riss",
-          "icon": "building.columns.fill"
-        },
-        {
-          "type": "share",
-          "value": 94,
-          "label": "Rissbreite im besten Fall geschlossen",
-          "caption": "Nach 28 Tagen im Wasser war der schmalste Spalt an der Oberfläche fast zu. Bei anderen Proben waren es vier Prozent."
-        },
-        {
-          "type": "background",
-          "title": "So heilt der Beton",
-          "text": "Dringt Wasser in einen Riss, löst es Calcium aus dem Zementstein. Mit Kohlendioxid entstehen daraus Kalkkristalle. Sie wachsen in den Spalt, der anfangs 132 Mikrometer breit war, und verengen ihn."
-        }
-      ],
-      "whyGood": "Alte Gebäude müssen vielleicht weniger repariert werden, weil sich manche Risse von selbst schließen. Das schont die ursprüngliche Bausubstanz und kann Kosten sparen.",
-      "honestNote": "Ob die Bauteile nach dem Schließen der Risse mehr Last tragen, haben die Forscher noch nicht untersucht.",
-      "sources": [
-        {
-          "name": "scinexx",
-          "url": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten/",
-          "language": "Deutsch"
-        }
-      ],
-      "score": 7,
-      "country": "BE",
-      "terms": [
-        {
-          "term": "Mikrometer",
-          "text": "Ein Mikrometer ist ein tausendstel Millimeter. Ein Haar ist etwa 50 bis 100 Mikrometer dick."
-        }
-      ],
-      "guess": {
-        "question": "Um wie viel Prozent wurde der schmalste Riss in 28 Tagen im Wasser an der Oberfläche enger?",
-        "options": [
-          "Um etwa 10 Prozent",
-          "Um etwa 50 Prozent",
-          "Um etwa 94 Prozent"
-        ],
-        "answer": 2,
-        "reveal": "Der anfangs 132 Mikrometer breite Spalt wurde am stärksten schmaler, um bis zu 94 Prozent.",
-        "icon": "building.columns.fill"
-      },
-      "image": {
-        "url": "https://www.scinexx.de/wp-content/uploads/riss-hennebique-beton-bruchflaeche.webp",
-        "credit": "scinexx",
-        "source": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-07",
-      "ressort": "technik",
-      "kicker": "Meeresschutz",
-      "headline": "Seevögel mit Mikrofonen spüren Schiffe ohne Ortungssignal auf",
-      "teaser": "Forschende haben Seevögel mit Rekordern und GPS ausgestattet. So hören sie Schiffe, die in keinen Ortungsdaten auftauchen.",
-      "blocks": [
-        {
-          "type": "share",
-          "value": 32,
-          "label": "Schiffsgeräusche ohne AIS-Signal",
-          "caption": "Mindestens so viele der aufgezeichneten Geräusche stammten von Schiffen, die im AIS nicht erfasst waren."
-        },
-        {
-          "type": "count",
-          "value": 20,
-          "icon": "bird.fill",
-          "caption": "Seevögel trugen leichte Audio-Rekorder und GPS-Empfänger auf dem Rücken"
-        },
-        {
-          "type": "background",
-          "title": "Was ist AIS?",
-          "text": "Über das Funksystem AIS senden Schiffe ihre Position öffentlich. Weltweit gelten drei Viertel der industriellen Fischereischiffe als nicht erfasst. Manche Schiffe müssen auch gar nicht senden."
-        }
-      ],
-      "whyGood": "Die Vögel zeigen, wo Schiffe unterwegs sind, die sonst unsichtbar bleiben. So lässt sich besser erkennen, wo Seevögel durch Fischerei in Gefahr geraten. Das hilft beim Schutz der Tiere.",
-      "honestNote": "Bisher müssen die Forschenden die Geräte wieder einsammeln, die Echtzeit-Erkennung ist noch eine Idee für die Zukunft.",
-      "sources": [
-        {
-          "name": "t3n",
-          "url": "https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-          "language": "Deutsch"
-        }
-      ],
-      "score": 7,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "AIS",
-          "text": "AIS ist ein Funksystem. Schiffe senden damit ihre Position, sodass man im Internet sehen kann, wo sie fahren."
-        }
-      ],
-      "guess": {
-        "question": "Wie lange waren Basstölpel im Schnitt täglich in der Nähe von Schiffen?",
-        "options": [
-          "Etwa 6 Minuten",
-          "Etwa 68 Minuten",
-          "Etwa 600 Minuten"
-        ],
-        "answer": 1,
-        "reveal": "Im Schnitt waren es 68 Minuten pro Tag, mindestens 22 davon bei Schiffen ohne AIS.",
-        "icon": "bird.fill"
-      },
-      "image": {
-        "url": "https://cdn.t3n.de/news/wp-content/uploads/2026/11/gannet1.jpeg?class=og",
-        "credit": "t3n",
-        "source": "https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-08",
-      "ressort": "architektur",
-      "kicker": "Seoul",
-      "headline": "Alte Mühle in Seoul wird Firmensitz mit Wand aus Glasbausteinen",
-      "teaser": "Das Büro Studio Heech gibt einer leerstehenden Mühle im Stadtteil Daeheung-dong neues Leben. Der alte Backstein bleibt, ein Schirm lässt weiches Licht herein.",
-      "blocks": [
-        {
-          "type": "facts",
-          "title": null,
-          "items": [
-            "Die leere Mühle wird Sitz einer Designfirma",
-            "Backstein und breite Rolltor-Öffnungen bleiben erhalten",
-            "Glasbausteine umgeben das Erdgeschoss"
-          ],
-          "icons": [
-            "building.2.fill",
-            "hammer.fill",
-            "sparkles"
-          ]
-        },
-        {
-          "type": "background",
-          "title": "Neues Leben für alte Gebäude",
-          "text": "Wenn man ein altes Haus umbaut, statt es abzureißen, nennt man das Umnutzung. Das Gebäude behält seine Spuren und seine Form. Es passt weiter zur Nachbarschaft und wird wieder genutzt."
-        }
-      ],
-      "whyGood": "Ein leeres Haus wird wieder genutzt, und seine Geschichte bleibt sichtbar. Das Viertel behält so ein Stück von seinem vertrauten Gesicht.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "designboom",
-          "url": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "KR",
-      "terms": [
-        {
-          "term": "Umnutzung",
-          "text": "Ein altes Gebäude bekommt eine neue Aufgabe, ohne dass es abgerissen wird. Aus einer Mühle wird zum Beispiel ein Büro."
-        }
-      ],
-      "guess": {
-        "question": "Wie nennt man es, wenn ein altes Haus umgebaut statt abgerissen wird?",
-        "options": [
-          "Umnutzung",
-          "Rückbau",
-          "Entkernung"
-        ],
-        "answer": 0,
-        "reveal": "Umnutzung: Das Gebäude behält Spuren und Form, passt weiter zur Nachbarschaft und wird wieder genutzt.",
-        "icon": "building.2.fill"
-      },
-      "gallery": true,
-      "image": {
-        "url": "https://www.designboom.com/twitterimages/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-1200-1.jpg",
-        "credit": "designboom",
-        "source": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-09",
-      "ressort": "zukunft",
-      "kicker": "China",
-      "headline": "Shanghai Electric baut erste Offshore-Windturbine mit 25 Megawatt",
-      "teaser": "In China ist eine neue Windturbine für das Meer vom Band gelaufen. Sie gehört zu den größten ihrer Art. Auf Wunsch kann jede Anlage einen eigenen Stromspeicher haben.",
+      "kicker": "Wälder weltweit",
+      "headline": "Bäume nehmen heute deutlich mehr CO2 auf als vor 100 Jahren",
+      "teaser": "Jahrringe von 144 Baumarten zeigen: Seit 1901 betreiben Bäume mehr Photosynthese. Wälder helfen so stärker gegen zu viel CO2 in der Luft.",
       "blocks": [
         {
           "type": "bigNumber",
           "value": "25",
-          "unit": "Megawatt",
-          "caption": "Leistung hat die erste Offshore-Turbine dieser Art von Shanghai Electric",
-          "icon": "wind"
+          "unit": "%",
+          "caption": "mehr CO2 nehmen Wälder heute auf als zu Beginn des 20. Jahrhunderts",
+          "icon": "tree.fill"
+        },
+        {
+          "type": "share",
+          "value": 25,
+          "label": "der menschlichen CO2-Emissionen",
+          "caption": "So viel nehmen Wälder jedes Jahr auf. Die neue Studie zeigt, dass Bäume dabei immer besser werden."
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Shanghai Electric hat die erste 25-Megawatt-Turbine gebaut",
-            "Sie ist für den Einsatz auf dem Meer gedacht",
-            "Jede Turbine kann ein eigenes Speichersystem haben"
+            "144 Baumarten aus 500 Wäldern wurden untersucht",
+            "Jahrringe lieferten Daten für mehr als 100 Jahre",
+            "Tropenwälder legten absolut am stärksten zu"
           ],
           "icons": [
-            "gearshape.fill",
-            "water.waves",
-            "battery.100"
+            "magnifyingglass",
+            "calendar",
+            "leaf.fill"
           ]
         }
       ],
-      "whyGood": "Stärkere Windturbinen können auf dem Meer mehr sauberen Strom liefern. Mit eigenem Speicher lässt sich Windstrom besser nutzen, auch wenn der Wind nachlässt.",
-      "honestNote": null,
+      "whyGood": "Bäume reagieren stärker auf mehr CO2 als bisher gedacht. Wälder zu schützen und wachsen zu lassen hilft dem Klima damit noch mehr.",
+      "honestNote": "Mehr Photosynthese bedeutet nicht automatisch schnelleres Wachstum oder mehr gespeicherten Kohlenstoff.",
       "sources": [
         {
-          "name": "Electrek",
-          "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
           "language": "Englisch"
         }
       ],
       "score": 6,
-      "country": "CN",
+      "country": "US",
       "terms": [
         {
-          "term": "Offshore",
-          "text": "Offshore heißt: auf dem Meer, weit weg vom Land. Offshore-Windturbinen stehen im Wasser und nutzen den starken Wind über dem Meer."
+          "term": "Photosynthese",
+          "text": "So nennt man es, wenn Pflanzen aus Licht, Wasser und CO2 ihre Nahrung herstellen. Dabei nehmen sie CO2 über die Blätter auf."
         }
       ],
       "guess": {
-        "question": "Wie viele Haushalte könnte eine so große Offshore-Turbine ungefähr mit Strom versorgen?",
+        "question": "Wie viel der menschlichen CO2-Emissionen nehmen Wälder jedes Jahr auf?",
         "options": [
-          "Etwa 500",
-          "Etwa 5.000",
-          "Etwa 50.000"
+          "Etwa ein Zwanzigstel",
+          "Etwa ein Viertel",
+          "Etwa drei Viertel"
         ],
         "answer": 1,
-        "reveal": "Das ist eine Schätzung, die im Text nicht belegt ist. Bitte vor Veröffentlichung prüfen oder Frage ersetzen.",
-        "icon": "wind"
+        "reveal": "Wälder nehmen etwa ein Viertel der menschlichen CO2-Emissionen pro Jahr auf.",
+        "icon": "tree.fill"
       },
       "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Barrow_Offshore_wind_turbines_NR.jpg/1280px-Barrow_Offshore_wind_turbines_NR.jpg",
-        "credit": "Original: Andy Dingley ; Edit: Muhammad, CC BY-SA 3.0, Wikimedia Commons",
-        "source": "https://commons.wikimedia.org/wiki/File:Barrow_Offshore_wind_turbines_NR.jpg",
-        "kind": "symbol"
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+        "credit": "Good News Network",
+        "source": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+        "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-10",
+      "id": "2027-01-01-04",
       "ressort": "gesundheit",
-      "kicker": "Gesundheit",
-      "headline": "Schall-Brille misst Gesichtslähmung ohne Kamera",
-      "teaser": "Forschende der Cornell University haben eine Brille entwickelt, die Gesichtsbewegungen per Schall erfasst. Sie soll Menschen mit Gesichtslähmung helfen.",
+      "kicker": "Altersforschung",
+      "headline": "Neue DNA-Moleküle spüren Zombiezellen in Mäusezellen auf",
+      "teaser": "Zwei Doktoranden der Mayo Clinic verbinden ihre Fachgebiete. So finden sie Zellen, die mit dem Altern zu tun haben. Die Idee galt zuerst als verrückt.",
       "blocks": [
         {
-          "type": "count",
-          "value": 22,
-          "icon": "person.fill",
-          "caption": "Patientinnen und Patienten mit Gesichtslähmung haben die Brille getestet"
+          "type": "bigNumber",
+          "value": "100",
+          "unit": "Billionen",
+          "caption": "zufällige DNA-Abfolgen wurden durchsucht, bis einige seltene passende Moleküle gefunden waren",
+          "icon": "magnifyingglass"
         },
         {
           "type": "steps",
-          "title": "So funktioniert die Brille",
+          "title": "So funktioniert es",
           "items": [
-            "Kleine Lautsprecher senden unhörbare Ultraschallwellen zum Gesicht.",
-            "Die Wellen prallen ab. Mikrofone fangen das Echo auf.",
-            "Eine KI deutet das Echo und vergleicht beide Gesichtshälften."
+            "Winzige, künstliche DNA-Stücke, sogenannte Aptamere, falten sich zu besonderen Formen.",
+            "Wie ein Schlüssel im Schloss passen sie nur zu bestimmten Eiweißen.",
+            "So erkennen sie Eiweiße auf der Oberfläche von Zombiezellen und markieren diese."
           ],
           "icons": [
-            "antenna.radiowaves.left.and.right",
-            "wind",
-            "cpu"
+            "atom",
+            "key.fill",
+            "magnifyingglass"
           ]
         },
         {
           "type": "background",
-          "title": "Was ist eine Gesichtslähmung?",
-          "text": "Bei einer Gesichtslähmung lassen sich Gesichtsmuskeln nicht mehr richtig bewegen. Ursachen sind zum Beispiel Bell-Lähmung, Infektionen, Verletzungen oder Schlaganfälle. Lächeln oder Blinzeln fällt dann schwer."
+          "title": "Was sind Zombiezellen?",
+          "text": "Fachleute nennen sie seneszente Zellen. Sie teilen sich nie wieder, bleiben aber am Leben. Sie können Entzündungen fördern und das Gewebe um sich herum stören."
         }
       ],
-      "whyGood": "Die Brille misst Bewegungen, ohne Bilder vom Gesicht aufzunehmen. Langfristig könnte sie helfen, gelähmte Gesichtsmuskeln wieder zu bewegen.",
-      "honestNote": "Bis die Brille gelähmte Muskeln wieder bewegen kann, ist noch viel Forschung nötig.",
+      "whyGood": "Bisher war es schwer, Zombiezellen sicher von gesunden Zellen zu unterscheiden. Die neue Methode könnte später genauere Behandlungen möglich machen, die gesundes Gewebe schonen.",
+      "honestNote": "Bisher wurde die Methode nur an Mäusezellen gezeigt, für Menschen braucht es weitere Forschung.",
       "sources": [
         {
-          "name": "New Atlas",
-          "url": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
           "language": "Englisch"
         }
       ],
@@ -631,73 +274,535 @@
       "country": "US",
       "terms": [
         {
-          "term": "Ultraschall",
-          "text": "Ultraschall sind Töne, die so hoch sind, dass Menschen sie nicht hören können. Man kann sie trotzdem messen."
+          "term": "Aptamere",
+          "text": "Aptamere sind winzige, künstlich hergestellte DNA-Stücke. Sie falten sich zu einer Form und können sich gezielt an bestimmte Eiweiße heften."
         },
         {
-          "term": "Bell-Lähmung",
-          "text": "Dabei ist der Gesichtsnerv entzündet oder geschädigt. Dadurch können Teile des Gesichts gelähmt sein."
+          "term": "Zombiezellen",
+          "text": "Das sind Zellen, die sich nicht mehr teilen, aber nicht absterben. Im Alter sammeln sie sich im Körper an."
         }
       ],
       "guess": {
-        "question": "Wie viele Patientinnen und Patienten mit Gesichtslähmung haben die Schall-Brille getestet?",
+        "question": "Wie viele zufällige DNA-Abfolgen haben die Forschenden durchsucht?",
         "options": [
-          "2",
-          "22",
-          "220"
+          "Etwa 100 Tausend",
+          "Etwa 100 Millionen",
+          "Mehr als 100 Billionen"
         ],
-        "answer": 1,
-        "reveal": "22 Menschen mit Gesichtslähmung testeten die Brille, die per Ultraschall-Echo beide Gesichtshälften vergleicht.",
-        "icon": "stethoscope"
+        "answer": 2,
+        "reveal": "Die Gruppe durchsuchte mehr als 100 Billionen DNA-Abfolgen und fand darunter einige seltene passende Moleküle.",
+        "icon": "microbe.fill"
       },
       "image": {
-        "url": "https://assets.newatlas.com/dims4/default/fc593e3/2147483647/strip/true/crop/2364x1241+0+167/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F07%2F05%2F0a32962145f79027908506993262%2Fscreenshot-2026-12-24-at-11-06-43-am.jpeg&na.image_optimisation=0",
-        "credit": "New Atlas",
-        "source": "https://newatlas.com/medical-tech/smart-glasses-facial-paralysis/",
+        "url": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+        "credit": "ScienceDaily",
+        "source": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-11",
-      "ressort": "fotografie",
-      "kicker": "Arizona",
-      "headline": "Kamerafallen in Arizona entdecken einen neuen Jaguar",
-      "teaser": "Forschende der University of Arizona haben einen weiteren Jaguar fotografiert. Es ist schon der dritte neue in nur anderthalb Jahren.",
+      "id": "2027-01-01-05",
+      "ressort": "zukunft",
+      "kicker": "Spanien",
+      "headline": "Spanien setzt auf Sonne und hält Strompreise niedrig",
+      "teaser": "Steuererleichterungen bringen Solaranlagen auf Spaniens Dächer. Das Land bleibt in der Energiekrise bei stabilen Strompreisen.",
       "blocks": [
         {
-          "type": "count",
-          "value": 6,
-          "icon": "pawprint.fill",
-          "caption": "Jaguare hat das Team seit 2011 in Arizona dokumentiert"
+          "type": "comparison",
+          "title": "Solarleistung in Spanien",
+          "before": {
+            "label": "2018",
+            "value": 6.3,
+            "display": "6,3 GW"
+          },
+          "after": {
+            "label": "2025",
+            "value": 41.7,
+            "display": "41,7 GW"
+          }
         },
         {
           "type": "bigNumber",
-          "value": "5",
-          "unit": "Mio. Bilder",
-          "caption": "haben die Kamerafallen in 15 Jahren aufgenommen",
-          "icon": "camera.fill"
+          "value": "9.000",
+          "unit": "Euro",
+          "caption": "können Haushalte in fünf Jahren bei der Einkommensteuer sparen, wenn sie ihr Zuhause energiesparend umrüsten",
+          "icon": "eurosign.circle.fill"
+        },
+        {
+          "type": "share",
+          "value": 60,
+          "label": "der Stromleistung aus Erneuerbaren",
+          "caption": "Das hält Spaniens Strompreise in der Energiekrise niedrig und stabil."
+        }
+      ],
+      "whyGood": "Mehr Sonnenstrom macht Spanien weniger abhängig von teurem Gas aus dem Ausland. Auch Haushalte in Mehrfamilienhäusern und ärmeren Vierteln können über Energiegemeinschaften mitmachen.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "ES",
+      "terms": [
+        {
+          "term": "Energiegemeinschaften",
+          "text": "Das sind Gruppen von Nachbarn, die gemeinsam Strom erzeugen und nutzen, zum Beispiel mit Solarpanels auf einem Schuldach."
+        }
+      ],
+      "guess": {
+        "question": "Welcher Anteil der Stromleistung in Spanien kommt aus erneuerbaren Quellen?",
+        "options": [
+          "Etwa 15 Prozent",
+          "Etwa 35 Prozent",
+          "Etwa 60 Prozent"
+        ],
+        "answer": 2,
+        "reveal": "Erneuerbare machen 60 Prozent der spanischen Stromleistung aus, Solar hat inzwischen die Windkraft überholt.",
+        "icon": "sun.max.fill"
+      },
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9ddfdef66e65e3eeb4caef25525b1eb",
+        "credit": "Guardian Environment",
+        "source": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-06",
+      "ressort": "welt",
+      "kicker": "Pakistan",
+      "headline": "Pakistan streicht Steuer auf Periodenprodukte",
+      "teaser": "Zwei junge Anwälte klagten, Tausende unterschrieben eine Petition. Nun fällt die Umsatzsteuer auf Periodenprodukte weg.",
+      "blocks": [
+        {
+          "type": "bigNumber",
+          "value": "18",
+          "unit": "%",
+          "caption": "Umsatzsteuer fallen auf Periodenprodukte aus pakistanischer Herstellung künftig weg",
+          "icon": "banknote.fill"
+        },
+        {
+          "type": "quote",
+          "text": "Dieser Moment ist bedeutsam, aber unsere Arbeit ist noch lange nicht getan.",
+          "author": "Bushra Mahnoor, Direktorin der Organisation Mahwari Justice"
+        },
+        {
+          "type": "background",
+          "title": "Warum die Steuer ein Problem war",
+          "text": "Importierte Produkte kosteten zusätzlich 25 Prozent Zoll. Laut UNICEF nutzt nur eine Minderheit der Frauen in Pakistan gekaufte Produkte. Die meisten greifen auf Stoff zurück, was das Risiko für Infektionen erhöht."
+        }
+      ],
+      "whyGood": "Pakistan erkennt an, dass Periodenprodukte zur Gesundheit gehören. UN Women sagt, das kann Frauen im Beruf und Mädchen in der Schule helfen.",
+      "honestNote": "Der Zoll auf importierte Produkte besteht noch, die Kampagne will ihn ebenfalls abschaffen.",
+      "sources": [
+        {
+          "name": "Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "PK",
+      "terms": [
+        {
+          "term": "Umsatzsteuer",
+          "text": "Das ist eine Steuer, die beim Kauf einer Ware im Preis steckt. Der Laden gibt sie an den Staat weiter."
+        },
+        {
+          "term": "Zoll",
+          "text": "Zoll ist eine Abgabe, die man zahlt, wenn Waren aus einem anderen Land eingeführt werden."
+        }
+      ],
+      "guess": {
+        "question": "Wie hoch war Pakistans Umsatzsteuer auf im Land hergestellte Periodenprodukte?",
+        "options": [
+          "3 Prozent",
+          "18 Prozent",
+          "45 Prozent"
+        ],
+        "answer": 1,
+        "reveal": "Es waren 18 Prozent. Auf importierte Produkte kamen noch 25 Prozent Zoll dazu.",
+        "icon": "banknote.fill"
+      },
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/10-12.png",
+        "credit": "Optimist Daily",
+        "source": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-07",
+      "ressort": "gaming",
+      "kicker": "Gaming",
+      "headline": "KI knackt alten Weltrekord in Super Mario Bros.",
+      "teaser": "Ein Weltrekord im TAS-Speedrun hielt lange Jahre. Jetzt wurde er nicht nur knapp unterboten, sondern um ein Vielfaches verkürzt.",
+      "blocks": [
+        {
+          "type": "comparison",
+          "title": "Die Rekordzeit im TAS-Speedrun",
+          "before": {
+            "label": "Alter Rekord",
+            "value": 294,
+            "display": "4:54 Minuten"
+          },
+          "after": {
+            "label": "Neue Zeit",
+            "value": 57,
+            "display": "57 Sekunden"
+          }
         },
         {
           "type": "facts",
           "title": null,
           "items": [
-            "Der neue Kater heißt „Seis“ und ist zwei bis fünf Jahre alt.",
-            "Auch „Cinco“ wurde 2026 immer wieder fotografiert.",
-            "Rund 50 Bürgerforschende helfen beim Projekt mit."
+            "Der alte Rekord war 15 Jahre alt.",
+            "Es geht um einen TAS-Speedrun in Super Mario Bros.",
+            "Die neue Zeit liegt weit unter dem alten Rekord."
           ],
           "icons": [
-            "pawprint.fill",
-            "camera.fill",
-            "person.3.fill"
+            "calendar",
+            "gamecontroller.fill",
+            "clock.fill"
           ]
         }
       ],
-      "whyGood": "Dass nun zwei Jaguare in Südarizona gleichzeitig beobachtet werden, hilft dem Schutz der scheuen Tiere. So lernt man, welchen Lebensraum sie dort brauchen.",
+      "whyGood": "Ein Rekord, der so lange unangetastet schien, fällt durch neue Ideen. Das zeigt, dass auch in alten Spielen noch etwas zu entdecken ist.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Golem",
+          "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
+          "language": "Deutsch"
+        }
+      ],
+      "score": 6,
+      "country": null,
+      "terms": [
+        {
+          "term": "TAS-Speedrun",
+          "text": "Ein Spiel wird so schnell wie möglich durchgespielt. Bei einem TAS helfen dabei Programme, damit jede Eingabe genau stimmt."
+        }
+      ],
+      "guess": {
+        "question": "Wie schnell ist die neue Bestzeit im TAS-Speedrun von Super Mario Bros.?",
+        "options": [
+          "Etwa 57 Sekunden",
+          "Etwa 2 Minuten",
+          "Etwa 4 Minuten"
+        ],
+        "answer": 0,
+        "reveal": "Die neue Zeit liegt bei 57 Sekunden. Der alte Rekord lag bei 4:54 Minuten.",
+        "icon": "gamecontroller.fill"
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Super_Mario_Bros_Nintendo_trasera.jpg/1280px-Super_Mario_Bros_Nintendo_trasera.jpg",
+        "credit": "Emilio J. Rodríguez Posada, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Super_Mario_Bros_Nintendo_trasera.jpg",
+        "kind": "symbol"
+      }
+    },
+    {
+      "id": "2027-01-01-08",
+      "ressort": "architektur",
+      "kicker": "Baku",
+      "headline": "Neue Fußgängerbrücke in Baku soll mehr sein als ein Weg",
+      "teaser": "Das niederländische Studio UNS hat in Aserbaidschan eine Brücke fertiggestellt. Sie soll das Leben in der Stadt stärken.",
+      "blocks": [
+        {
+          "type": "map",
+          "place": "White City, Baku",
+          "latitude": 40.376,
+          "longitude": 49.873,
+          "caption": "Die Brücke steht im Stadtteil White City in Aserbaidschan."
+        },
+        {
+          "type": "facts",
+          "title": null,
+          "items": [
+            "Das Studio UNS aus den Niederlanden hat die Brücke entworfen",
+            "Das Deck ist breit und hat Sitzplätze",
+            "Passanten sollen verweilen und sich treffen"
+          ],
+          "icons": [
+            "pencil",
+            "person.3.fill",
+            "figure.and.child.holdinghands"
+          ]
+        }
+      ],
+      "whyGood": "Eine Brücke verbindet hier nicht nur zwei Ufer. Sie gibt den Menschen auch einen Ort, an dem sie sich aufhalten und begegnen können.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "AZ",
+      "terms": [],
+      "guess": {
+        "question": "Was bietet die neue Brücke in Baku außer dem Weg über den Fluss?",
+        "options": [
+          "Sitzplätze auf dem breiten Deck",
+          "Ein kleines Schwimmbecken",
+          "Eine Seilbahn zum Ufer"
+        ],
+        "answer": 0,
+        "reveal": "Das breite Deck hat Sitzplätze, damit Menschen auf der Brücke bleiben und sich treffen.",
+        "icon": "building.2.fill"
+      },
+      "gallery": true,
+      "image": {
+        "url": "https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg",
+        "credit": "Dezeen",
+        "source": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-09",
+      "ressort": "design",
+      "kicker": "Berlin",
+      "headline": "Berliner Designer entwirft Weinglas für achtsames Trinken",
+      "teaser": "Toni Müller hat ein Gläserset gestaltet. Es soll helfen, Alkohol bewusster zu genießen.",
+      "blocks": [
+        {
+          "type": "facts",
+          "title": null,
+          "items": [
+            "Designer Toni Müller kommt aus Berlin",
+            "Das Gläserset soll Alkohol achtsamer genießen lassen",
+            "Die Form lenkt, wie man trinkt"
+          ],
+          "icons": [
+            "person.fill",
+            "sparkles",
+            "cup.and.saucer.fill"
+          ]
+        },
+        {
+          "type": "background",
+          "title": "Gestaltung mit Wirkung",
+          "text": "Design kann Verhalten leise lenken. Hier ist es die Form des Glases. Sie soll dazu anregen, langsamer und bewusster zu trinken, statt nebenbei immer weiterzutrinken."
+        }
+      ],
+      "whyGood": "Ein Glas kann helfen, bewusster mit Alkohol umzugehen. Das gelingt hier durch gutes Design und nicht durch Verbote.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "guess": {
+        "question": "Wie soll das neue Glas zu achtsamem Trinken anregen?",
+        "options": [
+          "Es leuchtet bei jedem Schluck",
+          "Es steuert Schlückchen und Gesamtmenge",
+          "Es piept nach dem dritten Glas"
+        ],
+        "answer": 1,
+        "reveal": "Die Form des Glases regelt, wie groß die Schlucke sind und wie viel man insgesamt trinkt.",
+        "icon": "cup.and.saucer.fill"
+      },
+      "gallery": true,
+      "image": {
+        "url": "https://static-2026.dezeen.com/uploads/2026/12/sq-toni-muller-glassware-to-stop-people-getting-drunk-design_dezeen_2364_col_1-1513x2048-1-1024x1024.jpg",
+        "credit": "Dezeen",
+        "source": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-10",
+      "ressort": "promis",
+      "kicker": "Ruhpolding",
+      "headline": "Franziska Preuß und Simon Schempp haben geheiratet",
+      "teaser": "Die ehemaligen Biathlon-Stars haben sich das Jawort gegeben. Bald wird die Familie größer.",
+      "blocks": [
+        {
+          "type": "facts",
+          "title": null,
+          "items": [
+            "Das Paar heiratete offenbar im November standesamtlich.",
+            "Das erste gemeinsame Kind wird im Februar erwartet.",
+            "Beide leben zusammen in einem Haus in Ruhpolding."
+          ],
+          "icons": [
+            "heart.fill",
+            "figure.and.child.holdinghands",
+            "house.fill"
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Zwei Karrieren, ein neues Kapitel",
+          "items": [
+            {
+              "year": "2021",
+              "text": "Simon Schempp beendet seine Karriere im Leistungssport."
+            },
+            {
+              "year": "2024/25",
+              "text": "Franziska Preuß gewinnt den Gesamtweltcup."
+            },
+            {
+              "year": "April 2025",
+              "text": "Schempp beginnt beim Deutschen Skiverband im Finanzmanagement."
+            }
+          ]
+        }
+      ],
+      "whyGood": "Zwei Menschen, die lange gemeinsam im Spitzensport unterwegs waren, starten nun privat in einen neuen Lebensabschnitt. Auch beruflich haben beide nach dem Sport neue Wege gefunden.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Sportschau",
+          "url": "https://www.sportschau.de/regional/br/br-biathlon-traumpaar-preuss-und-schempp-hat-geheiratet-102.html",
+          "language": "Deutsch"
+        }
+      ],
+      "score": 6,
+      "country": "DE",
+      "terms": [
+        {
+          "term": "Gesamtweltcup",
+          "text": "Das ist die Wertung über eine ganze Saison. Wer über alle Rennen hinweg die meisten Punkte sammelt, gewinnt sie."
+        }
+      ],
+      "guess": {
+        "question": "Welche Olympia-Medaillen gewann Simon Schempp in seiner Karriere?",
+        "options": [
+          "Nur eine Goldmedaille",
+          "Gold, Silber und Bronze",
+          "Nur Silber und Bronze"
+        ],
+        "answer": 1,
+        "reveal": "Schempp gewann bei Olympischen Spielen Gold, Silber und Bronze.",
+        "icon": "medal.fill"
+      },
+      "image": {
+        "url": "https://images.sportschau.de/image/fd88793e-293c-4af9-af4a-3e0d7cbdf06a/AAABosx6g1Y/AAABnSSvrFg/16x9-big/br-franziska-preuss-und-simon-schempp-100.jpg?width=1280",
+        "credit": "Sportschau",
+        "source": "https://www.sportschau.de/regional/br/br-biathlon-traumpaar-preuss-und-schempp-hat-geheiratet-102.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-11",
+      "ressort": "kultur",
+      "kicker": "Syros",
+      "headline": "Griechenland will den Bau von Holzbooten retten",
+      "teaser": "Lange wurden alte Holzboote zerstört. Jetzt lernen junge Leute das Handwerk neu und eröffnen eigene Werften auf Syros.",
+      "blocks": [
+        {
+          "type": "comparison",
+          "title": "Traditionelle Werften in Griechenland",
+          "before": {
+            "label": "Vor gut 100 Jahren",
+            "value": 300,
+            "display": "über 300"
+          },
+          "after": {
+            "label": "Heute",
+            "value": 80,
+            "display": "unter 80"
+          }
+        },
+        {
+          "type": "bigNumber",
+          "value": "3000",
+          "unit": "Jahre",
+          "caption": "alt ist die Schiffbautradition in Griechenland.",
+          "icon": "sailboat.fill"
+        },
+        {
+          "type": "map",
+          "place": "Syros, Kykladen",
+          "latitude": 37.44,
+          "longitude": 24.93,
+          "caption": "Auf der Insel steht die größte Holzbootwerft der Kykladen."
+        }
+      ],
+      "whyGood": "Eine neue Generation lernt das alte Handwerk und gründet eigene Werften. Die EU-Regel, die zur Zerstörung der Boote führte, ruht seit Jahren. Ein solches Moratorium ist ein Aufschub.",
+      "honestNote": "Die meisten Werften leben bisher vor allem von Reparaturen alter Boote.",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+          "language": "Englisch"
+        }
+      ],
+      "score": 6,
+      "country": "GR",
+      "terms": [
+        {
+          "term": "Moratorium",
+          "text": "Ein Moratorium ist eine Pause. Eine Regel gilt dann für eine Zeit nicht und wird nicht angewendet."
+        }
+      ],
+      "guess": {
+        "question": "Wie viele Holzboote hatte Griechenland Ende der 1980er Jahre etwa?",
+        "options": [
+          "Rund 1.300",
+          "Über 13.000",
+          "Rund 130.000"
+        ],
+        "answer": 1,
+        "reveal": "Es waren über 13.000. Heute sind nur noch ein paar Tausend übrig.",
+        "icon": "sailboat.fill"
+      },
+      "image": {
+        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
+        "credit": "NPR",
+        "source": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-12",
+      "ressort": "fotografie",
+      "kicker": "Fotografie",
+      "headline": "Samir Kamat ist Fotograf des Jahres 2026",
+      "teaser": "Die Global Lens Photography Awards haben ihre Gewinner gekürt. Die Hauptpreis-Serie zeigt Bären an einer Küste, die sich mit den Gezeiten stark verändert.",
+      "blocks": [
+        {
+          "type": "count",
+          "value": 10,
+          "icon": "camera.fill",
+          "caption": "Fotos zeigen in der Siegerserie Braunbären an Alaskas Küste"
+        },
+        {
+          "type": "bigNumber",
+          "value": "1.000",
+          "unit": "Euro",
+          "caption": "Preisgeld gab es für den ersten Platz in der Kategorie Natur",
+          "icon": "trophy.fill"
+        },
+        {
+          "type": "map",
+          "place": "Chinitna Bay, Lake Clark National Park, Alaska",
+          "latitude": 60.1,
+          "longitude": -152.9,
+          "caption": "Hier entstand die Serie „On Shifting Ground“"
+        }
+      ],
+      "whyGood": "Die Bilder zeigen, wie vielfältig und schön Natur und Kultur sein können. Sie laden dazu ein, genauer hinzusehen.",
       "honestNote": null,
       "sources": [
         {
           "name": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/30/after-five-million-wildlife-camera-trap-photos-in-15-years-researchers-spot-a-sixth-jaguar/",
+          "url": "https://petapixel.com/2026/12/31/20-awe-inspiring-winners-from-the-global-lens-photography-awards/",
           "language": "Englisch"
         }
       ],
@@ -705,317 +810,63 @@
       "country": "US",
       "terms": [
         {
-          "term": "Kamerafallen",
-          "text": "Das sind Kameras, die in der Natur stehen. Sie machen automatisch ein Foto, wenn ein Tier vorbeiläuft."
+          "term": "Gezeiten",
+          "text": "Das ist das regelmäßige Steigen und Sinken des Meeres. Bei Ebbe liegt viel Land frei, bei Flut ist es wieder unter Wasser."
         }
       ],
       "guess": {
-        "question": "Wie viele Fotos haben die Kamerafallen in 15 Jahren gemacht?",
+        "question": "Wie viele Hauptkategorien hat der Fotowettbewerb Global Lens Photography Awards?",
         "options": [
-          "etwa 50.000",
-          "etwa 500.000",
-          "etwa 5 Millionen"
+          "3",
+          "9",
+          "27"
         ],
-        "answer": 2,
-        "reveal": "Über 5 Millionen Bilder entstanden, darauf wurden nur sechs Jaguare mehr als 250 Mal erfasst.",
+        "answer": 1,
+        "reveal": "Die Preise zeichnen Fotos in neun Hauptkategorien aus, von Wildtieren bis zu minimalistischen Landschaften.",
         "icon": "camera.fill"
       },
+      "gallery": true,
       "image": {
-        "url": "https://petapixel.com/assets/uploads/2026/12/jaguar-seis-arizona.jpg",
+        "url": "https://petapixel.com/assets/uploads/2026/12/Global-Lens-Photographer-of-the-Year.jpg",
         "credit": "PetaPixel",
-        "source": "https://petapixel.com/2026/12/30/after-five-million-wildlife-camera-trap-photos-in-15-years-researchers-spot-a-sixth-jaguar/",
+        "source": "https://petapixel.com/2026/12/31/20-awe-inspiring-winners-from-the-global-lens-photography-awards/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-12",
+      "id": "2027-01-01-k01",
       "ressort": "kurioses",
-      "kicker": "China",
-      "headline": "15-Jähriger stellt Weltrekord auf einem Klebezettel auf",
-      "teaser": "Ein Junge aus China hat winzig klein geschrieben. Auf einen ganz normalen Klebezettel passen erstaunlich viele englische Wörter.",
-      "blocks": [
-        {
-          "type": "bigNumber",
-          "value": "369",
-          "unit": "Wörter",
-          "caption": "verschiedene englische Wörter stehen auf einem einzigen Klebezettel",
-          "icon": "pencil"
-        },
-        {
-          "type": "facts",
-          "title": null,
-          "items": [
-            "Der Junge aus China ist 15 Jahre alt.",
-            "Der Klebezettel hat ein ganz normales Format.",
-            "Alle Wörter sind englisch und verschieden."
-          ],
-          "icons": [
-            "person.fill",
-            "pencil",
-            "book.fill"
-          ]
-        }
-      ],
-      "whyGood": "Ein Jugendlicher hat mit Geduld und ruhiger Hand einen Guinness-Weltrekord geschafft. Dafür brauchte er nur Stift und Papier.",
+      "kicker": "Sammelleidenschaft",
+      "headline": "Rekord: Fan sammelt 159.156 Mal dieselbe Magic-Karte",
+      "teaser": "Ein großer Fan des Kartenspiels „Magic: The Gathering“ hat einen Guinness-Weltrekord aufgestellt. Er besitzt 159.156 Exemplare derselben Karte. Das ist die größte bekannte Sammlung dieser Art.",
+      "blocks": [],
+      "whyGood": "Wer mit Hingabe sammelt, kann daraus sogar einen Weltrekord machen.",
       "honestNote": null,
       "sources": [
         {
           "name": "UPI Odd News",
-          "url": "https://www.upi.com/Odd_News/2026/12/30/guinness-world-records-most-words-written-sticky-note/7951798638445/",
-          "language": "Englisch"
-        }
-      ],
-      "score": 6,
-      "country": "CN",
-      "terms": [],
-      "guess": {
-        "question": "Wie viele verschiedene Wörter passen auf einen normalen Klebezettel?",
-        "options": [
-          "Etwa 37",
-          "Etwa 369",
-          "Etwa 3.690"
-        ],
-        "answer": 1,
-        "reveal": "Der 15-Jährige schrieb 369 verschiedene englische Wörter auf einen Klebezettel.",
-        "icon": "pencil"
-      },
-      "image": null
-    },
-    {
-      "id": "2026-12-31-k01",
-      "ressort": "natur",
-      "kicker": "Irak",
-      "headline": "Wasser kehrt in die Sümpfe des Irak zurück",
-      "teaser": "Nach fünf Jahren Dürre fließt wieder Wasser in die zentralen Sümpfe zwischen Euphrat und Tigris. Familien kehren mit ihren Wasserbüffeln zurück. Auch Touristen kommen wieder. Der Umweltschützer Jassim al-Asadi half schon früher, die Sümpfe wiederzubeleben.",
-      "blocks": [],
-      "whyGood": "Ein uraltes Naturparadies, einst Heimat einer der ersten Zivilisationen, erwacht wieder zum Leben.",
-      "honestNote": "Zugvögel und heimische Fische brauchen noch länger, bis sie zurückkehren.",
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": "IQ",
-      "terms": [],
-      "image": {
-        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
-        "credit": "NPR",
-        "source": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k02",
-      "ressort": "welt",
-      "kicker": "North Carolina",
-      "headline": "North Carolina erlässt 2,5 Millionen Menschen Arztschulden",
-      "teaser": "Alle 99 Krankenhäuser im US-Staat North Carolina treiben bestimmte Schulden seit 2014 nicht mehr ein. Rund 2,5 Millionen Menschen sind betroffen. Künftig bekommen Berechtigte Rabatte automatisch, ohne Antrag.",
-      "blocks": [],
-      "whyGood": "Viele Menschen werden alte Rechnungen los, und neue Schulden sollen gar nicht erst entstehen.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Optimist Daily",
-          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": "US",
-      "terms": [],
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/251098190_m-scaled.jpg",
-        "credit": "Optimist Daily",
-        "source": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k03",
-      "ressort": "sport",
-      "kicker": "Bremen",
-      "headline": "Schiedsrichterin mit Hidschab pfeift Männerspiele und will in die Bundesliga",
-      "teaser": "Miray-Selin Kutlu ist 20 Jahre alt und kommt aus Bremen. Sie leitet Frauen- und Männerspiele im Amateurfußball. In ihrem Verband ist sie die erste Schiedsrichterin mit Hidschab. Sie will Vorbild sein und träumt von der Bundesliga.",
-      "blocks": [],
-      "whyGood": "Eine junge Schiedsrichterin geht ihren Weg und zeigt anderen Mädchen, dass sie im Fußball ihren Platz haben.",
-      "honestNote": "Ihr Ziel Bundesliga ist bisher ein Traum, noch pfeift sie im Amateurfußball.",
-      "sources": [
-        {
-          "name": "DW",
-          "url": "https://www.dw.com/de/bundesliga-traum-mit-kopftuch-gegen-vorurteile/a-80303916?maca=de-rss-de-all-1119-xml-mrss",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": "DE",
-      "terms": [
-        {
-          "term": "Hidschab",
-          "text": "Der Hidschab ist ein Kopftuch, das manche muslimische Frauen tragen."
-        }
-      ],
-      "image": {
-        "url": "https://static.dw.com/image/80303658_6.jpg",
-        "credit": "DW",
-        "source": "https://www.dw.com/de/bundesliga-traum-mit-kopftuch-gegen-vorurteile/a-80303916?maca=de-rss-de-all-1119-xml-mrss",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k04",
-      "ressort": "promis",
-      "kicker": "Susan Boyle",
-      "headline": "Susan Boyle singt nach Schlaganfall wieder und plant ein Album",
-      "teaser": "2022 konnte Susan Boyle nach einem Schlaganfall nicht sprechen. Jetzt nimmt die 65-jährige Schottin wieder Musik auf. Sie plant ein neues Album, eine Tour und träumt von einem James-Bond-Titelsong.",
-      "blocks": [],
-      "whyGood": "Nach einem schweren Schlaganfall hat sich Susan Boyle erholt, singt wieder und blickt voller Pläne nach vorn.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "BBC Entertainment",
-          "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": "GB",
-      "terms": [],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg",
-        "credit": "BBC Entertainment",
-        "source": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k05",
-      "ressort": "wissenschaft",
-      "kicker": "Neujahrsvorsätze",
-      "headline": "Neujahrsvorsätze halten besser als gedacht",
-      "teaser": "Forschende der Universität Stockholm haben ein Jahr lang Menschen mit Neujahrsvorsätzen befragt. Nach zwölf Monaten hielten sich 59,4 Prozent der Antwortenden noch weitgehend an ihr Ziel. Bekannte Tipps zur Zielsetzung brachten keinen klaren Vorteil.",
-      "blocks": [],
-      "whyGood": "Gute Vorsätze scheitern seltener, als viele denken, und wer dranbleibt, ist damit nicht allein.",
-      "honestNote": "Die Zahl stammt von den 453 Menschen, die auch nach einem Jahr noch antworteten.",
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "url": "https://www.upi.com/Odd_News/2026/12/31/guinness-world-records-magic-the-gathering-single-card/8781798732633/",
           "language": "Englisch"
         }
       ],
       "brief": true,
       "score": 6,
-      "country": "SE",
-      "terms": [],
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/2027-new-years-goals-and-resolutions.webp",
-        "credit": "ScienceDaily",
-        "source": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-        "kind": "source"
-      }
+      "country": null,
+      "terms": []
     },
     {
-      "id": "2026-12-31-k06",
-      "ressort": "architektur",
-      "kicker": "Taipei",
-      "headline": "Taipeis Brückenraum wird Arbeitsplatz für Menschen mit Behinderung",
-      "teaser": "Unter der Jianguo-Schnellstraße in Taipeh steht jetzt der Campus der Yu-Cheng-Werkstatt. Das Büro JJP Architects & Planners hat dort ungenutzten Stadtraum umgebaut. Menschen mit geistiger Behinderung finden hier sinnvolle Arbeit.",
-      "blocks": [],
-      "whyGood": "Ein ungenutzter Ort in der Stadt wird zu einem Platz, an dem Menschen mit geistiger Behinderung arbeiten können.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "ArchDaily",
-          "url": "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "TW",
-      "terms": [],
-      "gallery": true,
-      "image": {
-        "url": "https://images.adsttc.com/media/images/6b2a/6b90/3184/a500/0113/9dd3/large_jpg/YCcampus04_TL_Tsai.jpg?1797942183",
-        "credit": "ArchDaily",
-        "source": "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k07",
-      "ressort": "zukunft",
-      "kicker": "Kraftstoffe",
-      "headline": "Europa könnte Sprit bis 2040 ganz ohne Erdöl herstellen",
-      "teaser": "Eine Studie des Karlsruher Instituts für Technologie zeigt: Europas Rohstoffe könnten rechnerisch den ganzen Kraftstoffbedarf im Straßenverkehr decken. Dafür dienen Stroh, Holzreste und Bioabfälle. BMW hat die Studie in Auftrag gegeben.",
-      "blocks": [],
-      "whyGood": "Der Straßenverkehr könnte künftig ohne Erdöl fahren und Europa unabhängiger von fossilen Importen werden.",
-      "honestNote": "Ob das Idealszenario Wirklichkeit wird, ist noch offen, denn die wichtigsten Verfahren laufen mit Biomasse noch nicht im industriellen Maßstab.",
-      "sources": [
-        {
-          "name": "ingenieur.de",
-          "url": "https://www.ingenieur.de/europa-konnte-fossilen-sprit-komplett-ersetzen-doch-es-gibt-drei-haken-a6fec100-5b51-4002-8c5f-67213917c0b1/",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://www.ingenieur.de/wp-content/uploads/2026/10/stock-image-2326667-XL-scaled-e1774361713404.jpg",
-        "credit": "ingenieur.de",
-        "source": "https://www.ingenieur.de/europa-konnte-fossilen-sprit-komplett-ersetzen-doch-es-gibt-drei-haken-a6fec100-5b51-4002-8c5f-67213917c0b1/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k08",
-      "ressort": "gesundheit",
-      "kicker": "Alzheimer-Diagnose",
-      "headline": "Bluttest klärt Alzheimer-Fehldiagnosen in drei von vier Fällen",
-      "teaser": "Ärzte lagen bei der Frage, ob Alzheimer hinter Gedächtnisproblemen steckt, in etwa jedem vierten Fall falsch. Der Bluttest PrecivityAD2 wies in rund 75 Prozent dieser Fälle den richtigen Weg. Das zeigt eine Studie von WashU Medicine mit mehr als 3.300 Teilnehmenden.",
-      "blocks": [],
-      "whyGood": "Patientinnen und Patienten könnten schneller eine verlässliche Antwort bekommen, ohne Hirnscan oder Rückenmarkspunktion.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "ScienceDaily Health",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [],
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp",
-        "credit": "ScienceDaily Health",
-        "source": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k09",
+      "id": "2027-01-01-k02",
       "ressort": "natur",
       "kicker": "Florida",
-      "headline": "Mehr als 500 Seekühe suchen Wärme im Blue Spring State Park",
-      "teaser": "Bei einer Kältewelle in Florida sind so viele Rundschwanzseekühe wie noch nie in dieser Saison in den Blue Spring State Park gekommen. Die Quelle ist 22 Grad warm, der St. Johns River nur noch 15,7 Grad. Freiwillige sprechen von einem eindrucksvollen Schauspiel.",
+      "headline": "Flamingos sind zurück in Floridas Wildnis",
+      "teaser": "Flamingos waren in Florida fast ausgerottet, vor allem wegen ihrer Federn für Hüte. Seit dem Hurrikan Idalia 2023 leben dort wieder mehrere Dutzend Tiere. Naturschützer von Audubon Florida nennen die Gruppe stabil und hoffen nun auf erste Bruten.",
       "blocks": [],
-      "whyGood": "Die Tiere finden in der warmen Quelle einen sicheren Ort, um die kalten Tage zu überstehen.",
-      "honestNote": "Wegen des trüben Wassers sind die Zahlen nur Schätzungen, vermutlich sind es sogar mehr Tiere.",
+      "whyGood": "Ein Vogel, der fast verschwunden war, hat sich in Florida wieder angesiedelt und die Zahl bleibt seit zwei Jahren mindestens gleich.",
+      "honestNote": "Bisher wurde noch keine Brut nachgewiesen, ob die Vögel sich dort fortpflanzen, ist offen.",
       "sources": [
         {
           "name": "Guardian Environment",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
           "language": "Englisch"
         }
       ],
@@ -1024,382 +875,291 @@
       "country": "US",
       "terms": [],
       "image": {
-        "url": "https://i.guim.co.uk/img/media/c9d12c4c52e6535104fd84a2aa1e0cb877605512/309_0_1349_1080/master/1349.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ebeecf1ee6a30df074d151b53322b16e",
+        "url": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a5ebefe2f22121c40162109534a8321e",
         "credit": "Guardian Environment",
-        "source": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+        "source": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-k10",
-      "ressort": "welt",
-      "kicker": "Lee's Summit",
-      "headline": "Magic Potty sammelt seit zehn Jahren Essen für Kinder in Missouri",
-      "teaser": "2017 ließen Bauarbeiter in Lee's Summit eine Toilettenkabine zurück. Troy Jackson und seine Tochter Parker schmückten sie mit Lichtern. Daraus wurde eine Weihnachtsaktion mit Spendenbox, die mehr als 5 Tonnen Lebensmittel gesammelt hat.",
+      "id": "2027-01-01-k03",
+      "ressort": "zukunft",
+      "kicker": "Indien",
+      "headline": "Indien baut so viel Solarstrom aus wie nie zuvor",
+      "teaser": "Indien hat in den ersten elf Monaten 2026 rund 44,7 Gigawatt Solarleistung neu ans Netz gebracht. Das sind 27,9 Prozent mehr als im Vorjahreszeitraum und mehr als im ganzen Jahr 2025. Auch Batteriespeicher wachsen stark, vor allem bei Adani in Khavda.",
       "blocks": [],
-      "whyGood": "Aus einem lustigen Einfall ist eine Tradition geworden, die Kindern in der Region regelmäßig zu essen gibt.",
-      "honestNote": null,
+      "whyGood": "Indien baut Sonnenstrom und Speicher in Rekordtempo aus, und das hilft dem Klima.",
+      "honestNote": "Daneben baut Indien weiter auch Kohlekraftwerke.",
       "sources": [
         {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "US",
-      "terms": [],
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
-        "credit": "Good News Network",
-        "source": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k11",
-      "ressort": "sport",
-      "kicker": "Istanbul",
-      "headline": "Elfjährige holt Silber bei der Schnellschach-WM der Frauen",
-      "teaser": "Bodhana Sivanandan aus England ist 11 Jahre alt und sitzt am Brett noch auf einem Kindersitz. In Istanbul besiegte sie vier Großmeisterinnen, darunter drei frühere Weltmeisterinnen. Im Finale unterlag sie der Chinesin Zhu Jiner mit 3:1.",
-      "blocks": [],
-      "whyGood": "Ein Kind spielt sich gegen die Weltspitze bis ins Finale und zeigt, was mit Mut und Talent möglich ist.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "TR",
-      "terms": [
-        {
-          "term": "Blitzschach",
-          "text": "Eine sehr schnelle Form des Schachs. Hier hatten die Spielerinnen nur drei Minuten Bedenkzeit und bekamen nach jedem Zug zwei Sekunden dazu."
-        }
-      ],
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/8578f90adb7b24d5c847d361c120b36acf87c3d6/344_0_1704_1363/master/1704.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b2ab800b0037715fe7578d62c492d2dc",
-        "credit": "Guardian Sport",
-        "source": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k12",
-      "ressort": "architektur",
-      "kicker": "Neu-Delhi",
-      "headline": "Indien baut das größte Museum der Welt nach Ausstellungsfläche",
-      "teaser": "In Neu-Delhi entsteht das Yuge Yugeen Bharat National Museum. Es bekommt mehr als 100.000 Quadratmeter Ausstellungsfläche und 900 Räume für rund 1,8 Millionen Objekte. Sie erzählen 5.000 Jahre indische Geschichte.",
-      "blocks": [],
-      "whyGood": "Ein riesiger Ort für Kultur entsteht in historischen Gebäuden, und 5.000 Jahre Geschichte werden für alle erlebbar.",
-      "honestNote": "Das Museum soll erst 2031 fertig sein.",
-      "sources": [
-        {
-          "name": "New Atlas",
-          "url": "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat/",
+          "name": "CleanTechnica",
+          "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
           "language": "Englisch"
         }
       ],
       "brief": true,
       "score": 6,
       "country": "IN",
-      "terms": [],
-      "image": {
-        "url": "https://assets.newatlas.com/dims4/default/67e6170/2147483647/strip/true/crop/1280x672+0+91/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F90%2Fdd%2F976f07bd4b0da3231ecab89a4b83%2Fthe-majestic-secretariat-building-has-hosted-key-government-offices-and-ministries-in-indias-capital-of-new-delhi-for-a-century.jpg&na.image_optimisation=0",
-        "credit": "New Atlas",
-        "source": "https://newatlas.com/history/india-million-artifacts-worlds-largest-museum-yuge-yugeen-bharat/",
-        "kind": "source"
-      }
+      "terms": [
+        {
+          "term": "Gigawatt",
+          "text": "Ein Gigawatt sind eine Milliarde Watt. Das ist die Leistung von etwa einem großen Kraftwerk."
+        }
+      ]
     },
     {
-      "id": "2026-12-31-k13",
-      "ressort": "gesundheit",
-      "kicker": "MASLD",
-      "headline": "Neuer Wirkstoff senkt Leberfett nach sechs Wochen deutlich",
-      "teaser": "Eine einzelne Infusion mit einer siRNA hat in einer ersten Studie das Fett in der Leber von MASLD-Patienten um mehr als ein Drittel verringert. Auch die Leberenzyme wurden besser. Die Wirkung hielt mindestens 36 Wochen an.",
+      "id": "2027-01-01-k04",
+      "ressort": "architektur",
+      "kicker": "Osaka",
+      "headline": "Holz vom Expo-Ring in Osaka bekommt ein zweites Leben",
+      "teaser": "Der Grand Ring der Expo 2025 war der größte Holzbau der Welt. Jetzt ist er bis auf 200 Meter abgebaut. Aus dem Holz entstehen Wohnungen, ein 60 Meter hoher Turm und sogar E-Gitarren. Der Rest des Rings soll wieder öffentlich zugänglich werden.",
       "blocks": [],
-      "whyGood": "Eine einzige Infusion könnte künftig Menschen mit Fettleber lange helfen.",
-      "honestNote": "Es handelt sich um eine erste klinische Studie, weitere Untersuchungen müssen folgen.",
+      "whyGood": "Statt auf dem Müll zu landen, wird ein Teil des Holzes aus dem Riesenbau neu genutzt.",
+      "honestNote": "Bezogen auf die gesamte Holzmenge von rund 27.000 Kubikmetern wurden bisher etwa 16 Prozent zur erneuten Nutzung weitergegeben.",
       "sources": [
         {
-          "name": "Ärzteblatt",
-          "url": "https://www.aerzteblatt.de/news/masld-neuer-wirkstoff-baut-fette-in-der-leber-rasch-ab-ab531890-3245-4409-a6fe-1704ed923783",
+          "name": "ingenieur.de",
+          "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
           "language": "Deutsch"
         }
       ],
       "brief": true,
       "score": 6,
-      "country": "US",
-      "terms": [
-        {
-          "term": "siRNA",
-          "text": "Das ist ein kurzes Stück Erbgut-Material. Es schaltet gezielt ein bestimmtes Gen für eine Zeit lang ab."
-        }
-      ],
-      "image": {
-        "url": "https://www.aerzteblatt.de/_next/image?url=%2Fd12b9f6c-2498-4166-abea-64f9cd3cd87e%2FLeber-553702309.jpg&w=1200&q=75",
-        "credit": "Ärzteblatt",
-        "source": "https://www.aerzteblatt.de/news/masld-neuer-wirkstoff-baut-fette-in-der-leber-rasch-ab-ab531890-3245-4409-a6fe-1704ed923783",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k14",
-      "ressort": "natur",
-      "kicker": "Dorset",
-      "headline": "Schmetterlinge in Dorset: 60 Prozent mehr seit 1976",
-      "teaser": "An der Ulwell Road bei Swanage in Dorset leben heute deutlich mehr Schmetterlinge als früher. Freiwillige zählen dort seit 1976. Auch seltene Arten wie der Adonis-Bläuling gehören dazu. Das Gebiet gilt als eines der artenreichsten des Landes.",
-      "blocks": [],
-      "whyGood": "Mitten im weltweiten Insektenrückgang blühen hier Schmetterlinge auf, auch seltene Arten.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "BBC Science",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "GB",
-      "terms": [
-        {
-          "term": "Beweidung",
-          "text": "Dabei fressen Tiere das Gras kontrolliert ab. So bleibt die Landschaft offen und es wachsen viele verschiedene Pflanzen."
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5651/live/b46c6b20-0447-11f2-b2f2-99ab563de293.jpg",
-        "credit": "BBC Science",
-        "source": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-k15",
-      "ressort": "sport",
-      "kicker": "Pferderennen",
-      "headline": "Billy Loughnane bricht den Jahresrekord von AP McCoy",
-      "teaser": "Der 20 Jahre alte Jockey Billy Loughnane hat in Newcastle vier Rennen gewonnen. Damit kommt er 2026 auf 307 Siege und übertrifft den britischen Jahresrekord von Sir Anthony McCoy mit 306. Im November wurde er Stalljockey bei Godolphin.",
-      "blocks": [],
-      "whyGood": "Ein junger Jockey erfüllt sich seinen Traum und schreibt Rennsport-Geschichte.",
-      "honestNote": null,
-      "sources": [
-        {
-          "name": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
-          "language": "Englisch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "GB",
+      "country": "JP",
       "terms": [],
       "image": {
-        "url": "https://i.guim.co.uk/img/media/0837421fc60795e1b7a898c2c9ab626e4591aec7/239_61_3537_2829/master/3537.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28ac08406dba6fd104a02e46a6b3a8e3",
-        "credit": "Guardian Sport",
-        "source": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "url": "https://www.ingenieur.de/wp-content/uploads/2026/11/552338096.jpg",
+        "credit": "ingenieur.de",
+        "source": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-k16",
-      "ressort": "architektur",
-      "kicker": "Buckinghamshire",
-      "headline": "Altes Pub an der Themse wird zum modernen Familienhaus",
-      "teaser": "Das Londoner Büro Will Gamble Architects hat ein früheres Pub am Ufer der Themse in Buckinghamshire umgebaut. Es ergänzte einen Glasanbau und ordnete die Räume neu. Das Backsteinhaus heißt jetzt Fisherman's Lodge und dient als Familienhaus.",
+      "id": "2027-01-01-k05",
+      "ressort": "fotografie",
+      "kicker": "Kulturerbe",
+      "headline": "Library of Congress digitalisiert fast alle Fotos aus der Depression",
+      "teaser": "Die Library of Congress hat das riesige Fotoarchiv der Farm Security Administration fast fertig digitalisiert. Es umfasst 175.000 Negative aus den 1930er Jahren, etwa von Dorothea Lange und Walker Evans. Seit 15 Jahren läuft die Arbeit.",
       "blocks": [],
-      "whyGood": "Ein altes Gebäude bekommt ein neues Leben, statt abgerissen zu werden.",
-      "honestNote": null,
+      "whyGood": "Bilder aus der Zeit der Großen Depression bleiben nun in hoher Qualität erhalten und für alle zugänglich, obwohl die alten Negative verfallen.",
+      "honestNote": "Die Digitalisierung ist noch nicht ganz abgeschlossen, sondern nur fast.",
       "sources": [
         {
-          "name": "Dezeen",
-          "url": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
+          "name": "PetaPixel",
+          "url": "https://petapixel.com/2026/12/30/library-of-congress-finishes-digitizing-historic-photo-archive-documenting-the-great-depression/",
           "language": "Englisch"
         }
       ],
       "brief": true,
-      "score": 5,
-      "country": "GB",
+      "score": 6,
+      "country": "US",
       "terms": [],
       "gallery": true,
       "image": {
-        "url": "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames-sq_dezeen_2364_col_0-1024x1024.jpg",
-        "credit": "Dezeen",
-        "source": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
+        "url": "https://petapixel.com/assets/uploads/2026/12/LOC-Digitizes-FSA.jpg",
+        "credit": "PetaPixel",
+        "source": "https://petapixel.com/2026/12/30/library-of-congress-finishes-digitizing-historic-photo-archive-documenting-the-great-depression/",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-k17",
-      "ressort": "natur",
-      "kicker": "Príncipe",
-      "headline": "Príncipe zahlt Inselbewohnern Geld fürs Schützen des Regenwalds",
-      "teaser": "Auf der Insel Príncipe vor Westafrika erhalten Menschen vierteljährlich eine Dividende, wenn sie einen Schutzkodex für die Natur befolgen. Fast 3.000 Erwachsene machen mit. Die Faya Foundation des Unternehmers Mark Shuttleworth zahlt.",
+      "id": "2027-01-01-k06",
+      "ressort": "kurioses",
+      "kicker": "Adirondacks",
+      "headline": "Hundespur aus Hotdogs führt Ausreißer Tucker zurück nach Hause",
+      "teaser": "Drei Wochen war Border-Collie-Labrador-Mischling Tucker in den Adirondacks verschwunden. Eine Drohne zeigte ihn sogar mit einer Kojotenfamilie. Dann legte Linda Piper aus Newcomb eine Spur aus Hotdogs bis zur Falle, und Tucker ging hinein.",
       "blocks": [],
-      "whyGood": "Naturschutz wird hier zur sicheren Einkommensquelle für die Menschen vor Ort.",
-      "honestNote": "Das Projekt ist ein junges Experiment, bisher ist erst die erste Zahlung erfolgt.",
+      "whyGood": "Dank vieler Helfer und einer Spur aus Hotdogs ist Tucker wieder bei seiner Besitzerin Sam Talbot.",
+      "honestNote": null,
       "sources": [
         {
-          "name": "Optimist Daily",
-          "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
           "language": "Englisch"
         }
       ],
       "brief": true,
       "score": 6,
-      "country": "ST",
+      "country": "US",
       "terms": [],
       "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
-        "credit": "Optimist Daily",
-        "source": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+        "credit": "Good News Network",
+        "source": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-k07",
+      "ressort": "natur",
+      "kicker": "Artenvielfalt",
+      "headline": "Forscher entdecken erste neue Katzen- und Pinguinart seit über 100 Jahren",
+      "teaser": "2026 war ein großes Jahr für die Entdeckung neuer Arten. Forscher beschrieben die erste neue Katzenart und die erste neue Pinguinart seit mehr als hundert Jahren. Dazu kamen viele weitere, weniger bekannte Tiere, etwa eine winzige Spitzmaus.",
+      "blocks": [],
+      "whyGood": "Die Natur hält noch immer Überraschungen bereit, sogar bei Tieren, die wir gut zu kennen glauben.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "NPR Science",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": null,
+      "terms": []
+    },
+    {
+      "id": "2027-01-01-k08",
+      "ressort": "natur",
+      "kicker": "Südafrika",
+      "headline": "Private Landbesitzer schützen Südafrikas Blumenreich",
+      "teaser": "Im Westkap haben Landbesitzer 2026 freiwillig neue Schutzgebiete angelegt. Zwischen April und Dezember kamen rund 8.900 Hektar Privatland dazu. Die Naturschutzbehörde CapeNature begleitete das Programm.",
+      "blocks": [],
+      "whyGood": "Weil Menschen ihr eigenes Land dauerhaft der Natur widmen, bekommen bedrohte Lebensräume in einer einzigartigen Pflanzenwelt langfristigen Schutz.",
+      "honestNote": null,
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "ZA",
+      "terms": [],
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+        "credit": "Good News Network",
+        "source": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-k09",
+      "ressort": "natur",
+      "kicker": "Komoren",
+      "headline": "Komoren: Bauern pflanzen fast 390.000 Bäume auf eigenem Land",
+      "teaser": "Die Organisation Dahari hilft Bauern auf der Komoren-Insel Anjouan beim Baumpflanzen. Die Bauern wählen selbst aus etwa 112 Arten. Rund 80 Prozent der Bäume von 2025 haben die ersten sechs Monate überlebt.",
+      "blocks": [],
+      "whyGood": "Die Wurzeln halten den Boden fest, und die Bauern gewinnen Land zurück, auf dem sie neue Pflanzen anbauen können.",
+      "honestNote": "Die langfristige Finanzierung ist noch offen, auch für den nationalen Plan, bis 2030 auf 10.000 Hektar neu aufzuforsten.",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+          "language": "Englisch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "KM",
+      "terms": [],
+      "image": {
+        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand-1200x800.png",
+        "credit": "Mongabay",
+        "source": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
         "kind": "source"
       }
     }
   ],
   "joke": {
-    "setup": "Wie nennt man einen Hund mit Fieber?",
-    "punchline": "Hot Dog."
+    "setup": "Warum ging der Computer zum Arzt?",
+    "punchline": "Er hatte einen Virus."
   },
   "comic": {
-    "series": "sandraundwoo",
-    "title": "Sandra und Woo",
-    "episode": "Rechen und mehr",
-    "image": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0111.png",
-    "pages": [
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0111.png",
-        "width": 980,
-        "height": 702,
-        "title": "Rechen",
-        "panels": [
-          [
-            0.0061,
-            0.0085,
-            0.2398,
-            0.5071
-          ],
-          [
-            0.251,
-            0.0085,
-            0.7429,
-            0.5071
-          ],
-          [
-            0.0061,
-            0.5228,
-            0.9622,
-            0.4316
-          ]
-        ]
-      },
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0112.png",
-        "width": 980,
-        "height": 359,
-        "title": "Banane",
-        "panels": [
-          [
-            0.0061,
-            0.0223,
-            0.3224,
-            0.883
-          ],
-          [
-            0.3408,
-            0.0223,
-            0.3061,
-            0.883
-          ],
-          [
-            0.6776,
-            0.0223,
-            0.3163,
-            0.883
-          ]
-        ]
-      },
-      {
-        "url": "https://mrcgxl.github.io/thedailygood/comics/sandraundwoo/0113.png",
-        "width": 980,
-        "height": 517,
-        "title": "Freedom! Justice! Cookies!",
-        "panels": [
-          [
-            0.0265,
-            0.0116,
-            0.1347,
-            0.3095
-          ],
-          [
-            0.8296,
-            0.0116,
-            0.1449,
-            0.3095
-          ],
-          [
-            0.0378,
-            0.3211,
-            0.9378,
-            0.617
-          ]
-        ]
-      }
-    ],
-    "credit": "Sandra und Woo von Oliver Knörzer (Autor) und Powree (Künstlerin), CC BY-NC-ND 3.0",
-    "link": "https://www.sandraandwoo.com/woode/",
-    "linkTitle": "Mehr von Sandra und Woo"
+    "series": "sonnewolke",
+    "title": "Sonne & Wolke",
+    "episode": "Die Wurst an der Leine",
+    "strip": {
+      "storyID": "2027-01-01-k06",
+      "panels": [
+        {
+          "prop": "pawprint.fill",
+          "caption": null,
+          "sun": {
+            "mood": "froh",
+            "text": "Hund Tucker war drei Wochen verschwunden und ist zurück!"
+          },
+          "cloud": {
+            "mood": "skeptisch",
+            "text": "Drei Wochen? Der hatte wohl Urlaub."
+          }
+        },
+        {
+          "prop": "binoculars.fill",
+          "caption": null,
+          "sun": {
+            "mood": "staunt",
+            "text": "Eine Drohne sah ihn sogar bei einer Kojotenfamilie!"
+          },
+          "cloud": {
+            "mood": "grübelt",
+            "text": "Und wie kriegt man so einen Ausreißer heim?"
+          }
+        },
+        {
+          "prop": "fork.knife",
+          "caption": "Im Wald von Newcomb",
+          "sun": {
+            "mood": "lacht",
+            "text": "Linda legte Hotdogs bis zur Falle. Tucker ging hinein!"
+          },
+          "cloud": {
+            "mood": "lacht",
+            "text": "Wurst währt am längsten."
+          }
+        }
+      ]
+    },
+    "credit": "Ein Comic von The Daily Good"
   },
   "recommendation": {
-    "kind": "podcast",
-    "label": "Podcast",
-    "title": "Hotel Matze",
-    "creator": "Matze Hielscher",
-    "year": "2015",
-    "text": "Matze Hielscher führt lange, ruhige Gespräche mit Menschen aus Kultur, Medien und Alltag. Dabei geht es oft herzlich und neugierig zu, und man nimmt am Ende meist eine Idee oder einen Gedanken mit. Der Podcast hat einen eigenen Wikipedia-Artikel und gilt als Klassiker unter den deutschen Interviewpodcasts.",
-    "forWhom": "Für alle, die gern klugen und warmherzigen Gesprächen zuhören.",
-    "link": "https://de.wikipedia.org/wiki/Hotel_Matze",
+    "kind": "spiel",
+    "label": "Spiel",
+    "title": "Stardew Valley",
+    "creator": "ConcernedApe (Eric Barone)",
+    "year": "2016",
+    "text": "Du erbst eine heruntergekommene Farm und baust dir in deinem Tempo ein neues Leben auf, mit Ackerbau, Angeln, Tieren und vielen Bewohnern im Dorf. Das Spiel ist ein Klassiker unter den Wohlfühlspielen und ist für PC, Konsolen und Smartphones erhältlich. Fast alles darin ist freiwillig, Druck gibt es kaum.",
+    "forWhom": "Für alle, die gern entspannt Neues aufbauen und dabei den Alltag vergessen.",
+    "link": "https://de.wikipedia.org/wiki/Stardew_Valley",
     "source": null
   },
   "weekly": null,
   "quiz": {
     "questions": [
       {
-        "storyID": "2026-12-31-05",
-        "question": "Wie viele Vogelarten zieren die neuen Euroscheine?",
+        "storyID": "2027-01-01-01",
+        "question": "In welchem Wald sind in England wieder Wildkatzen-Kätzchen aufgetaucht?",
         "options": [
-          "4",
-          "6",
-          "8",
-          "12"
+          "New Forest",
+          "Selwood",
+          "Sherwood",
+          "Kielder"
         ],
         "answer": 1
       },
       {
-        "storyID": "2026-12-31-06",
-        "question": "Aus welcher belgischen Stadt stammt der Beton, der seine Risse selbst abdichtet?",
+        "storyID": "2027-01-01-06",
+        "question": "Wie hoch war der Zoll auf importierte Periodenprodukte in Pakistan?",
         "options": [
-          "Verviers",
-          "Gent",
-          "Brügge",
-          "Lüttich"
+          "10 Prozent",
+          "15 Prozent",
+          "25 Prozent",
+          "40 Prozent"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
-        "storyID": "2026-12-31-11",
-        "question": "Wie heißt der neu entdeckte Jaguar in Arizona?",
+        "storyID": "2027-01-01-08",
+        "question": "In welchem Stadtteil von Baku steht die neue Fußgängerbrücke?",
         "options": [
-          "Cinco",
-          "Seis",
-          "Siete",
-          "Cuatro"
+          "Old City",
+          "White City",
+          "Black City",
+          "Green Park"
         ],
         "answer": 1
       }
@@ -1407,81 +1167,21 @@
   },
   "regional": [
     {
-      "id": "2026-12-31-r01",
+      "id": "2027-01-01-r01",
       "ressort": "region",
       "regions": [
-        "BY"
+        "BW"
       ],
-      "kicker": "Bad Windsheim",
-      "headline": "Seltene Triesdorfer Tiger haben Nachwuchs im Freilandmuseum",
-      "teaser": "Im Fränkischen Freilandmuseum Bad Windsheim ist das Kalb Melchior geboren. Seine Eltern gehören zu den Triesdorfer Tigern. Von dieser Rinderrasse gibt es weltweit nur noch rund 300 Tiere. Das Museum setzt sich für den Erhalt alter Rassen ein.",
+      "kicker": "Westhausen",
+      "headline": "Silvesterritt in Westhausen feiert 400. Jubiläum",
+      "teaser": "In Westhausen im Ostalbkreis ziehen seit 400 Jahren Reiter an Silvester zur Silvesterkapelle. Diesmal waren es 261 Reiter mit ihren Pferden. Der Brauch begann 1626 nach einer schweren Viehseuche und verbindet bis heute Glauben und Gemeinschaft.",
       "blocks": [],
-      "whyGood": "Jedes neue Kalb hilft einer fast verschwundenen Rinderrasse, zu überleben.",
-      "honestNote": "Melchior hat nicht die typische Färbung der Rasse, trägt aber die Gene der Triesdorfer Tiger in sich.",
-      "sources": [
-        {
-          "name": "BR24 Mittelfranken",
-          "url": "https://www.br.de/nachrichten/bayern/nachwuchs-im-freilandmuseum-fast-der-letzte-seiner-art,VedwloT",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 8,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://img.br.de/a72154c7-bd84-4261-912e-4679ccf0095c.jpeg?q=80&rect=40%2C7%2C1854%2C1043&w=1600&h=900",
-        "credit": "BR24 Mittelfranken",
-        "source": "https://www.br.de/nachrichten/bayern/nachwuchs-im-freilandmuseum-fast-der-letzte-seiner-art,VedwloT",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-r02",
-      "ressort": "region",
-      "regions": [
-        "HE"
-      ],
-      "kicker": "Rodenbach",
-      "headline": "Rodenbach pflanzt nach dem Waldbrand 1.200 neue Bäume",
-      "teaser": "Im Gemeindewald Rodenbach im Main-Kinzig-Kreis wachsen wieder junge Bäume. Auf 1,5 Hektar stehen Traubeneichen, Hainbuchen, Winterlinden und Esskastanien. Die Bäume wurden von der Sparkasse und der Organisation „Myreforest“ gespendet. Schüler aus Bruchköbel halfen beim Pflanzen.",
-      "blocks": [],
-      "whyGood": "Dort, wo im Sommer der größte Waldbrand Hessens seit 2002 wütete, entsteht mit vielen Helfern ein neuer Wald.",
-      "honestNote": "Bis die Brandflächen wieder zugewachsen sind, wird es noch Jahrzehnte dauern.",
-      "sources": [
-        {
-          "name": "hessenschau",
-          "url": "https://www.hessenschau.de/gesellschaft/rodenbach-nach-dem-rekord-waldbrand-entsteht-ein-wald-der-zukunft-v1,drangeblieben-waldbrand-rodenbach-100.html",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 7,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://images.tagesschau.de/image/49f3df41-8904-40b5-a2f9-0dce510379cb/AAABosisjSo/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "hessenschau",
-        "source": "https://www.hessenschau.de/gesellschaft/rodenbach-nach-dem-rekord-waldbrand-entsteht-ein-wald-der-zukunft-v1,drangeblieben-waldbrand-rodenbach-100.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-r03",
-      "ressort": "region",
-      "regions": [
-        "MV"
-      ],
-      "kicker": "Rostock",
-      "headline": "Rostock: Freiwillige sammeln 4,5 Tonnen Müll in zehn Aktionen",
-      "teaser": "Der Verein „Rostock müllfrei“ hat 2026 zehn Sammelaktionen organisiert. Es gab 708 Teilnahmen. Allein am Schnatermann holten 90 Menschen in zwei Stunden rund 1,4 Tonnen Müll aus der Natur. Für 2027 sind elf Aktionen geplant.",
-      "blocks": [],
-      "whyGood": "Viele Ehrenamtliche packen mit an und machen ihre Stadt sauberer, und jeder kann spontan mitmachen.",
+      "whyGood": "Ein Dank aus alter Not ist zu einem Fest geworden, das im Jubiläumsjahr noch mehr Menschen zusammenbringt.",
       "honestNote": null,
       "sources": [
         {
-          "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/rostock-muellfrei-2026-freiwillige-sammeln-45-tonnen-muell,mvregiorostock-5882.html",
+          "name": "SWR",
+          "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/400-jahre-silvesterritt-in-westhausen-eine-tradition-die-menschen-und-generationen-verbindet-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1490,28 +1190,28 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.ndr.de/image/e479afd2-d70b-4a66-a461-dc3d244630ba/AAABose9wRQ/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/rostock-muellfrei-2026-freiwillige-sammeln-45-tonnen-muell,mvregiorostock-5882.html",
+        "url": "https://images.tagesschau.de/image/f0bec8d7-6acb-495b-b0fd-19b276f2fc62/AAABos0YJFM/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "SWR",
+        "source": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/400-jahre-silvesterritt-in-westhausen-eine-tradition-die-menschen-und-generationen-verbindet-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-r04",
+      "id": "2027-01-01-r02",
       "ressort": "region",
       "regions": [
         "NW"
       ],
-      "kicker": "Duisburg",
-      "headline": "Duisburger Uhu hat eine Partnerin und beide einen Namen",
-      "teaser": "Im Duisburger Innenhafen hat der beliebte Uhu eine Partnerin gefunden. Die beiden wurden zusammen auf der Salvatorkirche gesehen. Aus über 600 Vorschlägen wählte die biologische Station die Namen Uhudo und Uhute.",
+      "kicker": "Gummersbach",
+      "headline": "Basti Scholz repariert alte Instrumente für Kinder",
+      "teaser": "Basti Scholz aus Gummersbach sammelt Instrumente, die andere nicht mehr brauchen. Er repariert sie ehrenamtlich in seinem Projekt „FAME“. Rund 130 Instrumente hat er schon an Kinder und Jugendliche vermittelt, deren Familien sie sich nicht leisten können.",
       "blocks": [],
-      "whyGood": "Ein Vogel, der in Nordrhein-Westfalen als ausgestorben galt, ist nicht mehr allein.",
-      "honestNote": "Die Namen sind noch nicht offiziell, das muss die untere Naturschutzbehörde in Duisburg noch tun.",
+      "whyGood": "Aus Instrumenten, die im Müll gelandet wären, wird Musik für Kinder, die sich kein eigenes Instrument leisten können.",
+      "honestNote": null,
       "sources": [
         {
           "name": "WDR",
-          "url": "https://www1.wdr.de/nrw/ruhrgebiet/duisburg/uhu-weibchen-duisburg-innenhafen-100.html",
+          "url": "https://www1.wdr.de/nrw/bergisches-land/oberbergischer-kreis/basti-scholz-reparatur-musikinstrumente-gummersbach-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1520,58 +1220,28 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.tagesschau.de/image/9e6258fc-78c8-4237-8e65-1a6144212a70/AAABose3SwU/AAABnSSvgNE/16x9-1920.jpg",
+        "url": "https://images.tagesschau.de/image/bddf7175-4406-4af0-a92c-f221fece2519/AAABossKtVw/AAABnSSvgNE/16x9-1920.jpg",
         "credit": "WDR",
-        "source": "https://www1.wdr.de/nrw/ruhrgebiet/duisburg/uhu-weibchen-duisburg-innenhafen-100.html",
+        "source": "https://www1.wdr.de/nrw/bergisches-land/oberbergischer-kreis/basti-scholz-reparatur-musikinstrumente-gummersbach-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-r05",
+      "id": "2027-01-01-r03",
       "ressort": "region",
       "regions": [
-        "HB"
+        "BY"
       ],
-      "kicker": "Bremerhaven",
-      "headline": "Weserfähre fährt wieder zwischen Bremerhaven und Nordenham",
-      "teaser": "Die Fähre „Bremerhaven“ ist repariert und fährt ab Montag um 5 Uhr wieder. Seit Mitte November war sie wegen eines Schadens an der Kupplung ausgefallen. Bis jetzt fuhren Ersatzbusse zwischen den beiden Orten.",
+      "kicker": "Höchstädt",
+      "headline": "Neujahrssänger in Höchstädt singen jedem Bürger persönlich",
+      "teaser": "An Silvester ziehen in Höchstädt im Landkreis Dillingen mehr als 20 Neujahrssänger von Haus zu Haus. Sie singen jedem der rund 5.000 Bewohner Neujahrswünsche. Für manche ist es der einzige Besuch des Tages. Die Spenden gehen an den Tierschutzverein.",
       "blocks": [],
-      "whyGood": "Pendler und Ausflügler kommen wieder per Schiff über die Weser.",
-      "honestNote": "Die Fähre nimmt vorerst nur Fußgänger und Radfahrer mit, Autos können nicht übersetzen.",
-      "sources": [
-        {
-          "name": "buten un binnen",
-          "url": "https://www.butenunbinnen.de/nachrichten/weserfaehre-bremerhaven-nordenham-faehrt-wieder-100.html",
-          "language": "Deutsch"
-        }
-      ],
-      "brief": true,
-      "score": 6,
-      "country": "DE",
-      "terms": [],
-      "image": {
-        "url": "https://www.butenunbinnen.de/bilder/weserfaehre-118~_v-1280x720_c-1798644980634.jpg",
-        "credit": "buten un binnen",
-        "source": "https://www.butenunbinnen.de/nachrichten/weserfaehre-bremerhaven-nordenham-faehrt-wieder-100.html",
-        "kind": "source"
-      }
-    },
-    {
-      "id": "2026-12-31-r06",
-      "ressort": "region",
-      "regions": [
-        "MV"
-      ],
-      "kicker": "Neubrandenburg",
-      "headline": "Konzertkirche Neubrandenburg zählt über 100.000 Gäste",
-      "teaser": "So viele Besucher wie nie zuvor: Mehr als 100.000 Gäste kamen 2026 in die Konzertkirche Neubrandenburg. Rund 96.000 besuchten Aufführungen, das sind 6.000 mehr als im Vorjahr. Etwa 4.000 Menschen nahmen an Rundgängen teil.",
-      "blocks": [],
-      "whyGood": "Die Konzertkirche in Neubrandenburg hat so viel Publikum wie nie zuvor.",
+      "whyGood": "Ein alter Brauch sorgt dafür, dass an Silvester niemand in der Stadt vergessen wird.",
       "honestNote": null,
       "sources": [
         {
-          "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/rekordzahlen-in-der-konzertkirche-neubrandenburg,mvregioneubrandenburg-6306.html",
+          "name": "BR24",
+          "url": "https://www.br.de/nachrichten/bayern/da-fliessen-auch-traenen-einzigartiger-neujahrsbrauch,VecDQqe",
           "language": "Deutsch"
         }
       ],
@@ -1580,28 +1250,118 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.ndr.de/image/2ba1d4ba-b30c-44c8-b537-ed1173c5bd14/AAABoZxs-tY/AAABnSSvgNE/16x9-1920.jpg",
-        "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/rekordzahlen-in-der-konzertkirche-neubrandenburg,mvregioneubrandenburg-6306.html",
+        "url": "https://images.tagesschau.de/image/9eb8d791-0154-4f3e-b2b4-6e5939723dca/AAABost_15A/AAABnSSveow/16x9-1280.jpg",
+        "credit": "BR24",
+        "source": "https://www.br.de/nachrichten/bayern/da-fliessen-auch-traenen-einzigartiger-neujahrsbrauch,VecDQqe",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-r07",
+      "id": "2027-01-01-r04",
+      "ressort": "region",
+      "regions": [
+        "HH"
+      ],
+      "kicker": "Hamburg-Altona",
+      "headline": "A7 in Altona: Ab 2027 rollt der Verkehr durch den Lärmschutztunnel",
+      "teaser": "Die A7 in Altona wird auf acht Spuren ausgebaut und bekommt einen Lärmschutzdeckel. In der zweiten Jahreshälfte 2027 soll der Verkehr durch die westliche Röhre fließen. Der Deckel ist gut zwei Kilometer lang und damit der längste in Hamburg.",
+      "blocks": [],
+      "whyGood": "Viele Menschen in Altona bekommen bald mehr Ruhe, und auf dem Deckel sollen Kleingärten und Parks entstehen.",
+      "honestNote": "Die zweite Röhre ist noch im Bau, die Parks und Kleingärten auf dem Deckel werden erst in den 2030er-Jahren erwartet.",
+      "sources": [
+        {
+          "name": "NDR",
+          "url": "https://www.ndr.de/nachrichten/hamburg/a7-in-altona-verkehr-soll-2027-durch-laermschutztunnel-rollen,autobahndeckel-104.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.ndr.de/image/c24bdfcc-2b69-4647-8aad-be3969701f13/AAABnyMHkD8/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "NDR",
+        "source": "https://www.ndr.de/nachrichten/hamburg/a7-in-altona-verkehr-soll-2027-durch-laermschutztunnel-rollen,autobahndeckel-104.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-r05",
+      "ressort": "region",
+      "regions": [
+        "HE"
+      ],
+      "kicker": "Frankfurt",
+      "headline": "Nationalstürmerin Lea Schüller spielt bald für Eintracht Frankfurt",
+      "teaser": "Die Eintracht Frankfurt Frauen haben Lea Schüller von Manchester United ausgeliehen. Die 29-jährige Nationalstürmerin spielt bis zum Saisonende in Frankfurt. Sie war 2021/2022 Torschützenkönigin der Bundesliga und Fußballerin des Jahres.",
+      "blocks": [],
+      "whyGood": "Eine der bekanntesten deutschen Stürmerinnen kommt zurück in die Bundesliga und verstärkt das Frankfurter Team.",
+      "honestNote": "Schüller ist nur bis zum Saisonende ausgeliehen.",
+      "sources": [
+        {
+          "name": "hessenschau",
+          "url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt-frauen/eintracht-frankfurt-frauen-holen-lea-schueller-zurueck-in-die-bundesliga-v1,eintracht-schueller-100.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.tagesschau.de/image/4e5cc2bc-0cc6-43c0-862d-5d1a40996502/AAABoswB3NA/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "hessenschau",
+        "source": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt-frauen/eintracht-frankfurt-frauen-holen-lea-schueller-zurueck-in-die-bundesliga-v1,eintracht-schueller-100.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-r06",
+      "ressort": "region",
+      "regions": [
+        "RP"
+      ],
+      "kicker": "Mainz",
+      "headline": "Silvesterabschwimmen in Mainz mit Teilnehmerrekord",
+      "teaser": "230 Menschen sind beim 53. Silvesterabschwimmen der Feuerwehr Mainz durch den Rhein geschwommen. Das sind 50 mehr als im Vorjahr. Mit Hilfe des THW gab es die bisher längste Strecke von rund 1,5 Kilometern. Die Spenden gehen an das Christophorus Hospiz.",
+      "blocks": [],
+      "whyGood": "So viele Menschen waren noch nie dabei, und die Spenden helfen einem Hospiz in Mainz-Drais.",
+      "honestNote": "Die Feuerwehr betont, dass nur erfahrene Teilnehmende in Schutzanzügen und mit elf Sicherungsbooten schwimmen und niemand es nachmachen sollte.",
+      "sources": [
+        {
+          "name": "SWR",
+          "url": "https://www.swr.de/swraktuell/rheinland-pfalz/mainz/rekordbeteiligung-bei-silvesterschwimmen-in-mainz-100.html",
+          "language": "Deutsch"
+        }
+      ],
+      "brief": true,
+      "score": 6,
+      "country": "DE",
+      "terms": [],
+      "image": {
+        "url": "https://images.tagesschau.de/image/a5ec2ee5-05ab-4ebb-8e2f-98933e449a96/AAABos2d1Qw/AAABnSSvgNE/16x9-1920.jpg",
+        "credit": "SWR",
+        "source": "https://www.swr.de/swraktuell/rheinland-pfalz/mainz/rekordbeteiligung-bei-silvesterschwimmen-in-mainz-100.html",
+        "kind": "source"
+      }
+    },
+    {
+      "id": "2027-01-01-r07",
       "ressort": "region",
       "regions": [
         "SN"
       ],
-      "kicker": "Flughafen Leipzig/Halle",
-      "headline": "Hotel am Flughafen wird an Silvester zur Zuflucht für Hunde",
-      "teaser": "Das Campanile Hotel am Flughafen Leipzig/Halle nimmt an Silvester viele Hunde und Katzen mit ihren Besitzern auf. Rund um den Flughafen ist Feuerwerk verboten, und die schallgedämpften Fenster halten den Lärm draußen. Das Hotel ist komplett ausgebucht.",
+      "kicker": "Leipzig",
+      "headline": "Gewandhaus Leipzig bringt Klassik und Techno zusammen",
+      "teaser": "Die Reihe „Confusion“ verbindet im Gewandhaus ein Klassikkonzert mit einer Technoparty. Violinist und DJ David Wedel spielt erst im Orchester und legt danach im Foyer auf. Der Direktor sagt: Die jungen Menschen sind da.",
       "blocks": [],
-      "whyGood": "Tiere und ihre Menschen kommen so ruhig und stressfrei ins neue Jahr.",
+      "whyGood": "Die Reihe holt junge Menschen in den Konzertsaal und macht klassische Musik für sie leichter zugänglich.",
       "honestNote": null,
       "sources": [
         {
           "name": "MDR",
-          "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/tiere-stress-laerm,silvester-hotel-100.html",
+          "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/musik-klassik-techno-konzert-dj,gewandhaus-confusion-kultur-news-100.html",
           "language": "Deutsch"
         }
       ],
@@ -1610,101 +1370,141 @@
       "country": "DE",
       "terms": [],
       "image": {
-        "url": "https://images.mdr.de/image/f78f4711-a9b4-4fb5-9849-6a7dc3f29711/AAABosd7EYo/AAABnSSvgNE/16x9-1920.jpg",
+        "url": "https://images.mdr.de/image/a21c418f-34b3-49dc-83dc-7b6eb82ff4a9/AAABooOiKd4/AAABnSSveow/16x9-1280.jpg",
         "credit": "MDR",
-        "source": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/tiere-stress-laerm,silvester-hotel-100.html",
+        "source": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/musik-klassik-techno-konzert-dj,gewandhaus-confusion-kultur-news-100.html",
         "kind": "source"
       }
     },
     {
-      "id": "2026-12-31-r08",
+      "id": "2027-01-01-r09",
       "ressort": "region",
       "regions": [
-        "SH"
+        "MV"
       ],
-      "kicker": "Schleswig-Holstein",
-      "headline": "Schleswig-Holstein baut Sonne und Wind weiter aus",
-      "teaser": "Schleswig-Holstein hat 2026 bei Wind und Sonne rund 1,6 Gigawatt Leistung zugebaut. Nur noch etwa drei Prozent des Ökostroms werden abgeregelt, vor einigen Jahren waren es bis zu 15 Prozent. Auch E-Autos und Ladepunkte legen deutlich zu.",
+      "kicker": "Schwerin",
+      "headline": "Mehr als 1100 Läufer feiern Silvesterlauf am Faulen See",
+      "teaser": "Am Donnerstag trafen sich in Schwerin mehr als 1100 Menschen zum traditionellen Silvesterlauf. Sie liefen eine oder zwei Runden um den Faulen See, also vier oder acht Kilometer. Viele Familien und Laufgruppen waren dabei. Im Ziel gab es Tee, Glühwein und Berliner.",
       "blocks": [],
-      "whyGood": "Mehr Ökostrom kommt an, und weniger davon geht ungenutzt verloren.",
+      "whyGood": "Zum Jahresende kommen in Schwerin viele Menschen jeden Alters zusammen und bewegen sich gemeinsam.",
       "honestNote": null,
       "sources": [
         {
           "name": "NDR",
-          "url": "https://www.ndr.de/nachrichten/schleswig-holstein/energiewende-in-sh-2026-solar-ausbau-zieht-an,energiewende-254.html",
+          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/traditioneller-silvesterlauf-in-schwerin-zaehlt-ueber-1100-laeufer,mvregioschwerin-7152.html",
           "language": "Deutsch"
         }
       ],
       "brief": true,
-      "score": 6,
+      "score": 5,
       "country": "DE",
-      "terms": [
-        {
-          "term": "abgeregelt",
-          "text": "Wird mehr Strom erzeugt, als das Netz aufnehmen kann, drosselt man Anlagen. Der Strom wird dann nicht genutzt."
-        }
-      ],
+      "terms": [],
       "image": {
-        "url": "https://images.ndr.de/image/76042dca-5e50-4178-8fef-a486602bc89d/AAABoKFoNrM/AAABnSSvgNE/16x9-1920.jpg",
+        "url": "https://images.ndr.de/image/daaf050e-8534-4200-8a87-b2b8b3049954/AAABosvR_NI/AAABnSSveow/16x9-1280.jpg",
         "credit": "NDR",
-        "source": "https://www.ndr.de/nachrichten/schleswig-holstein/energiewende-in-sh-2026-solar-ausbau-zieht-an,energiewende-254.html",
+        "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/traditioneller-silvesterlauf-in-schwerin-zaehlt-ueber-1100-laeufer,mvregioschwerin-7152.html",
         "kind": "source"
       }
     }
   ],
   "recipe": {
-    "title": "Gebackene Eier in Tomatensauce",
-    "intro": "Dieses Pfannengericht ist in nur 25 Minuten fertig und wärmt an kalten Winterabenden. Die Eier garen sanft in der Tomatensauce, und mit Brot zum Dippen wird daraus ein schönes Abendessen.",
-    "servings": 4,
-    "minutes": 25,
-    "difficulty": "einfach",
+    "title": "Weiße Lasagne mit Pilzen",
+    "intro": "Im Winter tut eine cremige Lasagne ohne Tomaten besonders gut. Waldige Pilze, Béchamel und zwei Käsesorten machen sie zum Festessen, das sich gut vorbereiten lässt.",
+    "servings": 5,
+    "minutes": 230,
+    "difficulty": "mittel",
     "ingredients": [
       {
-        "amount": 480,
-        "unit": "ml",
-        "item": "Tomatensauce (Salsa de tomate oder eine Sauce nach Wahl)"
-      },
-      {
-        "amount": 85,
-        "unit": "g",
-        "item": "Sobrasada, ohne Pelle in Scheiben geschnitten"
-      },
-      {
-        "amount": 4,
-        "unit": "Stück",
-        "item": "große Eier"
-      },
-      {
-        "amount": 50,
-        "unit": "g",
-        "item": "TK-Erbsen, aufgetaut"
-      },
-      {
-        "amount": 2,
-        "unit": "Zweige",
-        "item": "Thymian, Blätter abgezupft"
+        "amount": null,
+        "unit": null,
+        "item": "Lasagneplatten für 5 Schichten in einer Form von etwa 34 x 25 cm"
       },
       {
         "amount": null,
         "unit": null,
-        "item": "Meersalzflocken"
+        "item": "Salz"
+      },
+      {
+        "amount": 30,
+        "unit": "g",
+        "item": "getrocknete Pilze"
+      },
+      {
+        "amount": 400,
+        "unit": "g",
+        "item": "gemischte frische Pilze (Champignons, Egerlinge, Kastanienpilze)"
+      },
+      {
+        "amount": 50,
+        "unit": "g",
+        "item": "Butter, plus etwas zum Einfetten"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "item": "Knoblauchzehe, geschält und leicht angedrückt"
+      },
+      {
+        "amount": 80,
+        "unit": "g",
+        "item": "Grana Padano oder Parmesan, gerieben"
+      },
+      {
+        "amount": 150,
+        "unit": "g",
+        "item": "Taleggio, dünn geschnitten"
+      },
+      {
+        "amount": 3,
+        "unit": "Scheiben",
+        "item": "dünner Prosciutto (nach Belieben)"
+      },
+      {
+        "amount": 700,
+        "unit": "ml",
+        "item": "Vollmilch"
+      },
+      {
+        "amount": 1,
+        "unit": "Stück",
+        "item": "frisches Lorbeerblatt"
+      },
+      {
+        "amount": 60,
+        "unit": "g",
+        "item": "Butter für die Béchamel"
+      },
+      {
+        "amount": 60,
+        "unit": "g",
+        "item": "Weizenmehl"
+      },
+      {
+        "amount": 100,
+        "unit": "ml",
+        "item": "Sahne"
+      },
+      {
+        "amount": 1,
+        "unit": "EL",
+        "item": "gehackte glatte Petersilie, gehäuft"
       }
     ],
     "steps": [
-      "Den Backofen auf 200 Grad Celsius (180 Grad Umluft) vorheizen.",
-      "Eine ofenfeste Pfanne mit etwa 25 cm Durchmesser bei mittlerer bis starker Hitze erhitzen. Die Tomatensauce hineingeben und gleichmäßig verteilen.",
-      "Die Sauce aufkochen lassen und die Pfanne dann vom Herd nehmen.",
-      "Die Sobrasada-Scheiben in die Mitte der heißen Sauce legen. Rundherum vier kleine Mulden in die Sauce drücken.",
-      "Die Eier einzeln in eine kleine Schüssel aufschlagen und vorsichtig in je eine Mulde gleiten lassen.",
-      "Die Erbsen um die Eier herum auf der Sauce verteilen.",
-      "Die Pfanne 10 bis 12 Minuten in den Ofen stellen, bis das Eiweiß fest ist und das Eigelb noch weich und flüssig bleibt.",
-      "Mit Thymianblättern bestreuen und die Eier mit Salz würzen."
+      "Frische Nudelplatten 1 Minute in kochendem Salzwasser garen, abgießen, kalt abschrecken und auf sauberen Geschirrtüchern trocknen lassen. Getrocknete Platten kurz in heißes Wasser tauchen.",
+      "Getrocknete Pilze in 120 ml warmem Wasser 30 Minuten einweichen. Milch mit Lorbeer leicht erwärmen. In einem zweiten Topf 60 g Butter schmelzen, Mehl einrühren und 2 Minuten anschwitzen.",
+      "Beide Töpfe vom Herd nehmen und die Milch langsam in die Mehlbutter rühren. Wieder erhitzen und rühren, bis die Sauce dick wie Sahne ist. Sahne und Petersilie unterrühren.",
+      "Frische Pilze dünn schneiden und in 50 g Butter mit den abgetropften Pilzen und dem Knoblauch braten, bis sie weich sind. Den Pilzsaft in die Béchamel rühren.",
+      "Eine Form einfetten. Schichten: Nudelplatten, wenig Béchamel, Pilze, je ein Fünftel beider Käse und nach Wunsch Prosciutto. So fortfahren, mit Nudeln, Béchamel und Parmesan abschließen.",
+      "Die Lasagne mindestens 2 Stunden ruhen lassen, gut abgedeckt auch bis 12 Stunden im Kühlschrank. Vor dem Backen auf Zimmertemperatur bringen.",
+      "Ofen auf 180 Grad Umluft (200 Grad Ober und Unterhitze) heizen. Butterflocken auf die Lasagne geben und etwa 25 Minuten goldgelb backen.",
+      "Wer es dunkler mag, gibt sie 1 Minute unter den heißen Grill. Vor dem Anschneiden 10 bis 15 Minuten ruhen lassen."
     ],
-    "tip": "Dazu passt knuspriges Brot zum Auftunken. Ohne Sobrasada schmeckt es auch mit einer anderen streichfähigen oder scharfen Wurst.",
+    "tip": "Die Lasagne lässt sich am Vormittag komplett schichten und abends nur noch backen.",
     "icon": "fork.knife",
     "source": {
       "name": "Guardian Food",
-      "url": "https://www.theguardian.com/food/2026/dec/30/comforting-winter-recipes-jose-andres"
+      "url": "https://www.theguardian.com/food/2026/dec/31/white-lasagne-recipe-rachel-roddy"
     }
   }
 }
